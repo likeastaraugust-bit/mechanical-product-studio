@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>机械臂工作室 · 制作范围</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f5f5;color:#122838;font:15px/1.6 system-ui;margin:4vw auto;max-width:1120px;padding:0 20px}small,b{color:#04756e;letter-spacing:.06em}h1{font-size:clamp(26px,4vw,42px);margin:.25em 0}h2{font-size:19px;margin:0}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}article,section{background:white;margin:16px 0;padding:22px;border-radius:12px}aside{display:grid;grid-template-columns:2fr 3fr;gap:20px}p{margin:6px 0;color:#50616b;overflow-wrap:anywhere}label{display:inline-block;padding:6px 12px 6px 0;cursor:pointer}input{accent-color:#00786c}button{border:0;padding:13px 21px;border-radius:8px;background:#006b61;color:white;font:inherit;cursor:pointer}footer{position:sticky;bottom:0;padding:15px;background:#102c3e;color:white;border-radius:12px}.unit{border-top:1px solid #e7ecec;padding-top:8px;margin-top:12px}.group{display:inline-block;vertical-align:top;margin-right:24px}button:disabled{opacity:.45}@media(max-width:620px){aside{display:block}}
+</style>
+<small>ARM STUDIO　 /　01　范围选择</small><h1>先选一套样件</h1>
+<p>勾选要做的总成，再指定其中一套先试做。看过样件并批准后，才会制作其余部分。</p>
+<main></main><section><h2>本批交付项</h2><p>样件与整批使用同一组格式。基础核验记录始终随附。</p><div id="formats"></div></section>
+<footer><span id="summary"></span><button id="save">导出选择　↓</button></footer>
+<script>
+const data=/*CATALOG*/, groups={'离线拆装':{interactive:'交互 HTML',autoplay:'自动演示'},'视频':{mp4:'MP4'},'三维':{step:'STEP',fcstd:'FreeCAD'},'工程图':{pdf:'PDF',dxf:'DXF',dwg:'DWG 2018'},'配套':{lesson:'教学 HTML',bom:'BOM',report:'验证报告'}};
+const E=(el,t,txt='',cl='')=>{let n=document.createElement(t);n.textContent=txt;n.className=cl;el.append(n);return n};
+const checks=[],fs=[];
+function box(el,title,val,radio=false){let l=E(el,'label'),i=E(l,'input');i.type=radio?'radio':'checkbox';i.value=val;if(radio)i.name='pilot';l.append(' '+title);return i}
+for(const p of data.products){
+ let a=E(document.querySelector('main'),'article'),h=E(a,'header');E(h,'h2',p.id+'　'+p.name+'　'+p.model);E(h,'b',p.rank+' / 100　·　'+p.effort);
+ let row=E(a,'aside'),l=E(row,'div'),r=E(row,'div');E(l,'p',p.reason);E(l,'small','资料 / 拆装 / 开发　'+p.scores.join(' · '));E(r,'p','待核　'+p.gaps);E(r,'p','依据　'+p.sources.join('　'));
+ for(const u of p.units){let b=E(a,'div','','unit'),head=E(b,'div','','row'),id=p.id+'/'+u.id,i=box(head,u.name,id),s=box(head,'作为样件',id,true);E(b,'p',u.parts);checks.push({p,u,i,s});i.checked=!!u.recommend;s.checked=!!u.pilot;if(s.checked)i.checked=true;s.onchange=()=>i.checked=true;i.onchange=()=>{if(!i.checked)s.checked=false}}
+}
+for(const [group,labels] of Object.entries(groups)){let g=E(document.getElementById('formats'),'div','','group'),t=box(g,group,'');E(g,'br');let items=Object.entries(labels).map(([f,n])=>{let i=box(g,n,f);i.checked=data.formats.includes(f);fs.push(i);return i});t.onchange=()=>items.forEach(i=>i.checked=t.checked);const sync=()=>{t.checked=items.every(i=>i.checked);t.indeterminate=!t.checked&&items.some(i=>i.checked)};items.forEach(i=>i.onchange=sync);sync()}
+if(!checks.length){
+ document.querySelector('h1').textContent='预览交付格式';
+ document.querySelector('h1 + p').textContent='当前还没有可制作的总成。补充具体型号、接口尺寸或参考图纸后，再选择样件。';
+}
+function state(){let products=data.products.map(p=>({id:p.id,units:checks.filter(c=>p===c.p&&c.i.checked).map(c=>({id:c.u.id}))})).filter(p=>p.units.length),formats=fs.filter(i=>i.checked).map(i=>i.value),sample=checks.find(c=>c.s.checked&&c.i.checked)?.s.value;
+document.getElementById('summary').textContent=products.length+' 款　·　'+checks.filter(c=>c.i.checked).length+' 总成　·　'+formats.length+' 项　｜　'+(sample||(checks.length?'请指定一套样件':'仅预览 · 待补资料'));document.getElementById('save').disabled=!sample||!formats.length;return {products,formats,sample,revision:data.revision}}
+document.onchange=state;state();document.getElementById('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state(),null,2)],{type:'application/json'}));a.download='selection.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+</script></html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SO-101 专题 · Mechanical Product Studio</title>
+<meta name="description" content="Mechanical Product Studio 是面向机械臂及配件的项目级 Codex Skill。了解选品、建模、拆装、出图与独立评审，体验 SO-101 并下载图册与模型。">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css"><script src="site/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img src="site/mark.svg" alt="" width="36" height="36">Mechanical Product Studio</a>
+<nav aria-label="主导航"><a href="index.html">技能原理</a><a aria-current="page" href="studio.html">SO-101 专题</a><a href="resources.html">资源中心</a></nav>
+<a class="git" href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a>
+</div></header>
+<main>
+<section class="wrap sub bench" id="studio">
+<div class="kicker">CASE STUDY　 /　 交互案例</div>
+<div class="head"><h1>SO-101 装配台</h1><a class="link" href="examples/so101/process/index.html">阅读制作攻略 ↗</a></div>
+<div id="player">
+<div class="controls"><div id="modes" aria-label="工作台视图">
+<button aria-pressed="true">从臂总装</button><button aria-pressed="false">末端分解</button><button aria-pressed="false">预放螺母</button><button aria-pressed="false">主从联动</button><button aria-pressed="false">板图对照</button></div>
+<div><button id="full">全屏 ⛶</button><a id="open" href="examples/so101/results/arm/index.html" target="_blank" rel="noopener">独立打开 ↗</a></div></div>
+<div id="frame"><button id="load"><img src="examples/so101/process/images/arm.png" alt="从臂总装预览"><span class="btn">载入 3D 工作台　→</span></button></div>
+</div>
+<p id="tip" aria-live="polite"></p>
+<p class="hint">交互需要 WebGL2。三维窗口中可拖动旋转、缩放和点选零件。没有图形加速时可观看下方视频或阅读图册。</p>
+</section>
+<section class="band"><div class="wrap block"><div class="kicker">SO-101　 /　 DEMO</div>
+<div class="head"><h2>30 秒看完拆装与联动</h2><a href="examples/so101/results/arm/SO101-3D自动演示.html">打开自动演示 ↗</a></div>
+<div class="viewer"><video controls playsinline preload="none" poster="examples/so101/process/images/paired-midpoint.png" src="examples/so101/results/arm/SO101-装拆与联动.mp4" aria-label="SO-101 三十秒拆装与联动演示"></video>
+<div><h3>挑一处，动手试试</h3>
+<a href="examples/so101/results/arm/index.html#view=explode&role=follower&plate=A&scope=end">末端爆炸 <span>定位零件 ↗</span></a>
+<a href="examples/so101/results/arm/index.html#view=steps&role=follower&plate=A&step=F02">两枚螺母怎样放 <span>分步装配 ↗</span></a>
+<a href="examples/so101/results/arm/index.html#view=motion&role=both">主臂与从臂 <span>关节联动 ↗</span></a>
+<a href="examples/so101/results/arm/index.html#view=draw&sheet=004&reader=both">图模并排 <span>全臂 R1 ↗</span></a>
+<a href="examples/so101/results/mount/index.html">拆下改进板 <span>外挂 004P ↗</span></a>
+<a href="examples/so101/results/industrial/离线看图.html#A04-02">末端工业图 <span>原版与改进版 ↗</span></a>
+</div></div>
+
+<div class="next"><a href="examples/so101/process/index.html">两颗螺母背后的建模与出图过程　→</a><a href="resources.html#downloads">下载模型与图册　→</a></div></div></section>
+</main>
+<footer><div class="wrap"><b>Mechanical Product Studio</b><div><a href="examples/so101/process/index.html">制作攻略</a><a href="NOTICE.md">许可与来源</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></div></footer>
+</body></html>

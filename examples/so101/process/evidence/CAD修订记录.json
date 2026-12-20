@@ -1,0 +1,1769 @@
+{
+  "SO101-001": {
+    "before": "16c8b77d69f489695ca947dd272ea934e9d76e59fcd4cf010f75e3866aa69b2e",
+    "after": "bfee13e544e419d1dfdd6fd0831d1b77b18b4098d5fe0831cd9d6fc4eb1c0a5c",
+    "changes": [
+      {
+        "handle": "A2",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "D9",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E6",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "107",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "4A2",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "4A6",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "4A8",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "4AE",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "4B7",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "4F2",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "524",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "58B",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "5C2",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "5CF",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "5F0",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "613",
+        "container": "MODEL",
+        "layer": "OBJECT",
+        "from": "ARC",
+        "to": "LWPOLYLINE",
+        "count": 15,
+        "closed": false
+      },
+      {
+        "handle": "642",
+        "container": "MODEL",
+        "layer": "HIDDEN",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 6,
+        "closed": true
+      },
+      {
+        "handle": "645",
+        "container": "MODEL",
+        "layer": "HIDDEN",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 6,
+        "closed": true
+      },
+      {
+        "handle": "64E",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "65F",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "6D2",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "6D4",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "7E2",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "7FC",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "908",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "93F",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "94C",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "96D",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B2E",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B3B",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B3E",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B4C",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B4F",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B5B",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B66",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B80",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B81",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B82",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B83",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B84",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "B85",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "CCE",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "D05",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "D12",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "D33",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E5E",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E61",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E73",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E78",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E7B",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E84",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E88",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E8D",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E8F",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E9B",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "EA6",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "EB8",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "FA6",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "FDD",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "FEA",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "100B",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "120C",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1219",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "121C",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "122C",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1287",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "130B",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1342",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "134F",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1370",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "14D1",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "14DB",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1507",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "152D",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1629",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1660",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "166D",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "168E",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1802",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1806",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1818",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "824",
+        "container": "*D5",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "83A",
+        "container": "*D6",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "850",
+        "container": "*D7",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "8EC",
+        "container": "*D14",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "902",
+        "container": "*D15",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "EDF",
+        "container": "*D31",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "EF5",
+        "container": "*D32",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "12AE",
+        "container": "*D41",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "12D9",
+        "container": "*D43",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "12EF",
+        "container": "*D44",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      }
+    ]
+  },
+  "SO101-004": {
+    "before": "90fbd6124606b43ce1c4e765c0c228dc33ff54339c212f18604c7a8443048bbf",
+    "after": "27b31dd49457e9d1249cd72a41709c46e1682a2f29cd79ba696bfa6e480993bb",
+    "changes": [
+      {
+        "handle": "A2",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "D9",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E6",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "107",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "16E",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "172",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "174",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "17D",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "19A",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "203",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "205",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "20D",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "22E",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "2C9",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "2D4",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "388",
+        "container": "*D7",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "39E",
+        "container": "*D8",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "3B4",
+        "container": "*D9",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      }
+    ]
+  },
+  "SO101-004P": {
+    "before": "1890ed8ab999104e15d2b34036da290951fe034dede5e8799087b67f9f2e5901",
+    "after": "4c045275bbd0bbf92bed0f9dc31972c31ea5daa50f62b566c5f463bf242395b2",
+    "changes": [
+      {
+        "handle": "A2",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "D9",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E6",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "107",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "16E",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "172",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "174",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "17D",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "19A",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "203",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "205",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "20D",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "22E",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "2C4",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "2CF",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "383",
+        "container": "*D7",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "399",
+        "container": "*D8",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "3AF",
+        "container": "*D9",
+        "layer": "DIM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      }
+    ]
+  },
+  "SO101-A04": {
+    "before": "7de6fb3c5218164195014d6e7cad1d91ba8ac61c71741d5091b507e49abe6377",
+    "after": "60128c22ba5a44adef24b25b07cabd7773f566f8109e97070bd5659514683166",
+    "changes": [
+      {
+        "handle": "A2",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "D9",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E6",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "107",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "8DD",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "9BE",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "9F5",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "A02",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "A23",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "F86",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "FA5",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "FCD",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1004",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1011",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1032",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1286",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1398",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "13CF",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "13DC",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "13FD",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "15EB",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "16D1",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1708",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1715",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1736",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1A2A",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1B03",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1B3A",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1B47",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1B68",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1DBE",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "ARC",
+        "to": "LWPOLYLINE",
+        "count": 38,
+        "closed": false
+      },
+      {
+        "handle": "1E49",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1E95",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      }
+    ]
+  },
+  "SO101-A04P": {
+    "before": "905b56b5fa4f581e740ec6a71371bae8a2228be13b71018a8255a7e3adab2def",
+    "after": "9eb4081287f334ac52d5280bcf02369126064eb51d4788ec647d8566f218c016",
+    "changes": [
+      {
+        "handle": "A2",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "D9",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "E6",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "107",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "8DD",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "9BE",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "9F5",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "A02",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "A23",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "F80",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "F9F",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "FC7",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "FFE",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "100B",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "102C",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "127E",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1390",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "13C7",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "13D4",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "13F5",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "15E3",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "16C9",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1700",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "170D",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "172E",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1A22",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1AFB",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1B32",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1B3F",
+        "container": "MODEL",
+        "layer": "FRAME",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1B60",
+        "container": "MODEL",
+        "layer": "HEAD",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1DB6",
+        "container": "MODEL",
+        "layer": "DIM",
+        "from": "ARC",
+        "to": "LWPOLYLINE",
+        "count": 38,
+        "closed": false
+      },
+      {
+        "handle": "1E41",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      },
+      {
+        "handle": "1E8D",
+        "container": "MODEL",
+        "layer": "DATUM",
+        "from": "CIRCLE",
+        "to": "LWPOLYLINE",
+        "count": 4,
+        "closed": true
+      }
+    ]
+  }
+}

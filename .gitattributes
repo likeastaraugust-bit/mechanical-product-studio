@@ -1,0 +1,12 @@
+*.zip binary
+*.step binary
+*.dwg binary
+*.FCStd binary
+*.dxf binary
+*.pdf binary
+*.png binary
+*.mp4 binary
+*.svg -text
+*.html -text
+*.csv -text
+*.json -text

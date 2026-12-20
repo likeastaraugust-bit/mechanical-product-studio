@@ -1,0 +1,1771 @@
+{
+  "source": {
+    "file": "SO101-A04P.step",
+    "sha256": "2cd4447ce50aca280df6f792b3281b5783a763ad773e66ffa87310ba9e1fc640",
+    "occurrence_check": {
+      "count": 24,
+      "max_abs_matrix_error": 1.6653345369377348e-16
+    },
+    "objects": [
+      "SO101_A04P_I1"
+    ],
+    "solid_count": 24,
+    "volume_mm3": 116268.09040087459,
+    "size_mm": [
+      80.8841490850666,
+      56.00000009999616,
+      107.425293959941
+    ],
+    "bounds_mm": [
+      [
+        -35.20000010000001,
+        -28.21821447935015,
+        -2.050293546521
+      ],
+      [
+        45.684148985066585,
+        27.781785620646005,
+        105.37500041342
+      ]
+    ],
+    "component_tree": [
+      {
+        "name": "SO101_A04P_I1",
+        "rgb": null,
+        "label": "SO101-A04P-I1",
+        "type": "App::Part",
+        "visible": true,
+        "step_occurrence": null,
+        "placement": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "solid_count": 24,
+        "children": [
+          {
+            "name": "Part__Feature",
+            "rgb": [
+              54,
+              68,
+              85
+            ],
+            "label": "motor6",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#13606",
+            "placement": [
+              1.0,
+              -0.0,
+              -0.0,
+              7.7,
+              0.0,
+              6.3e-06,
+              -1.0,
+              -0.3181494,
+              0.0,
+              1.0,
+              6.3e-06,
+              24.3497068
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature001",
+            "rgb": [
+              178,
+              200,
+              213
+            ],
+            "label": "finger",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#45731",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature002",
+            "rgb": [
+              23,
+              158,
+              153
+            ],
+            "label": "jaw",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#70240",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              20.2,
+              4e-07,
+              9e-07,
+              1.0,
+              -0.1181494,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              24.3497757
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature003",
+            "rgb": [
+              121,
+              130,
+              138
+            ],
+            "label": "nut_left",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#71417",
+            "placement": [
+              1.0,
+              0.0,
+              -0.0,
+              -5.0,
+              -0.0,
+              0.0,
+              1.0,
+              -20.7182145,
+              0.0,
+              -1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature004",
+            "rgb": [
+              121,
+              130,
+              138
+            ],
+            "label": "nut_right",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#72594",
+            "placement": [
+              1.0,
+              0.0,
+              -0.0,
+              3.1,
+              -0.0,
+              0.0,
+              1.0,
+              -20.7182145,
+              0.0,
+              -1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature005",
+            "rgb": [
+              228,
+              148,
+              60
+            ],
+            "label": "plate_A",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#75119",
+            "placement": [
+              1.0,
+              -0.0,
+              -0.0,
+              -0.95,
+              0.0,
+              0.0,
+              -1.0,
+              -24.2182145,
+              0.0,
+              1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature006",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H24_L",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#75846",
+            "placement": [
+              1.0,
+              -0.0,
+              -0.0,
+              -5.0,
+              0.0,
+              0.0,
+              -1.0,
+              -25.9682145,
+              0.0,
+              1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature007",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H24_R",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#75852",
+            "placement": [
+              1.0,
+              -0.0,
+              -0.0,
+              3.1,
+              0.0,
+              0.0,
+              -1.0,
+              -25.9682145,
+              0.0,
+              1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature008",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H25_1",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76578",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              -4.9497475,
+              0.0,
+              1.0,
+              0.0,
+              -5.1679619,
+              0.0,
+              0.0,
+              1.0,
+              3.9497065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature009",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H26_1",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76584",
+            "placement": [
+              0.9286646,
+              0.3709205,
+              -0.0,
+              17.4393076,
+              4e-07,
+              -9e-07,
+              -1.0,
+              -22.5181559,
+              -0.3709205,
+              0.9286646,
+              -1e-06,
+              30.7823711
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature010",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H27_1",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76589",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              17.4393076,
+              4e-07,
+              9e-07,
+              1.0,
+              20.8818441,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              30.7824154
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature011",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H25_2",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76594",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              -4.9497475,
+              0.0,
+              1.0,
+              0.0,
+              4.731533,
+              0.0,
+              0.0,
+              1.0,
+              3.9497065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature012",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H26_2",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76599",
+            "placement": [
+              0.9286646,
+              0.3709205,
+              -0.0,
+              13.7673818,
+              4e-07,
+              -9e-07,
+              -1.0,
+              -22.5181466,
+              -0.3709205,
+              0.9286646,
+              -1e-06,
+              21.5890605
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature013",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H27_2",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76604",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              13.7673818,
+              4e-07,
+              9e-07,
+              1.0,
+              20.8818534,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              21.5891047
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature014",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H25_3",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76609",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              4.9497475,
+              0.0,
+              1.0,
+              0.0,
+              4.731533,
+              0.0,
+              0.0,
+              1.0,
+              3.9497065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature015",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H26_3",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76614",
+            "placement": [
+              0.9286646,
+              0.3709205,
+              -0.0,
+              22.9606924,
+              4e-07,
+              -9e-07,
+              -1.0,
+              -22.5181428,
+              -0.3709205,
+              0.9286646,
+              -1e-06,
+              17.9171347
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature016",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H27_3",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76619",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              22.9606924,
+              4e-07,
+              9e-07,
+              1.0,
+              20.8818572,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              17.9171789
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature017",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H25_4",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76624",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              4.9497475,
+              0.0,
+              1.0,
+              0.0,
+              -5.1679619,
+              0.0,
+              0.0,
+              1.0,
+              3.9497065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature018",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H26_4",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76629",
+            "placement": [
+              0.9286646,
+              0.3709205,
+              -0.0,
+              26.6326182,
+              4e-07,
+              -9e-07,
+              -1.0,
+              -22.5181522,
+              -0.3709205,
+              0.9286646,
+              -1e-06,
+              27.1104453
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature019",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H27_4",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76634",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              26.6326182,
+              4e-07,
+              9e-07,
+              1.0,
+              20.8818478,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              27.1104896
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature020",
+            "rgb": [
+              131,
+              105,
+              94
+            ],
+            "label": "H28_1",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#77928",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              -8.8,
+              0.0,
+              0.0,
+              -1.0,
+              -18.4182145,
+              0.0,
+              1.0,
+              0.0,
+              14.0997065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature021",
+            "rgb": [
+              131,
+              105,
+              94
+            ],
+            "label": "H28_2",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#77934",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              -8.8,
+              0.0,
+              0.0,
+              -1.0,
+              -18.4182145,
+              0.0,
+              1.0,
+              0.0,
+              34.5997065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature022",
+            "rgb": [
+              131,
+              105,
+              94
+            ],
+            "label": "H28_3",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#77939",
+            "placement": [
+              1.0,
+              -0.0,
+              0.0,
+              -12.6,
+              0.0,
+              0.0,
+              1.0,
+              17.9817855,
+              -0.0,
+              -1.0,
+              0.0,
+              14.0997065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature023",
+            "rgb": [
+              131,
+              105,
+              94
+            ],
+            "label": "H28_4",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#77944",
+            "placement": [
+              1.0,
+              -0.0,
+              0.0,
+              -12.6,
+              0.0,
+              0.0,
+              1.0,
+              17.9817855,
+              -0.0,
+              -1.0,
+              0.0,
+              34.5997065
+            ],
+            "solid_count": 1,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "sheets": [
+    {
+      "page": "Sheet01",
+      "file": "SO101-A04P-01.svg",
+      "size_mm": [
+        420.0,
+        297.0
+      ],
+      "scale": 1.25,
+      "scale_label": "1.25",
+      "front": "-Y",
+      "right": "+X",
+      "sha256": "40cb12dab833a6ee9f3243931f02e47aa7778fd002b1ceb721f39a95405a05a3",
+      "embedded_file": "SO101_Sheet01.svg",
+      "template_file": "SO101_Sheet01.svg",
+      "template_sha256": "40cb12dab833a6ee9f3243931f02e47aa7778fd002b1ceb721f39a95405a05a3"
+    },
+    {
+      "page": "Sheet02",
+      "file": "SO101-A04P-02.svg",
+      "size_mm": [
+        420.0,
+        297.0
+      ],
+      "scale": 1.25,
+      "scale_label": "1.25",
+      "front": "-Y",
+      "right": "+X",
+      "sha256": "6b10a4acf9da39e25f1abfeeed028d91172fe1edb7710f30cf4073a94958667c",
+      "embedded_file": "SO101_Sheet02.svg",
+      "template_file": "SO101_Sheet02.svg",
+      "template_sha256": "6b10a4acf9da39e25f1abfeeed028d91172fe1edb7710f30cf4073a94958667c"
+    },
+    {
+      "page": "Sheet03",
+      "file": "SO101-A04P-03.svg",
+      "size_mm": [
+        420.0,
+        297.0
+      ],
+      "scale": 10.0,
+      "scale_label": "10",
+      "front": "+Z",
+      "right": "+X",
+      "sha256": "1727be5fcd4ec3b7151ce89c6acce3bf1f01f8faa60c46c028d63cf8a5fccf88",
+      "embedded_file": "SO101_Sheet03.svg",
+      "template_file": "SO101_Sheet03.svg",
+      "template_sha256": "1727be5fcd4ec3b7151ce89c6acce3bf1f01f8faa60c46c028d63cf8a5fccf88"
+    },
+    {
+      "page": "Sheet04",
+      "file": "SO101-A04P-04.svg",
+      "size_mm": [
+        420.0,
+        297.0
+      ],
+      "scale": 4.0,
+      "scale_label": "4",
+      "front": "-Y",
+      "right": "+X",
+      "sha256": "72703064d873a52a07e2333d8c710935fd46cb1bc1496ba71c36a4a556ec04ba",
+      "embedded_file": "SO101_Sheet04.svg",
+      "template_file": "SO101_Sheet04.svg",
+      "template_sha256": "72703064d873a52a07e2333d8c710935fd46cb1bc1496ba71c36a4a556ec04ba"
+    },
+    {
+      "page": "Sheet05",
+      "file": "SO101-A04P-05.svg",
+      "size_mm": [
+        420.0,
+        297.0
+      ],
+      "scale": 4.0,
+      "scale_label": "4",
+      "front": "-Y",
+      "right": "+X",
+      "sha256": "45e10cffde3573033b7b58d4ea6bf9f4e111d1c82c4ad37f9bb7f6f4531f5aff",
+      "embedded_file": "SO101_Sheet05.svg",
+      "template_file": "SO101_Sheet05.svg",
+      "template_sha256": "45e10cffde3573033b7b58d4ea6bf9f4e111d1c82c4ad37f9bb7f6f4531f5aff"
+    },
+    {
+      "page": "Sheet06",
+      "file": "SO101-A04P-06.svg",
+      "size_mm": [
+        420.0,
+        297.0
+      ],
+      "scale": 1.45,
+      "scale_label": "1.45",
+      "front": "-Y",
+      "right": "+X",
+      "sha256": "d0166b0cbb717fb9b0a668ef199f28133b08494827b9c690293a5fe36da5a197",
+      "embedded_file": "SO101_Sheet06.svg",
+      "template_file": "SO101_Sheet06.svg",
+      "template_sha256": "d0166b0cbb717fb9b0a668ef199f28133b08494827b9c690293a5fe36da5a197"
+    }
+  ],
+  "linked": {
+    "page": "Linked",
+    "size_mm": [
+      420.0,
+      297.0
+    ],
+    "scale": 1.0,
+    "projection": "First angle",
+    "views": {
+      "Front": {
+        "direction": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "x_direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "xy_mm": [
+          313.4779009765107,
+          207.64367569281183
+        ],
+        "scale": 1.0,
+        "source": [
+          "SO101_A04P_I1"
+        ],
+        "visible_edges": 505,
+        "hidden_edges": 0,
+        "line_mm": 0.3,
+        "projected_mm": [
+          80.88414908506704,
+          107.4253353922033
+        ],
+        "solid_projection_mm": [
+          80.8841490850666,
+          107.42529732874881
+        ],
+        "envelope_tolerance_mm": 0.01
+      },
+      "Right": {
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "x_direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "xy_mm": [
+          88.0800245309541,
+          207.64367569281183
+        ],
+        "scale": 1.0,
+        "source": [
+          "SO101_A04P_I1"
+        ],
+        "visible_edges": 588,
+        "hidden_edges": 0,
+        "line_mm": 0.3,
+        "projected_mm": [
+          56.000000199996,
+          107.42529374574099
+        ],
+        "solid_projection_mm": [
+          56.00000009999616,
+          107.425293959941
+        ],
+        "envelope_tolerance_mm": 0.01
+      },
+      "Top": {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "x_direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "xy_mm": [
+          313.4779009765107,
+          94.64367569281184
+        ],
+        "scale": 1.0,
+        "source": [
+          "SO101_A04P_I1"
+        ],
+        "visible_edges": 557,
+        "hidden_edges": 0,
+        "line_mm": 0.3,
+        "projected_mm": [
+          80.88414908506704,
+          56.000000099996
+        ],
+        "solid_projection_mm": [
+          80.8841490850666,
+          56.00000009999616
+        ],
+        "envelope_tolerance_mm": 0.01
+      },
+      "Iso": {
+        "direction": [
+          1.0,
+          -1.0,
+          1.0
+        ],
+        "x_direction": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "xy_mm": [
+          194.55792550746477,
+          122.99077195769667
+        ],
+        "scale": 1.0,
+        "source": [
+          "SO101_A04P_I1"
+        ],
+        "visible_edges": 596,
+        "hidden_edges": 0,
+        "line_mm": 0.3,
+        "projected_mm": [
+          76.7962853093288,
+          104.69419023466577
+        ],
+        "solid_projection_mm": [
+          76.79575289111311,
+          104.69419262976581
+        ],
+        "envelope_tolerance_mm": 0.1
+      }
+    },
+    "dimensions": [
+      {
+        "type": "TechDraw::DrawViewDimExtent",
+        "axis": "X",
+        "view": "Front",
+        "value_mm": 80.88414898506281,
+        "solid_mm": 80.8841490850666,
+        "display_decimals": 2,
+        "format_spec": "(%.2f)",
+        "arbitrary": false,
+        "display": "(80.88)",
+        "delta_mm": -1.0000378836139134e-07,
+        "offset_mm": [
+          0.0,
+          64.7126486643744
+        ]
+      },
+      {
+        "type": "TechDraw::DrawViewDimExtent",
+        "axis": "Z",
+        "view": "Front",
+        "value_mm": 107.4253352922033,
+        "solid_mm": 107.425293959941,
+        "display_decimals": 2,
+        "format_spec": "(%.2f)",
+        "arbitrary": false,
+        "display": "(107.43)",
+        "delta_mm": 4.133226229896536e-05,
+        "offset_mm": [
+          51.4420745425333,
+          0.0
+        ]
+      },
+      {
+        "type": "TechDraw::DrawViewDimExtent",
+        "axis": "Y",
+        "view": "Right",
+        "value_mm": 55.99999999999615,
+        "solid_mm": 56.00000009999616,
+        "display_decimals": 2,
+        "format_spec": "(%.2f)",
+        "arbitrary": false,
+        "display": "(56.00)",
+        "delta_mm": -1.000000082740371e-07,
+        "offset_mm": [
+          0.0,
+          64.7126486643744
+        ]
+      }
+    ],
+    "annotations": [
+      "X  80.88       Y  56.00       Z  107.43   mm"
+    ],
+    "template_sha256": "5220e7e8e2d423ed8d40a860b5a6bc0b2ecbebaa9191f6aaef9749c5716a9fca",
+    "print": {
+      "page": "Linked",
+      "size_mm": [
+        420.0,
+        297.0
+      ],
+      "pdf_sha256": "3b029d63c928c6e25f09dbc7778e82cd490e824f5f3b8b935d4227ba85d30232",
+      "svg_sha256": "90b3705b7a9815560f1badbf62141ed7d4f828fd6ff15b46eaa092c660b2ebcb",
+      "reference_texts": [
+        "(80.88)",
+        "(107.43)",
+        "(56.00)"
+      ],
+      "initial_extents": "X  80.88       Y  56.00       Z  107.43   mm"
+    }
+  },
+  "reopened": true,
+  "valid": true,
+  "readback": {
+    "objects": [
+      "SO101_A04P_I1"
+    ],
+    "solid_count": 24,
+    "volume_mm3": 116268.0904008743,
+    "size_mm": [
+      80.8841490850666,
+      56.00000009999616,
+      107.425293959941
+    ],
+    "bounds_mm": [
+      [
+        -35.20000010000001,
+        -28.21821447935015,
+        -2.050293546521
+      ],
+      [
+        45.684148985066585,
+        27.781785620646005,
+        105.37500041342
+      ]
+    ],
+    "component_tree": [
+      {
+        "name": "SO101_A04P_I1",
+        "rgb": null,
+        "label": "SO101-A04P-I1",
+        "type": "App::Part",
+        "visible": true,
+        "step_occurrence": null,
+        "placement": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "solid_count": 24,
+        "children": [
+          {
+            "name": "Part__Feature",
+            "rgb": [
+              54,
+              68,
+              85
+            ],
+            "label": "motor6",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#13606",
+            "placement": [
+              1.0,
+              -0.0,
+              -0.0,
+              7.7,
+              0.0,
+              6.3e-06,
+              -1.0,
+              -0.3181494,
+              0.0,
+              1.0,
+              6.3e-06,
+              24.3497068
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature001",
+            "rgb": [
+              178,
+              200,
+              213
+            ],
+            "label": "finger",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#45731",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature002",
+            "rgb": [
+              23,
+              158,
+              153
+            ],
+            "label": "jaw",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#70240",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              20.2,
+              4e-07,
+              9e-07,
+              1.0,
+              -0.1181494,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              24.3497757
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature003",
+            "rgb": [
+              121,
+              130,
+              138
+            ],
+            "label": "nut_left",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#71417",
+            "placement": [
+              1.0,
+              0.0,
+              -0.0,
+              -5.0,
+              -0.0,
+              0.0,
+              1.0,
+              -20.7182145,
+              0.0,
+              -1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature004",
+            "rgb": [
+              121,
+              130,
+              138
+            ],
+            "label": "nut_right",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#72594",
+            "placement": [
+              1.0,
+              0.0,
+              -0.0,
+              3.1,
+              -0.0,
+              0.0,
+              1.0,
+              -20.7182145,
+              0.0,
+              -1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature005",
+            "rgb": [
+              228,
+              148,
+              60
+            ],
+            "label": "plate_A",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#75119",
+            "placement": [
+              1.0,
+              -0.0,
+              -0.0,
+              -0.95,
+              0.0,
+              0.0,
+              -1.0,
+              -24.2182145,
+              0.0,
+              1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature006",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H24_L",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#75846",
+            "placement": [
+              1.0,
+              -0.0,
+              -0.0,
+              -5.0,
+              0.0,
+              0.0,
+              -1.0,
+              -25.9682145,
+              0.0,
+              1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature007",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H24_R",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#75852",
+            "placement": [
+              1.0,
+              -0.0,
+              -0.0,
+              3.1,
+              0.0,
+              0.0,
+              -1.0,
+              -25.9682145,
+              0.0,
+              1.0,
+              0.0,
+              24.349868
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature008",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H25_1",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76578",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              -4.9497475,
+              0.0,
+              1.0,
+              0.0,
+              -5.1679619,
+              0.0,
+              0.0,
+              1.0,
+              3.9497065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature009",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H26_1",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76584",
+            "placement": [
+              0.9286646,
+              0.3709205,
+              -0.0,
+              17.4393076,
+              4e-07,
+              -9e-07,
+              -1.0,
+              -22.5181559,
+              -0.3709205,
+              0.9286646,
+              -1e-06,
+              30.7823711
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature010",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H27_1",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76589",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              17.4393076,
+              4e-07,
+              9e-07,
+              1.0,
+              20.8818441,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              30.7824154
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature011",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H25_2",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76594",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              -4.9497475,
+              0.0,
+              1.0,
+              0.0,
+              4.731533,
+              0.0,
+              0.0,
+              1.0,
+              3.9497065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature012",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H26_2",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76599",
+            "placement": [
+              0.9286646,
+              0.3709205,
+              -0.0,
+              13.7673818,
+              4e-07,
+              -9e-07,
+              -1.0,
+              -22.5181466,
+              -0.3709205,
+              0.9286646,
+              -1e-06,
+              21.5890605
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature013",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H27_2",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76604",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              13.7673818,
+              4e-07,
+              9e-07,
+              1.0,
+              20.8818534,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              21.5891047
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature014",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H25_3",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76609",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              4.9497475,
+              0.0,
+              1.0,
+              0.0,
+              4.731533,
+              0.0,
+              0.0,
+              1.0,
+              3.9497065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature015",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H26_3",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76614",
+            "placement": [
+              0.9286646,
+              0.3709205,
+              -0.0,
+              22.9606924,
+              4e-07,
+              -9e-07,
+              -1.0,
+              -22.5181428,
+              -0.3709205,
+              0.9286646,
+              -1e-06,
+              17.9171347
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature016",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H27_3",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76619",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              22.9606924,
+              4e-07,
+              9e-07,
+              1.0,
+              20.8818572,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              17.9171789
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature017",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H25_4",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76624",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              4.9497475,
+              0.0,
+              1.0,
+              0.0,
+              -5.1679619,
+              0.0,
+              0.0,
+              1.0,
+              3.9497065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature018",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H26_4",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76629",
+            "placement": [
+              0.9286646,
+              0.3709205,
+              -0.0,
+              26.6326182,
+              4e-07,
+              -9e-07,
+              -1.0,
+              -22.5181522,
+              -0.3709205,
+              0.9286646,
+              -1e-06,
+              27.1104453
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature019",
+            "rgb": [
+              134,
+              113,
+              75
+            ],
+            "label": "H27_4",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#76634",
+            "placement": [
+              0.9286646,
+              -0.3709205,
+              0.0,
+              26.6326182,
+              4e-07,
+              9e-07,
+              1.0,
+              20.8818478,
+              -0.3709205,
+              -0.9286646,
+              1e-06,
+              27.1104896
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature020",
+            "rgb": [
+              131,
+              105,
+              94
+            ],
+            "label": "H28_1",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#77928",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              -8.8,
+              0.0,
+              0.0,
+              -1.0,
+              -18.4182145,
+              0.0,
+              1.0,
+              0.0,
+              14.0997065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature021",
+            "rgb": [
+              131,
+              105,
+              94
+            ],
+            "label": "H28_2",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#77934",
+            "placement": [
+              1.0,
+              0.0,
+              0.0,
+              -8.8,
+              0.0,
+              0.0,
+              -1.0,
+              -18.4182145,
+              0.0,
+              1.0,
+              0.0,
+              34.5997065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature022",
+            "rgb": [
+              131,
+              105,
+              94
+            ],
+            "label": "H28_3",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#77939",
+            "placement": [
+              1.0,
+              -0.0,
+              0.0,
+              -12.6,
+              0.0,
+              0.0,
+              1.0,
+              17.9817855,
+              -0.0,
+              -1.0,
+              0.0,
+              14.0997065
+            ],
+            "solid_count": 1,
+            "children": []
+          },
+          {
+            "name": "Part__Feature023",
+            "rgb": [
+              131,
+              105,
+              94
+            ],
+            "label": "H28_4",
+            "type": "Part::Feature",
+            "visible": true,
+            "step_occurrence": "#77944",
+            "placement": [
+              1.0,
+              -0.0,
+              0.0,
+              -12.6,
+              0.0,
+              0.0,
+              1.0,
+              17.9817855,
+              -0.0,
+              -1.0,
+              0.0,
+              34.5997065
+            ],
+            "solid_count": 1,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "projection_runtime": {
+    "qt_threads": 1,
+    "timeout_seconds": 300
+  },
+  "freecad": "26.3.0",
+  "occ": "8.0.2",
+  "qt": "6.11.3",
+  "file": "SO101-A04P.FCStd",
+  "sha256": "3de44b0eeed8ed1614b4d158562e07876603d38a8c2101aaead02abf39155a10"
+}

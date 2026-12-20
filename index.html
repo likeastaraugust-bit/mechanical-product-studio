@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技能原理 · Mechanical Product Studio</title>
+<meta name="description" content="Mechanical Product Studio 是面向机械臂及配件的项目级 Codex Skill。了解选品、建模、拆装、出图与独立评审，体验 SO-101 并下载图册与模型。">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css"><script src="site/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img src="site/mark.svg" alt="" width="36" height="36">Mechanical Product Studio</a>
+<nav aria-label="主导航"><a aria-current="page" href="index.html">技能原理</a><a href="studio.html">SO-101 专题</a><a href="resources.html">资源中心</a></nav>
+<a class="git" href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap intro">
+<div><div class="kicker">CODEX SKILL　 /　 机械臂与配件</div>
+<h1>从产品名录到<br><span>可评审的工程样件</span></h1>
+<p>Mechanical Product Studio 把选品、建模、拆装和出图串成一套工作流。先做一个完整总成，独立评审后，再由你决定是否批量制作。</p>
+<div class="actions"><a class="btn" href="#workflow">查看五步流程　↓</a><a class="btn alt" href="#structure">浏览技能文件</a></div></div>
+<figure><img fetchpriority="high" width="660" height="524" src="site/assembly.svg" alt="同一套法兰与紧固件可以生成装配模型、拆装动画和工程图"><figcaption>FIG. 01　 /　 法兰总成示意</figcaption></figure>
+</div></section>
+<section class="wrap use"><h2>什么时候用？</h2>
+<div><svg viewBox="0 0 44 44" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 6h19l6 6v10M25 6v7h6M6 6v30h14M12 15h7m-7 6h9m-9 6h4 M36 29a8 8 0 1 1-16 0 8 8 0 1 1 16 0M34 35l5 5"/></svg><div><h3>拿到一批产品名录</h3><p>比较资料完整度、拆装展示价值和改装潜力，决定先做哪一款。</p></div></div>
+<div><svg viewBox="0 0 44 44" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12L22 3l19 9-19 9zM3 22l19 9 19-9M3 32l19 9 19-9M3 12v4m38-4v4M22 21v5M22 31v5"/></svg><div><h3>想复原装配过程</h3><p>把 CAD 零件和手册步骤对应起来，检查安装方向和先后顺序。</p></div></div>
+<div><svg viewBox="0 0 44 44" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 7h38v30H3zM27 37v-7h14M8 29l16-16v16zM8 11h11M8 9v4m11-4v4M35 15a3 3 0 1 1-6 0 3 3 0 1 1 6 0M28 23h9"/></svg><div><h3>要开发夹具或转接件</h3><p>从安装面、孔位和紧固件入手，用同版模型与图纸核对接口。</p></div></div>
+</section>
+<section class="band" id="structure"><div class="wrap block">
+<div class="kicker">01　 /　 STRUCTURE</div><h2>一个 Skill，23 个文件</h2>
+<p class="lead">从 SKILL.md 开始。规则说明做什么、怎样验收，脚本和模板负责生成文件。每个产品的资料与成果单独保存在项目批次中。</p>
+<div class="browser">
+<div class="tree"><div class="path">.agents/skills/<b>mechanical-product-studio/</b></div><div id="tree"></div></div>
+<div class="detail" aria-live="polite"><div class="kicker" id="kind"></div><h3 id="filename"></h3><p id="function"></p>
+<h4>参与的步骤</h4><div id="related"></div><small>点击高亮步骤，查看对应的输入和产物。</small></div></div>
+</div></section>
+<section class="wrap block" id="workflow"><div class="kicker">02　 /　 WORKFLOW</div><h2>一套样件怎样做出来？</h2>
+<p class="lead">选一个步骤，看看工程师提供什么、Skill 做什么、最后留下什么。</p>
+<div id="step-list" aria-label="五步流程"><button aria-pressed="true"><svg viewBox="0 0 44 44" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 6h19l6 6v10M25 6v7h6M6 6v30h14M12 15h7m-7 6h9m-9 6h4 M36 29a8 8 0 1 1-16 0 8 8 0 1 1 16 0M34 35l5 5"/></svg><span>01</span>选品</button><button aria-pressed="false"><svg viewBox="0 0 44 44" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 13L22 4l17 9v18L22 40 5 31ZM5 13l17 9 17-9M22 22v18M13 17l17-9M5 31l17-9 17 9"/></svg><span>02</span>建模</button><button aria-pressed="false"><svg viewBox="0 0 44 44" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12L22 3l19 9-19 9zM3 22l19 9 19-9M3 32l19 9 19-9M3 12v4m38-4v4M22 21v5M22 31v5"/></svg><span>03</span>拆装</button><button aria-pressed="false"><svg viewBox="0 0 44 44" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 7h38v30H3zM27 37v-7h14M8 29l16-16v16zM8 11h11M8 9v4m11-4v4M35 15a3 3 0 1 1-6 0 3 3 0 1 1 6 0M28 23h9"/></svg><span>04</span>出图</button><button aria-pressed="false"><svg viewBox="0 0 44 44" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 6H7v33h29V6h-8M15 4h13v7H15ZM13 24l6 6 11-12"/></svg><span>05</span>评审</button></div>
+<div class="step" aria-live="polite">
+<div><h3 id="stage"></h3><dl id="io"></dl><p id="decision"></p></div>
+<figure><a id="preview" href="site/workflow.svg" target="_blank" rel="noopener"><img id="sample" alt="流程示意" src="site/workflow.svg"></a><figcaption id="caption"></figcaption></figure>
+</div>
+<div class="review"><b>样件交付后</b><p>只选一套，到此结束。需要批量时，你看过样件并明确批准本版范围后，其余总成才逐一制作、独立评审。缺少依据的尺寸标为待测，相关交付项暂停。</p></div>
+<div class="next"><a href="studio.html">操作 SO-101 样件　→</a><a href="resources.html">上手说明与资源　→</a></div>
+</section>
+</main>
+<footer><div class="wrap"><b>Mechanical Product Studio</b><div><a href="examples/so101/process/index.html">制作攻略</a><a href="NOTICE.md">许可与来源</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></div></footer>
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>机械臂工作室 · 拆装</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui;color:#133247;background:#f4f7f8}main{display:grid;grid-template-columns:1fr 310px;height:100dvh}section{position:relative;min-width:0;background:radial-gradient(ellipse at center,#fff,#dae5ea);overflow:hidden}canvas{display:block}aside{display:flex;flex-direction:column;padding:24px 19px;background:#fff;min-height:0}header{position:absolute;top:24px;left:4%;right:4%;pointer-events:none}small{color:#007769;font-weight:650;letter-spacing:.07em}h1{margin:5px 0;font-size:clamp(18px,2.3vw,32px)}p{margin:6px 0;color:#4b6271}footer{position:absolute;bottom:20px;left:4%;width:92%;padding:14px;border-radius:12px;background:#ffffffed;box-shadow:0 5px 24px #18354313}button{font:inherit;color:inherit;border:0;background:#eaf0f3;padding:7px 12px;cursor:pointer;border-radius:7px}button:hover{background:#d5e4e8}button.active,#play{background:#086e66;color:white}input{width:100%;margin:10px 0;accent-color:#0b7868}nav{flex:1;overflow:auto;margin:12px 0}nav button{width:100%;text-align:left;margin:2px 0}b{color:#086e66}#details{padding-top:10px;border-top:1px solid #dce4ea;max-height:42%;overflow:auto}#buttons{display:flex;gap:6px;flex-wrap:wrap}a{color:#06706c}@media(max-width:720px){main{grid-template-columns:1fr;grid-template-rows:65dvh auto;height:auto}aside{padding:14px}nav{max-height:180px}footer{bottom:10px;padding:10px}header{top:10px}button{padding:6px 8px;font-size:14px}#details{max-height:none}}
+</style><main><section id="view"><header><small>ARM STUDIO　 /　数字样件　 ·　mm</small><h1></h1><span id="note"></span></header>
+<footer><b id="stage"></b><input type="range" aria-label="拆装进度" id="seek" min="0" step=".001" value="0">
+<div id="buttons"><button id="play">播放拆解</button><button id="back">组装</button><button id="prev">上一步</button><button id="next">下一步</button><button id="end">爆炸</button><button id="home">复位</button></div></footer></section>
+<aside><small id="count"></small><p>拖动旋转，滚轮缩放，点击查接口。</p><nav></nav><div id="details"><strong></strong><p id="detail"></p><a target="_blank" rel="noopener">打开关联图纸 ↗</a></div></aside></main>
+<script>/*VENDOR*/</script><script>
+const D=/*DATA*/,T=CAD,$=s=>document.querySelector(s),host=$('#view'),V=(...a)=>new T.Vector3(...a),scene=new T.Scene(),cam=new T.OrthographicCamera(-1,1,1,-1,.01,1e6),r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+host.append(r.domElement);r.setPixelRatio(Math.min(devicePixelRatio,2));cam.up.set(0,0,1);
+const controls=new T.OrbitControls(cam,r.domElement),box=new T.Box3(),nav=$('nav'),meshes=[],buttons=[];
+scene.add(new T.HemisphereLight(0xffffff,0xb3c7d9,1.95));let sun=new T.DirectionalLight(0xfff7ec,2.3);sun.position.set(3,-4,7);scene.add(sun);
+$('h1').textContent=D.title;document.title=D.title;$('#note').textContent=D.note;$('#count').textContent='零部件　/　'+D.parts.length+' 个实例';
+for(const [i,p] of D.parts.entries()){
+ const bytes=T.unzlibSync(Uint8Array.from(atob(p.mesh),c=>c.charCodeAt(0))),g=new T.BufferGeometry();
+ g.setAttribute('position',new T.BufferAttribute(new Float32Array(bytes.buffer,0,p.n),3));g.setIndex(new T.BufferAttribute(new Uint32Array(bytes.buffer,p.n*4),1));g.computeVertexNormals();g.computeBoundingBox();
+ const m=new T.Mesh(g,new T.MeshStandardMaterial({color:p.color,side:T.DoubleSide,roughness:.6,metalness:.14}));scene.add(m);meshes.push(m);
+ const edges=new T.LineSegments(new T.EdgesGeometry(g,27),new T.LineBasicMaterial({color:0x142d42,transparent:true,opacity:.24}));m.add(edges);
+ box.union(g.boundingBox);box.union(g.boundingBox.clone().translate(V(...p.move)));
+ const b=document.createElement('button');b.textContent=String(i+1).padStart(2,'0')+'　'+p.name;b.onclick=()=>pick(i);nav.append(b);buttons.push(b);
+}
+const c=box.getCenter(V()),size=box.getSize(V()).length(),steps=Math.max(...D.parts.map(p=>p.stage)),slider=$('#seek');slider.max=steps;
+function resize(){const w=host.clientWidth,h=host.clientHeight,top=$('header').offsetHeight+$('header').offsetTop+8,bot=$('footer').offsetHeight+(h-($('footer').offsetTop+$('footer').offsetHeight))+10,k=size*.52*Math.max(h/Math.max(h-top-bot,120),h/w),delta=(top-bot)*k/h;cam.top=k+delta;cam.bottom=-k+delta;cam.left=-k*w/h;cam.right=-cam.left;cam.updateProjectionMatrix();r.setSize(w,h);draw()}
+function fit(){cam.position.copy(c).addScaledVector(V(...(D.view||[1,-1.6,1.2])).normalize(),size*3);controls.target.copy(c);cam.zoom=1;cam.updateProjectionMatrix();controls.update()}
+function draw(){r.render(scene,cam)}
+function pick(i){const p=D.parts[i];meshes.forEach((m,j)=>{m.material.emissive.setHex(i===j?0x583409:0);buttons[j].classList.toggle('active',i===j)});$('strong').textContent=p.id+'　'+p.name;$('#detail').textContent=p.info+'　·　'+p.grade;let a=$('a');a.hidden=!p.drawing;if(p.drawing)a.href=p.drawing;else a.removeAttribute('href');draw()}
+let pos=0,dir=0,last=null,frame=null;
+function seek(v,reverse=v<pos){pos=Math.max(0,Math.min(steps,v));slider.value=pos;let group=Math.ceil(pos);const moving=D.parts.filter(p=>p.stage===group);
+ D.parts.forEach((p,i)=>{let t=p.stage?Math.min(1,Math.max(0,pos+1-p.stage)):0;meshes[i].position.set(...p.move).multiplyScalar(t*t*(3-2*t))});
+ $('#stage').textContent=!group?'装配状态':(pos===steps?'完全展开　':'')+group+' / '+steps+'　'+(reverse?(moving[0].reverse||'逆向装回 · '+moving[0].name):moving[0].action);draw()}
+function stop(){cancelAnimationFrame(frame);dir=0;$('#play').textContent='播放拆解'}
+function tick(now){if(!dir)return;if(last===null)last=now;seek(pos+dir*Math.min(Math.max(0,now-last),80)/1450);last=now;if(dir>0?pos===steps:pos===0)stop();else frame=requestAnimationFrame(tick)}
+function start(d){if(dir)return stop();if(pos===(d===1?steps:0))seek(steps-pos);dir=d;last=null;$('#play').textContent='暂停';frame=requestAnimationFrame(tick)}
+$('#play').onclick=()=>start(1);$('#back').onclick=()=>{stop();start(-1)};slider.oninput=()=>{stop();seek(+slider.value)};
+$('#prev').onclick=()=>{stop();seek(Math.ceil(pos)-1)};$('#next').onclick=()=>{stop();seek(Math.floor(pos)+1)};$('#end').onclick=()=>{stop();seek(steps)};$('#home').onclick=()=>{stop();fit();seek(0);pick(0)};
+const ray=new T.Raycaster();let down;r.domElement.onpointerdown=e=>down=[e.clientX,e.clientY];r.domElement.onclick=e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;let a=r.domElement.getBoundingClientRect();ray.setFromCamera({x:2*(e.clientX-a.left)/a.width-1,y:1-2*(e.clientY-a.top)/a.height},cam);const hit=ray.intersectObjects(meshes,false)[0];if(hit)pick(meshes.indexOf(hit.object))};
+controls.addEventListener('change',draw);fit();resize();new ResizeObserver(resize).observe(host);pick(0);seek(0);window.studio={seek,stop,steps,positions:()=>meshes.map(m=>m.position.toArray())};if(D.auto)start(1)
+</script></html>

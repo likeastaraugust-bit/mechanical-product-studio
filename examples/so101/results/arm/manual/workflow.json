@@ -1,0 +1,5525 @@
+{
+  "audit": {
+    "public_revision": "141aea7bcac2744d92998e30268c413202a56f96",
+    "production_release": false,
+    "unit": "mm",
+    "revision": "R1",
+    "scope": "公开资料复原 · 设计评审与试验用。仅演示，不能驱动实机。"
+  },
+  "sources": {
+    "T": [
+      "TheRobotStudio · 物料、打印及锁定模型",
+      "https://github.com/TheRobotStudio/SO-ARM100/tree/141aea7bcac2744d92998e30268c413202a56f96"
+    ],
+    "H": [
+      "LeRobot · 机械臂装配与调试",
+      "https://huggingface.co/docs/lerobot/so101"
+    ],
+    "HR": [
+      "LeRobot · 本次对照的装配原文",
+      "https://github.com/huggingface/lerobot/blob/7b8becc3678ce997f3ed942d2f46db538642b266/docs/source/so101.mdx#L231-L355"
+    ],
+    "N": [
+      "上游相机架 · 螺母槽补装方法",
+      "https://github.com/TheRobotStudio/SO-ARM100/blob/141aea7bcac2744d92998e30268c413202a56f96/Optional/SO101_Wrist_Cam_Hex-Nut_Mount_32x32_UVC_Module/README.md#L20-L51"
+    ],
+    "W": [
+      "Waveshare · 主从臂图解",
+      "https://www.waveshare.net/wiki/SO-ARM100/101_%E5%A5%97%E4%BB%B6%E7%BB%84%E8%A3%85"
+    ],
+    "S": [
+      "Seeed Studio · 型号、供电、照片",
+      "https://wiki.seeedstudio.com/robotics/soarm_physical_ai_course_chapter_6/"
+    ],
+    "RF": [
+      "Robonine · 从臂装配",
+      "https://robonine.com/docs/so-arm101/follower/"
+    ],
+    "RL": [
+      "Robonine · 主臂装配",
+      "https://robonine.com/docs/so-arm101/leader/"
+    ],
+    "M": [
+      "模型实测与差异表",
+      "装配来源与差异.md"
+    ],
+    "P": [
+      "项目试配与检查建议",
+      "装配来源与差异.md"
+    ]
+  },
+  "prep": [
+    [
+      "P01",
+      "先认件，再清理",
+      "比对 A01、A02 和采购包标签。按实际头型备 0 号、1 号十字或内六角工具，另备卡尺、分格盘、标签、台夹、支承块。除去舵盘座、槽口和线夹内的支撑。先用舵机试规核打印件，018 只检外挂板工艺。",
+      "T H RF"
+    ],
+    [
+      "P02",
+      "隔离两套电源",
+      "每臂用一块对应板、一条数据线和一路匹配电源。核对具体型号、电压、极性和电流能力。普通 7.4 V 级主臂禁接 12 V。USB 不替代舵机供电。按实板说明分辨端口，记录主从，不照抄样例端口。",
+      "T H S"
+    ],
+    [
+      "P03",
+      "单机写号，断电换线",
+      "先确认有无预设 ID。需写入时按所用 LeRobot 版本的 lerobot-setup-motors 提示，每次只接这一台舵机。常见提示顺序为 6 到 1。等写入结束后断电再换接，回读 ID 和波特率。两臂各自使用 1 到 6。",
+      "H RF RL"
+    ],
+    [
+      "P04",
+      "预排线，保护接口",
+      "全链断电后按号摆件。核对每臂的六段总线和板卡，给两端贴标。先辨清驱动盘的花键和松置的背盘。用实际插头和工具试过窗，不拉线芯，不用螺钉纠偏。",
+      "W S RF P"
+    ]
+  ],
+  "post": [
+    [
+      "E01",
+      "断电检查",
+      "每臂先用两只合适的台夹在稳定平面固定。用支承块托住臂段，去掉载荷和外挂，查螺钉、插头、夹点、止挡、线夹和松量。控制器与工具有冲突即停止。",
+      "S T P"
+    ],
+    [
+      "E02",
+      "核对总线",
+      "确认硬件和铭牌相符后，由合格人员按该套件手册逐臂核对六个 ID。若下游失联，断电后从首个丢失节点的上一连接查起。检查标签、供电、型号和波特率。",
+      "H RF S"
+    ],
+    [
+      "E03",
+      "分别校准",
+      "先读 E04。按实际版本的 lerobot-calibrate 提示为每臂建立独立校准档。整臂标识与舵机 ID 分开。只有厂家流程允许且确认已卸力时，才按提示检查中位与行程。不得用力掰动。",
+      "H M P"
+    ],
+    [
+      "E04",
+      "J5 是校准例外",
+      "对照版本的范围采集会跳过 wrist_roll。软件给定的编码器范围不能证明带线能连续转动。不要为取满范围手动绕腕一圈。拆改关节后按本机流程重校。",
+      "H M"
+    ],
+    [
+      "E05",
+      "空载、小幅、先单轴",
+      "清空工作区，人员避开运动范围，保证可立即断电。先单臂逐轴检查方向，再小幅核对主从响应。异常响动、绞线、错向、发热、抖动或失联即停止并断电检查。",
+      "S RF RL P"
+    ]
+  ],
+  "reverse": [
+    [
+      "D01",
+      "支承与隔离",
+      "停止控制，移除载荷，支承臂段，断开驱动电源及数据。保留台夹。记录盘位、线夹、板型和插接。完全拆解时先退板组件，局部维修可保留不挡路的板。"
+    ],
+    [
+      "D02-F",
+      "从臂末端",
+      "先取外挂。支承活动爪，分侧收好八颗外圈件和背盘。退出 J6 中心件、舵盘和机身紧固件，释放线束，取下 J6 和槽内螺母。即使 J6 已卸，负 X 侧仍须先核侧送和退出通路。确认后从腔内卸 J5 外圈，分离固定爪。只补螺母可按 N 让活动爪随 J6 一起退出。"
+    ],
+    [
+      "D02-L",
+      "主臂末端",
+      "支承扳机，拆四颗外圈件。标记舵盘，释放 J5 至 J6 的线束，取 J6 及盘，收好可能存在的背盘。沿斜孔退手柄紧固件，确认无卡滞后移出手柄，即使 J6 已卸，负 X 侧仍须先核侧送和退出通路，确认后从腕腔退 J5 外圈。"
+    ],
+    [
+      "D03",
+      "腕部模块",
+      "先托住 003 和 J5，释放线束，再卸 J4 两侧各四颗，取下预装腕架。分离 J5 的单盘和前侧两颗机身件。再退 J4 的中心件、双盘、四颗机身件和 013。保护两只插头。"
+    ],
+    [
+      "D04",
+      "小臂与大臂",
+      "由远及近。托小臂，释线后卸 J3 外圈八颗。拆 J3、双盘及机身件。再拆 J2 外圈八颗、大臂、J2 及盘，释放 010。每个松置盘单独收纳。"
+    ],
+    [
+      "D05",
+      "回转架与底座",
+      "退 J1 上下八颗外圈件，沿导向取 009。退 006 两侧紧固件，托住 J1，卸上下四颗并收线。拆卸双盘和驱动端中央件。最后解除台夹，变更夹持前另加可靠支承。"
+    ],
+    [
+      "D06",
+      "复装前的判断",
+      "按工序、头型、牙型和长度分袋。检查裂纹、滑牙、线皮和端子锁止。遇到滑牙不能靠加大拧紧力补救。按原记录复装并重新检查间隙、总线和校准。"
+    ]
+  ],
+  "wires": [
+    [
+      "board",
+      "motor1",
+      97,
+      "经底座中口至板侧。给插头保留拔出空间。"
+    ],
+    [
+      "motor1",
+      "motor2",
+      90,
+      "由 006 侧夹上行，检查回转两端的松量。"
+    ],
+    [
+      "motor2",
+      "motor3",
+      91,
+      "沿大臂 011 外侧的线夹通过。"
+    ],
+    [
+      "motor3",
+      "motor4",
+      92,
+      "小臂侧夹与 013 同侧，检查折肘时的夹点。"
+    ],
+    [
+      "motor4",
+      "motor5",
+      93,
+      "从 003 底口经矩形窗到 J5，检查腕部俯仰。"
+    ],
+    [
+      "motor5",
+      "motor6",
+      94,
+      "从 003 底口引至 J6，滚转和开合时不得拉住插头。"
+    ]
+  ],
+  "axes": [
+    [
+      "J1",
+      "底座回转",
+      "shoulder_pan",
+      "C044 · 191∶1",
+      "005 + 006",
+      "009"
+    ],
+    [
+      "J2",
+      "肩部俯仰",
+      "shoulder_lift",
+      "C001 · 345∶1",
+      "009 + 010",
+      "011"
+    ],
+    [
+      "J3",
+      "肘部俯仰",
+      "elbow_flex",
+      "C044 · 191∶1",
+      "011",
+      "012"
+    ],
+    [
+      "J4",
+      "腕部俯仰",
+      "wrist_flex",
+      "C046 · 147∶1",
+      "012 + 013",
+      "003"
+    ],
+    [
+      "J5",
+      "腕部滚转",
+      "wrist_roll",
+      "C046 · 147∶1",
+      "003",
+      "主 014 / 从 001"
+    ],
+    [
+      "J6",
+      "末端开合",
+      "gripper",
+      "C046 · 147∶1",
+      "主 014 / 从 001",
+      "主 016 / 从 002"
+    ]
+  ],
+  "holds": [
+    [
+      "对齐",
+      "J1 偏心",
+      "当前模型偏心约 0.202 mm，超过 Ø3.00 圆杆在 R1.60 孔弧的 0.10 mm 名义径向余量。J2、J3 的 R1.50 小口也没有额外余量。确认轴线、孔位与实际杆径。"
+    ],
+    [
+      "孔轴",
+      "J3 机身",
+      "011 的 +Z 排 C054、C058 与舵机孔轴相差约 0.0849 mm。沿后者放入 Ø2.00 试棒，和 011 各相交约 0.343 mm³。实测孔轴和杆径，不能强锁或擅自扩孔。"
+    ],
+    [
+      "支承",
+      "J4 叉口",
+      "003 两耳内距 36.20 mm，简化舵机两盘外端距 36.40 mm。不得以拧紧方式拉开打印双耳。先查实物盘和肩面。"
+    ],
+    [
+      "工具",
+      "J5 负 X 侧",
+      "主 014 的 C035、C037 和从 001 的 C049、C051 有遮挡。两臂在 J6 未装时仍无法沿轴线直入 Ø2 试棒。核实侧送、驱动和退出路径，未核前停止。"
+    ],
+    [
+      "手柄",
+      "014 与 015",
+      "凸轨顶 Z 41.85，槽顶 Z 41.75。交付姿态相交约 29.387 mm³，不能作为过盈设计。斜孔 Ø1.20 没有加工成螺纹的依据。"
+    ],
+    [
+      "板卡",
+      "007 或 008",
+      "006 与 007 在参考姿态相交 141.242 mm³。007 的 R2.50 为部分弧，Z = 0 面朝 PCB，名义间隔 2 mm。008 内列两处沉孔的 Ø3.60 同轴试探圆柱受扣边遮挡约 0.359 mm，必须实核头部和工具通路。"
+    ],
+    [
+      "外挂",
+      "004 或 017",
+      "M3×8 只是假设。名义伸出 8 − (4 − 2) − 3.5 − 2.4 = +0.10 mm。只计板、沉孔、壁厚公差为 -0.10 至 +0.30 mm。单侧径向错位可能达 0.103 mm，大于 0.10 mm 名义最小余量。先用 018 试片核工艺。"
+    ],
+    [
+      "避让",
+      "活动爪与 J6",
+      "两板在有限姿态下离活动爪最小 1.517 mm，名义直杆离 J6 最小 0.900 mm。未含真实头型、线缆、手和载荷，禁止据此加长紧固件。"
+    ],
+    [
+      "换爪",
+      "F-J5 与 F-J6",
+      "F-J5 解除固定爪和 J5 的连接，整套末端含 J6 一起离开。F-J6 仅拆活动爪，保留 J6 与固定爪。止口、端面、螺纹、深度、相位和真实行程未测，两种转接件均禁发。"
+    ]
+  ],
+  "routes": {
+    "leader-waveshare-none": [
+      {
+        "id": "C01",
+        "title": "让 J1 坐稳",
+        "en": "Seat J1 in the base",
+        "add": [
+          "base",
+          "motor1"
+        ],
+        "focus": [
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "005"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先排好通板和通 J2 的两条线。辨清带齿输出端朝上，装双盘，只锁输出端中心。J1 入 005 中央腔，机身上下各两颗。",
+        "check": "上、下孔组横距分别为 21.00 和 20.50 mm。核对方向与腔宽，原模型存在局部穿插。",
+        "reverse": "托住 J1，退机身上下四颗，护住线束退出，再按原次序收好盘和中心件。底座最后松夹。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor1"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C02",
+        "title": "套底座支座",
+        "en": "Fit the base carrier",
+        "add": [
+          "base_motor"
+        ],
+        "focus": [
+          "base_motor",
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "005"
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "operation": "让 006 跨过 005 两侧，对准两只侧孔。板侧线经中口退出，另一条沿支座侧夹上行。两侧各上一个连接件。",
+        "check": "叉口 34.90 对外宽 34.70 mm。只算宽度的总间隙 0.04～0.36 mm。不能用宽度合格替代孔轴检查。",
+        "reverse": "先从卡线位释放线束，拆两侧各一颗，直退支座，不拉接头。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "base_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗"
+      },
+      {
+        "id": "C03",
+        "title": "合上回转架",
+        "en": "Couple the pan yoke",
+        "add": [
+          "shoulder"
+        ],
+        "focus": [
+          "shoulder",
+          "motor1"
+        ],
+        "drawings": [
+          "009",
+          "005"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "沿 009 内侧导向水平跨入 J1 双盘，叉耳一侧对驱动盘，另一侧对背盘。对孔后上、下各四颗外圈件。",
+        "check": "模型孔组偏心约 0.202 mm，名义径向余量只有 0.10 mm。对不上孔先停检，不能强拧拉正。",
+        "reverse": "托住 009，收回上下八颗外圈件，稳住松置背盘，沿导向退出。",
+        "sources": [
+          "H",
+          "W",
+          "M"
+        ],
+        "move": [
+          "shoulder"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C04",
+        "title": "辨认肩座线夹",
+        "en": "Locate the shoulder holder",
+        "add": [
+          "shoulder_motor"
+        ],
+        "focus": [
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "010",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "将 010 套到 009 对应台面，线夹朝上行线一侧。此处先定位，下一步由 J2 的壳体连接共同固定。",
+        "check": "010 与 013 的扣位不同。按图号和侧面线夹核件，不能只凭两排孔认件。",
+        "reverse": "确认 J2 已退出，先松线夹，再将 010 与 009 分开。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "P"
+        ],
+        "move": [
+          "shoulder_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "本步不另计螺钉"
+      },
+      {
+        "id": "C05",
+        "title": "装肩部 J2",
+        "en": "Seat the shoulder servo",
+        "add": [
+          "motor2"
+        ],
+        "focus": [
+          "motor2",
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "009",
+          "010"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "备 J2 双盘，锁驱动端中心件。由开口放入，009 与 010 分别承接两颗机身件。接入 J1 来线，给 J3 留一路。",
+        "check": "两套零件的局部 Z 正向相反。看实物孔口、插头出口与减速比，不按屏幕上下认面。",
+        "reverse": "断电释放两端连接，托住舵机，分侧退四颗机身件并收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor2"
+        ],
+        "wire": 1,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C06",
+        "title": "对接大臂",
+        "en": "Fit the upper arm",
+        "add": [
+          "upper"
+        ],
+        "focus": [
+          "upper",
+          "motor2"
+        ],
+        "drawings": [
+          "011",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "把 011 的线夹转向线束。双耳沿导向跨入 J2 两盘，外圈分别四颗。把向肘部的线引至大臂外侧。",
+        "check": "两侧小口为 R1.50 圆弧，对 Ø3 杆无额外径向余量。检查盘位和孔口，防止压迫线束。",
+        "reverse": "托住大臂和背盘，释放大臂线夹，取下两侧外圈件，再退 011。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "upper"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C07",
+        "title": "装肘部 J3",
+        "en": "Seat the elbow servo",
+        "add": [
+          "motor3"
+        ],
+        "focus": [
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "011"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "在 011 远端凹座装入带双盘的 J3，驱动端中心一颗，机壳两侧各两颗。接 J2 来线，预留通 J4 的一端。",
+        "check": "+Z 排偏约 0.085 mm。沿 J3 孔轴的 Ø2 试棒在 C054、C058 均干涉。实测杆径与孔轴，试不通即停，勿强锁或扩孔。",
+        "reverse": "记录插头面，释放线束，退两侧机身件，支承舵机并分别收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor3"
+        ],
+        "wire": 2,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C08",
+        "title": "接小臂过肘",
+        "en": "Fit the forearm",
+        "add": [
+          "forearm"
+        ],
+        "focus": [
+          "forearm",
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "012",
+          "011"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "线槽朝线束，沿 012 内导向跨入 J3 两盘。先查两面就位，再装每侧四颗外圈件。",
+        "check": "小孔 R1.50。负 Z 面有斜切，扩口深度不同。折肘时灯照确认线缆不受夹压。",
+        "reverse": "托小臂，先解除折返线束，再退 J3 两侧八颗，稳住支承盘。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "forearm"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C09",
+        "title": "合腕座和 J4",
+        "en": "Fit J4 and its holder",
+        "add": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "focus": [
+          "wrist_motor",
+          "motor4",
+          "forearm"
+        ],
+        "drawings": [
+          "013",
+          "012"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先将 013 套在 012 末端，两处线夹同侧。接 J3 来线并留 J5 一端，装双盘和 J4。机身件两颗落在 012，两颗落在 013。",
+        "check": "确认 J4 双盘与线夹，驱动端中心只装一颗。下一步在旁边单独准备 003 和 J5。",
+        "reverse": "腕架分离后再松下一段线，托住 J4，退机身四颗、收盘并取 013。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "wire": 3,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C10",
+        "title": "在台面预装 J5",
+        "en": "Build the roll module",
+        "add": [
+          "wrist",
+          "motor5"
+        ],
+        "focus": [
+          "wrist",
+          "motor5"
+        ],
+        "drawings": [
+          "003"
+        ],
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "operation": "把 003 当作独立小总成。预穿 J4 来线和通 J6 的线，J5 入腔，前面只用两颗机身件。只装输出盘，锁中心一颗。",
+        "check": "J5 无背盘。按 003 核两孔和过线窗，旧总装的腕架型号不同。此时不把 003 锁到 J4。",
+        "reverse": "在已卸的 003 上取单盘、退前方两颗，从宽口护住插头退出 J5。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C11",
+        "title": "腕架跨入 J4",
+        "en": "Attach the wrist module",
+        "add": [],
+        "focus": [
+          "wrist",
+          "motor5",
+          "motor4"
+        ],
+        "drawings": [
+          "003",
+          "012",
+          "013"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "将已装 J5 的 003 与 J4 对齐。矩形窗与接线口同侧，理好 J4 至 J5 的线，双耳每侧四颗接盘。",
+        "check": "内距 36.20 对简化盘距 36.40 mm。停检背盘侧和走线空间。不要将这八颗重复计入 J5。",
+        "reverse": "先支承整个腕架与 J5，释放 J4 至 J5 线，然后交替卸下两侧八颗，再整体移开。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": 4,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "L01",
+        "title": "主腕上盘",
+        "en": "Mount the leader wrist",
+        "add": [
+          "grip"
+        ],
+        "focus": [
+          "grip",
+          "motor5"
+        ],
+        "drawings": [
+          "014",
+          "003",
+          "A03"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "把 014 的 Z = 0 面贴 J5 输出盘。先查腕腔和上壁能否让工具和外圈四颗通过，核实前暂停接合。",
+        "check": "扩口 C035、C037 对应小口 C034、C036，位于负 X 侧，即使 J6 未装，直送仍被挡住。实核侧向送入和驱动通路。",
+        "reverse": "确认 J6 和手柄已移出，支承 014，核对退件通路后卸外圈四颗并离开 J5。",
+        "sources": [
+          "H",
+          "HR",
+          "S",
+          "M"
+        ],
+        "move": [
+          "grip"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "L02",
+        "title": "试配手柄斜槽",
+        "en": "Trial-fit the handle",
+        "add": [
+          "handle"
+        ],
+        "focus": [
+          "grip",
+          "handle"
+        ],
+        "drawings": [
+          "015",
+          "014",
+          "A03"
+        ],
+        "counts": [
+          1,
+          0,
+          0
+        ],
+        "operation": "沿定位轨试对 015。查槽顶和两斜边，再沿 Ø4 与 Ø2.20 同轴通道检查 014 的 Ø1.20 底孔。教程给出一颗 M2×6。",
+        "check": "轨顶与槽顶叠入 0.10 mm。确认版本、孔深、头型和底孔成形方法，停检期间不得硬压或拧入。",
+        "reverse": "支承手柄，沿原斜向通道退出紧固件，检查线缆和轨道后再滑出。",
+        "sources": [
+          "H",
+          "HR",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "handle"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 1 颗"
+      },
+      {
+        "id": "L03",
+        "title": "安放扳机驱动",
+        "en": "Seat the trigger servo",
+        "add": [
+          "motor6"
+        ],
+        "focus": [
+          "motor6",
+          "grip",
+          "handle"
+        ],
+        "drawings": [
+          "014",
+          "015",
+          "A03"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "机身两面各两颗，接好 J5 至 J6，驱动盘中央一颗。按实物确认背盘，指环只接有齿输出侧。",
+        "check": "H 和 RL 只述一只盘，W 图示双盘。模型有背盘，实际装法待核，检查与握把和线束的距离。",
+        "reverse": "先记录背盘与输出盘，释放插头，卸中心及机身紧固件，取 J6。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor6"
+        ],
+        "wire": 5,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "L04",
+        "title": "校扳机相位",
+        "en": "Clock the trigger",
+        "add": [
+          "trigger"
+        ],
+        "focus": [
+          "trigger",
+          "motor6",
+          "handle"
+        ],
+        "drawings": [
+          "016",
+          "015",
+          "A03"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "让 016 的 Z = 0 面朝驱动盘，沉孔朝外。按极角和盘位对四孔，单侧四颗。固定手柄随腕，扳机绕 J6 转动。",
+        "check": "第一孔 58.70°。核实螺钉头能进入 Ø5.20 沉孔。空载用试块检查摆动、线束与夹点，手指避开。",
+        "reverse": "支承指环，先卸驱动面的四颗外圈件，沿轴退出并标记盘位。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "trigger"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "B01-W",
+        "title": "对准微雪板柱",
+        "en": "Prepare the Waveshare module",
+        "add": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "focus": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "drawings": [
+          "007",
+          "006"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "先将板柱与 007 四角对位，A 面 Z = 0 朝 PCB，卡扣朝反面。接口随板卡一体显示。按实物板柱和随件紧固方式定位。",
+        "check": "PCB 基板与 A 面有约 2 mm 间隔。板柱与孔、卡扣与底座均需实测，孔口为部分弧，禁止按 M5 下单。",
+        "reverse": "若需分离板和安装板，确认紧固件或隔柱类型。接口保留在板上。",
+        "sources": [
+          "W",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "B02",
+        "title": "接入底座",
+        "en": "Dock controller at the base",
+        "add": [],
+        "focus": [
+          "mount",
+          "board",
+          "base_motor",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "007"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "断电检查后槽和插头触达方向。将预装组件与 006 对位，核对 J1 来线、USB 和电源插拔空间。",
+        "check": "006 与 007 模型重叠约 141.242 mm³，禁止压过干涉。按实际可达性确定先接线还是先入槽。",
+        "reverse": "先断电，支承板组件，拔下无载插头并解除扣位。按实际方向退出板组件。",
+        "sources": [
+          "W",
+          "RF",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "wire": 0,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      }
+    ],
+    "leader-seeed-none": [
+      {
+        "id": "C01",
+        "title": "让 J1 坐稳",
+        "en": "Seat J1 in the base",
+        "add": [
+          "base",
+          "motor1"
+        ],
+        "focus": [
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "005"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先排好通板和通 J2 的两条线。辨清带齿输出端朝上，装双盘，只锁输出端中心。J1 入 005 中央腔，机身上下各两颗。",
+        "check": "上、下孔组横距分别为 21.00 和 20.50 mm。核对方向与腔宽，原模型存在局部穿插。",
+        "reverse": "托住 J1，退机身上下四颗，护住线束退出，再按原次序收好盘和中心件。底座最后松夹。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor1"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C02",
+        "title": "套底座支座",
+        "en": "Fit the base carrier",
+        "add": [
+          "base_motor"
+        ],
+        "focus": [
+          "base_motor",
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "005"
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "operation": "让 006 跨过 005 两侧，对准两只侧孔。板侧线经中口退出，另一条沿支座侧夹上行。两侧各上一个连接件。",
+        "check": "叉口 34.90 对外宽 34.70 mm。只算宽度的总间隙 0.04～0.36 mm。不能用宽度合格替代孔轴检查。",
+        "reverse": "先从卡线位释放线束，拆两侧各一颗，直退支座，不拉接头。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "base_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗"
+      },
+      {
+        "id": "C03",
+        "title": "合上回转架",
+        "en": "Couple the pan yoke",
+        "add": [
+          "shoulder"
+        ],
+        "focus": [
+          "shoulder",
+          "motor1"
+        ],
+        "drawings": [
+          "009",
+          "005"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "沿 009 内侧导向水平跨入 J1 双盘，叉耳一侧对驱动盘，另一侧对背盘。对孔后上、下各四颗外圈件。",
+        "check": "模型孔组偏心约 0.202 mm，名义径向余量只有 0.10 mm。对不上孔先停检，不能强拧拉正。",
+        "reverse": "托住 009，收回上下八颗外圈件，稳住松置背盘，沿导向退出。",
+        "sources": [
+          "H",
+          "W",
+          "M"
+        ],
+        "move": [
+          "shoulder"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C04",
+        "title": "辨认肩座线夹",
+        "en": "Locate the shoulder holder",
+        "add": [
+          "shoulder_motor"
+        ],
+        "focus": [
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "010",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "将 010 套到 009 对应台面，线夹朝上行线一侧。此处先定位，下一步由 J2 的壳体连接共同固定。",
+        "check": "010 与 013 的扣位不同。按图号和侧面线夹核件，不能只凭两排孔认件。",
+        "reverse": "确认 J2 已退出，先松线夹，再将 010 与 009 分开。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "P"
+        ],
+        "move": [
+          "shoulder_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "本步不另计螺钉"
+      },
+      {
+        "id": "C05",
+        "title": "装肩部 J2",
+        "en": "Seat the shoulder servo",
+        "add": [
+          "motor2"
+        ],
+        "focus": [
+          "motor2",
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "009",
+          "010"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "备 J2 双盘，锁驱动端中心件。由开口放入，009 与 010 分别承接两颗机身件。接入 J1 来线，给 J3 留一路。",
+        "check": "两套零件的局部 Z 正向相反。看实物孔口、插头出口与减速比，不按屏幕上下认面。",
+        "reverse": "断电释放两端连接，托住舵机，分侧退四颗机身件并收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor2"
+        ],
+        "wire": 1,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C06",
+        "title": "对接大臂",
+        "en": "Fit the upper arm",
+        "add": [
+          "upper"
+        ],
+        "focus": [
+          "upper",
+          "motor2"
+        ],
+        "drawings": [
+          "011",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "把 011 的线夹转向线束。双耳沿导向跨入 J2 两盘，外圈分别四颗。把向肘部的线引至大臂外侧。",
+        "check": "两侧小口为 R1.50 圆弧，对 Ø3 杆无额外径向余量。检查盘位和孔口，防止压迫线束。",
+        "reverse": "托住大臂和背盘，释放大臂线夹，取下两侧外圈件，再退 011。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "upper"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C07",
+        "title": "装肘部 J3",
+        "en": "Seat the elbow servo",
+        "add": [
+          "motor3"
+        ],
+        "focus": [
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "011"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "在 011 远端凹座装入带双盘的 J3，驱动端中心一颗，机壳两侧各两颗。接 J2 来线，预留通 J4 的一端。",
+        "check": "+Z 排偏约 0.085 mm。沿 J3 孔轴的 Ø2 试棒在 C054、C058 均干涉。实测杆径与孔轴，试不通即停，勿强锁或扩孔。",
+        "reverse": "记录插头面，释放线束，退两侧机身件，支承舵机并分别收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor3"
+        ],
+        "wire": 2,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C08",
+        "title": "接小臂过肘",
+        "en": "Fit the forearm",
+        "add": [
+          "forearm"
+        ],
+        "focus": [
+          "forearm",
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "012",
+          "011"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "线槽朝线束，沿 012 内导向跨入 J3 两盘。先查两面就位，再装每侧四颗外圈件。",
+        "check": "小孔 R1.50。负 Z 面有斜切，扩口深度不同。折肘时灯照确认线缆不受夹压。",
+        "reverse": "托小臂，先解除折返线束，再退 J3 两侧八颗，稳住支承盘。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "forearm"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C09",
+        "title": "合腕座和 J4",
+        "en": "Fit J4 and its holder",
+        "add": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "focus": [
+          "wrist_motor",
+          "motor4",
+          "forearm"
+        ],
+        "drawings": [
+          "013",
+          "012"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先将 013 套在 012 末端，两处线夹同侧。接 J3 来线并留 J5 一端，装双盘和 J4。机身件两颗落在 012，两颗落在 013。",
+        "check": "确认 J4 双盘与线夹，驱动端中心只装一颗。下一步在旁边单独准备 003 和 J5。",
+        "reverse": "腕架分离后再松下一段线，托住 J4，退机身四颗、收盘并取 013。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "wire": 3,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C10",
+        "title": "在台面预装 J5",
+        "en": "Build the roll module",
+        "add": [
+          "wrist",
+          "motor5"
+        ],
+        "focus": [
+          "wrist",
+          "motor5"
+        ],
+        "drawings": [
+          "003"
+        ],
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "operation": "把 003 当作独立小总成。预穿 J4 来线和通 J6 的线，J5 入腔，前面只用两颗机身件。只装输出盘，锁中心一颗。",
+        "check": "J5 无背盘。按 003 核两孔和过线窗，旧总装的腕架型号不同。此时不把 003 锁到 J4。",
+        "reverse": "在已卸的 003 上取单盘、退前方两颗，从宽口护住插头退出 J5。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C11",
+        "title": "腕架跨入 J4",
+        "en": "Attach the wrist module",
+        "add": [],
+        "focus": [
+          "wrist",
+          "motor5",
+          "motor4"
+        ],
+        "drawings": [
+          "003",
+          "012",
+          "013"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "将已装 J5 的 003 与 J4 对齐。矩形窗与接线口同侧，理好 J4 至 J5 的线，双耳每侧四颗接盘。",
+        "check": "内距 36.20 对简化盘距 36.40 mm。停检背盘侧和走线空间。不要将这八颗重复计入 J5。",
+        "reverse": "先支承整个腕架与 J5，释放 J4 至 J5 线，然后交替卸下两侧八颗，再整体移开。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": 4,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "L01",
+        "title": "主腕上盘",
+        "en": "Mount the leader wrist",
+        "add": [
+          "grip"
+        ],
+        "focus": [
+          "grip",
+          "motor5"
+        ],
+        "drawings": [
+          "014",
+          "003",
+          "A03"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "把 014 的 Z = 0 面贴 J5 输出盘。先查腕腔和上壁能否让工具和外圈四颗通过，核实前暂停接合。",
+        "check": "扩口 C035、C037 对应小口 C034、C036，位于负 X 侧，即使 J6 未装，直送仍被挡住。实核侧向送入和驱动通路。",
+        "reverse": "确认 J6 和手柄已移出，支承 014，核对退件通路后卸外圈四颗并离开 J5。",
+        "sources": [
+          "H",
+          "HR",
+          "S",
+          "M"
+        ],
+        "move": [
+          "grip"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "L02",
+        "title": "试配手柄斜槽",
+        "en": "Trial-fit the handle",
+        "add": [
+          "handle"
+        ],
+        "focus": [
+          "grip",
+          "handle"
+        ],
+        "drawings": [
+          "015",
+          "014",
+          "A03"
+        ],
+        "counts": [
+          1,
+          0,
+          0
+        ],
+        "operation": "沿定位轨试对 015。查槽顶和两斜边，再沿 Ø4 与 Ø2.20 同轴通道检查 014 的 Ø1.20 底孔。教程给出一颗 M2×6。",
+        "check": "轨顶与槽顶叠入 0.10 mm。确认版本、孔深、头型和底孔成形方法，停检期间不得硬压或拧入。",
+        "reverse": "支承手柄，沿原斜向通道退出紧固件，检查线缆和轨道后再滑出。",
+        "sources": [
+          "H",
+          "HR",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "handle"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 1 颗"
+      },
+      {
+        "id": "L03",
+        "title": "安放扳机驱动",
+        "en": "Seat the trigger servo",
+        "add": [
+          "motor6"
+        ],
+        "focus": [
+          "motor6",
+          "grip",
+          "handle"
+        ],
+        "drawings": [
+          "014",
+          "015",
+          "A03"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "机身两面各两颗，接好 J5 至 J6，驱动盘中央一颗。按实物确认背盘，指环只接有齿输出侧。",
+        "check": "H 和 RL 只述一只盘，W 图示双盘。模型有背盘，实际装法待核，检查与握把和线束的距离。",
+        "reverse": "先记录背盘与输出盘，释放插头，卸中心及机身紧固件，取 J6。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor6"
+        ],
+        "wire": 5,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "L04",
+        "title": "校扳机相位",
+        "en": "Clock the trigger",
+        "add": [
+          "trigger"
+        ],
+        "focus": [
+          "trigger",
+          "motor6",
+          "handle"
+        ],
+        "drawings": [
+          "016",
+          "015",
+          "A03"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "让 016 的 Z = 0 面朝驱动盘，沉孔朝外。按极角和盘位对四孔，单侧四颗。固定手柄随腕，扳机绕 J6 转动。",
+        "check": "第一孔 58.70°。核实螺钉头能进入 Ø5.20 沉孔。空载用试块检查摆动、线束与夹点，手指避开。",
+        "reverse": "支承指环，先卸驱动面的四颗外圈件，沿轴退出并标记盘位。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "trigger"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "B01-S",
+        "title": "核备选安装板",
+        "en": "Inspect the Seeed alternative",
+        "add": [
+          "mount"
+        ],
+        "focus": [
+          "mount"
+        ],
+        "drawings": [
+          "008",
+          "006"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "用 008 替换 007，复核偏置孔组和板柱。当前只演示安装板，微雪板卡与接口一并移除。",
+        "check": "两处内列孔的同轴通路受遮约 0.359 mm。检查真实板卡、头型与装入路径后才可试制。",
+        "reverse": "解除实物的板柱或连接，记录偏置孔朝向，不按微雪板卡拆法操作。",
+        "sources": [
+          "S",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "B02",
+        "title": "试对背槽",
+        "en": "Check the carrier slot",
+        "add": [],
+        "focus": [
+          "mount",
+          "base_motor",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "008"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "把 008 背部凸台对准 006 的槽位核对几何。留出插头和线夹空间。此构型不含已定位的 Seeed 电子件。",
+        "check": "板卡、隔柱、卡扣弹性和走线均未验证，当前不执行通电或硬件配置。",
+        "reverse": "先确认断电和无载，检查槽口和锁止方式，支承后沿可退出方向分开。",
+        "sources": [
+          "S",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      }
+    ],
+    "follower-waveshare-none": [
+      {
+        "id": "C01",
+        "title": "让 J1 坐稳",
+        "en": "Seat J1 in the base",
+        "add": [
+          "base",
+          "motor1"
+        ],
+        "focus": [
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "005"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先排好通板和通 J2 的两条线。辨清带齿输出端朝上，装双盘，只锁输出端中心。J1 入 005 中央腔，机身上下各两颗。",
+        "check": "上、下孔组横距分别为 21.00 和 20.50 mm。核对方向与腔宽，原模型存在局部穿插。",
+        "reverse": "托住 J1，退机身上下四颗，护住线束退出，再按原次序收好盘和中心件。底座最后松夹。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor1"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C02",
+        "title": "套底座支座",
+        "en": "Fit the base carrier",
+        "add": [
+          "base_motor"
+        ],
+        "focus": [
+          "base_motor",
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "005"
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "operation": "让 006 跨过 005 两侧，对准两只侧孔。板侧线经中口退出，另一条沿支座侧夹上行。两侧各上一个连接件。",
+        "check": "叉口 34.90 对外宽 34.70 mm。只算宽度的总间隙 0.04～0.36 mm。不能用宽度合格替代孔轴检查。",
+        "reverse": "先从卡线位释放线束，拆两侧各一颗，直退支座，不拉接头。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "base_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗"
+      },
+      {
+        "id": "C03",
+        "title": "合上回转架",
+        "en": "Couple the pan yoke",
+        "add": [
+          "shoulder"
+        ],
+        "focus": [
+          "shoulder",
+          "motor1"
+        ],
+        "drawings": [
+          "009",
+          "005"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "沿 009 内侧导向水平跨入 J1 双盘，叉耳一侧对驱动盘，另一侧对背盘。对孔后上、下各四颗外圈件。",
+        "check": "模型孔组偏心约 0.202 mm，名义径向余量只有 0.10 mm。对不上孔先停检，不能强拧拉正。",
+        "reverse": "托住 009，收回上下八颗外圈件，稳住松置背盘，沿导向退出。",
+        "sources": [
+          "H",
+          "W",
+          "M"
+        ],
+        "move": [
+          "shoulder"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C04",
+        "title": "辨认肩座线夹",
+        "en": "Locate the shoulder holder",
+        "add": [
+          "shoulder_motor"
+        ],
+        "focus": [
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "010",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "将 010 套到 009 对应台面，线夹朝上行线一侧。此处先定位，下一步由 J2 的壳体连接共同固定。",
+        "check": "010 与 013 的扣位不同。按图号和侧面线夹核件，不能只凭两排孔认件。",
+        "reverse": "确认 J2 已退出，先松线夹，再将 010 与 009 分开。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "P"
+        ],
+        "move": [
+          "shoulder_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "本步不另计螺钉"
+      },
+      {
+        "id": "C05",
+        "title": "装肩部 J2",
+        "en": "Seat the shoulder servo",
+        "add": [
+          "motor2"
+        ],
+        "focus": [
+          "motor2",
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "009",
+          "010"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "备 J2 双盘，锁驱动端中心件。由开口放入，009 与 010 分别承接两颗机身件。接入 J1 来线，给 J3 留一路。",
+        "check": "两套零件的局部 Z 正向相反。看实物孔口、插头出口与减速比，不按屏幕上下认面。",
+        "reverse": "断电释放两端连接，托住舵机，分侧退四颗机身件并收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor2"
+        ],
+        "wire": 1,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C06",
+        "title": "对接大臂",
+        "en": "Fit the upper arm",
+        "add": [
+          "upper"
+        ],
+        "focus": [
+          "upper",
+          "motor2"
+        ],
+        "drawings": [
+          "011",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "把 011 的线夹转向线束。双耳沿导向跨入 J2 两盘，外圈分别四颗。把向肘部的线引至大臂外侧。",
+        "check": "两侧小口为 R1.50 圆弧，对 Ø3 杆无额外径向余量。检查盘位和孔口，防止压迫线束。",
+        "reverse": "托住大臂和背盘，释放大臂线夹，取下两侧外圈件，再退 011。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "upper"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C07",
+        "title": "装肘部 J3",
+        "en": "Seat the elbow servo",
+        "add": [
+          "motor3"
+        ],
+        "focus": [
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "011"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "在 011 远端凹座装入带双盘的 J3，驱动端中心一颗，机壳两侧各两颗。接 J2 来线，预留通 J4 的一端。",
+        "check": "+Z 排偏约 0.085 mm。沿 J3 孔轴的 Ø2 试棒在 C054、C058 均干涉。实测杆径与孔轴，试不通即停，勿强锁或扩孔。",
+        "reverse": "记录插头面，释放线束，退两侧机身件，支承舵机并分别收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor3"
+        ],
+        "wire": 2,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C08",
+        "title": "接小臂过肘",
+        "en": "Fit the forearm",
+        "add": [
+          "forearm"
+        ],
+        "focus": [
+          "forearm",
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "012",
+          "011"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "线槽朝线束，沿 012 内导向跨入 J3 两盘。先查两面就位，再装每侧四颗外圈件。",
+        "check": "小孔 R1.50。负 Z 面有斜切，扩口深度不同。折肘时灯照确认线缆不受夹压。",
+        "reverse": "托小臂，先解除折返线束，再退 J3 两侧八颗，稳住支承盘。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "forearm"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C09",
+        "title": "合腕座和 J4",
+        "en": "Fit J4 and its holder",
+        "add": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "focus": [
+          "wrist_motor",
+          "motor4",
+          "forearm"
+        ],
+        "drawings": [
+          "013",
+          "012"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先将 013 套在 012 末端，两处线夹同侧。接 J3 来线并留 J5 一端，装双盘和 J4。机身件两颗落在 012，两颗落在 013。",
+        "check": "确认 J4 双盘与线夹，驱动端中心只装一颗。下一步在旁边单独准备 003 和 J5。",
+        "reverse": "腕架分离后再松下一段线，托住 J4，退机身四颗、收盘并取 013。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "wire": 3,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C10",
+        "title": "在台面预装 J5",
+        "en": "Build the roll module",
+        "add": [
+          "wrist",
+          "motor5"
+        ],
+        "focus": [
+          "wrist",
+          "motor5"
+        ],
+        "drawings": [
+          "003"
+        ],
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "operation": "把 003 当作独立小总成。预穿 J4 来线和通 J6 的线，J5 入腔，前面只用两颗机身件。只装输出盘，锁中心一颗。",
+        "check": "J5 无背盘。按 003 核两孔和过线窗，旧总装的腕架型号不同。此时不把 003 锁到 J4。",
+        "reverse": "在已卸的 003 上取单盘、退前方两颗，从宽口护住插头退出 J5。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C11",
+        "title": "腕架跨入 J4",
+        "en": "Attach the wrist module",
+        "add": [],
+        "focus": [
+          "wrist",
+          "motor5",
+          "motor4"
+        ],
+        "drawings": [
+          "003",
+          "012",
+          "013"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "将已装 J5 的 003 与 J4 对齐。矩形窗与接线口同侧，理好 J4 至 J5 的线，双耳每侧四颗接盘。",
+        "check": "内距 36.20 对简化盘距 36.40 mm。停检背盘侧和走线空间。不要将这八颗重复计入 J5。",
+        "reverse": "先支承整个腕架与 J5，释放 J4 至 J5 线，然后交替卸下两侧八颗，再整体移开。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": 4,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "F01",
+        "title": "固定爪接 J5",
+        "en": "Mount the fixed finger",
+        "add": [
+          "finger"
+        ],
+        "focus": [
+          "finger",
+          "motor5"
+        ],
+        "drawings": [
+          "001",
+          "003",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "固定爪与腕件为一体。以 B 面对 J5 输出盘。先查四处外圈孔的工具与接合路径，保留双孔一侧的空间。",
+        "check": "J6 未装时负 X 侧 扩口 C049、C051 仍挡住直入工具，对应小口 C048、C050。先实核侧送及驱动通路。F-J5 禁发。",
+        "reverse": "支承固定爪，沿已核实的退件通路卸四颗，再分离 J5，不能牵拉插头。",
+        "sources": [
+          "H",
+          "RF",
+          "W",
+          "M"
+        ],
+        "move": [
+          "finger"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "F02",
+        "title": "先放两枚螺母",
+        "en": "Seat both captive nuts",
+        "add": [
+          "nut_left",
+          "nut_right"
+        ],
+        "focus": [
+          "nut_left",
+          "nut_right",
+          "finger"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "按本项目从臂 BOM，在 001 内侧六角槽就位两枚 M3 螺母。用支承托住，对中外侧两孔。J6 尚未装入。",
+        "check": "槽对边 5.60、深 3.30、孔距 8.10 mm。螺母须平放，检查无松动物。已装臂补装按 N 先释放 J6。",
+        "reverse": "在 J6 移出后，从内侧取两枚螺母，分别记下厚度和倒角，不从小孔硬推。",
+        "sources": [
+          "RF",
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "nut_left",
+          "nut_right"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M3 螺母两枚"
+      },
+      {
+        "id": "F03",
+        "title": "封闭 J6 腔",
+        "en": "Seat the gripper servo",
+        "add": [
+          "motor6"
+        ],
+        "focus": [
+          "motor6",
+          "finger",
+          "nut_left",
+          "nut_right"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先核螺母仍在槽内。接 J5 至 J6，壳体两侧各两颗。装驱动盘和背盘，驱动面中央一颗。",
+        "check": "核实两只槽内螺母与舵机侧面的余量，原腕件与 J6 模型有 10.253 mm³ 重叠。",
+        "reverse": "先收盘和四颗机身件，释放 J5 至 J6 的线，托住螺母后取出舵机。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor6"
+        ],
+        "wire": 5,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "F04",
+        "title": "合上活动爪",
+        "en": "Fit the moving jaw",
+        "add": [
+          "jaw"
+        ],
+        "focus": [
+          "jaw",
+          "motor6",
+          "finger"
+        ],
+        "drawings": [
+          "002",
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "按导向让 002 双耳跨入 J6 两侧盘。微雪图示接近垂直的装入姿态仅供辨向。每侧外圈各四颗。",
+        "check": "两耳沉台不等深。试合指面和开口端，检查背盘与线束。装入姿态不定义编码器零点。F-J6 禁发。",
+        "reverse": "托住活动爪，分侧卸下八颗，稳住支承盘并沿导向退出。如只补螺母可按 N 连同 J6 整体退。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "N",
+          "M"
+        ],
+        "move": [
+          "jaw"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "B01-W",
+        "title": "对准微雪板柱",
+        "en": "Prepare the Waveshare module",
+        "add": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "focus": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "drawings": [
+          "007",
+          "006"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "先将板柱与 007 四角对位，A 面 Z = 0 朝 PCB，卡扣朝反面。接口随板卡一体显示。按实物板柱和随件紧固方式定位。",
+        "check": "PCB 基板与 A 面有约 2 mm 间隔。板柱与孔、卡扣与底座均需实测，孔口为部分弧，禁止按 M5 下单。",
+        "reverse": "若需分离板和安装板，确认紧固件或隔柱类型。接口保留在板上。",
+        "sources": [
+          "W",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "B02",
+        "title": "接入底座",
+        "en": "Dock controller at the base",
+        "add": [],
+        "focus": [
+          "mount",
+          "board",
+          "base_motor",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "007"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "断电检查后槽和插头触达方向。将预装组件与 006 对位，核对 J1 来线、USB 和电源插拔空间。",
+        "check": "006 与 007 模型重叠约 141.242 mm³，禁止压过干涉。按实际可达性确定先接线还是先入槽。",
+        "reverse": "先断电，支承板组件，拔下无载插头并解除扣位。按实际方向退出板组件。",
+        "sources": [
+          "W",
+          "RF",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "wire": 0,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      }
+    ],
+    "follower-waveshare-A": [
+      {
+        "id": "C01",
+        "title": "让 J1 坐稳",
+        "en": "Seat J1 in the base",
+        "add": [
+          "base",
+          "motor1"
+        ],
+        "focus": [
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "005"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先排好通板和通 J2 的两条线。辨清带齿输出端朝上，装双盘，只锁输出端中心。J1 入 005 中央腔，机身上下各两颗。",
+        "check": "上、下孔组横距分别为 21.00 和 20.50 mm。核对方向与腔宽，原模型存在局部穿插。",
+        "reverse": "托住 J1，退机身上下四颗，护住线束退出，再按原次序收好盘和中心件。底座最后松夹。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor1"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C02",
+        "title": "套底座支座",
+        "en": "Fit the base carrier",
+        "add": [
+          "base_motor"
+        ],
+        "focus": [
+          "base_motor",
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "005"
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "operation": "让 006 跨过 005 两侧，对准两只侧孔。板侧线经中口退出，另一条沿支座侧夹上行。两侧各上一个连接件。",
+        "check": "叉口 34.90 对外宽 34.70 mm。只算宽度的总间隙 0.04～0.36 mm。不能用宽度合格替代孔轴检查。",
+        "reverse": "先从卡线位释放线束，拆两侧各一颗，直退支座，不拉接头。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "base_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗"
+      },
+      {
+        "id": "C03",
+        "title": "合上回转架",
+        "en": "Couple the pan yoke",
+        "add": [
+          "shoulder"
+        ],
+        "focus": [
+          "shoulder",
+          "motor1"
+        ],
+        "drawings": [
+          "009",
+          "005"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "沿 009 内侧导向水平跨入 J1 双盘，叉耳一侧对驱动盘，另一侧对背盘。对孔后上、下各四颗外圈件。",
+        "check": "模型孔组偏心约 0.202 mm，名义径向余量只有 0.10 mm。对不上孔先停检，不能强拧拉正。",
+        "reverse": "托住 009，收回上下八颗外圈件，稳住松置背盘，沿导向退出。",
+        "sources": [
+          "H",
+          "W",
+          "M"
+        ],
+        "move": [
+          "shoulder"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C04",
+        "title": "辨认肩座线夹",
+        "en": "Locate the shoulder holder",
+        "add": [
+          "shoulder_motor"
+        ],
+        "focus": [
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "010",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "将 010 套到 009 对应台面，线夹朝上行线一侧。此处先定位，下一步由 J2 的壳体连接共同固定。",
+        "check": "010 与 013 的扣位不同。按图号和侧面线夹核件，不能只凭两排孔认件。",
+        "reverse": "确认 J2 已退出，先松线夹，再将 010 与 009 分开。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "P"
+        ],
+        "move": [
+          "shoulder_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "本步不另计螺钉"
+      },
+      {
+        "id": "C05",
+        "title": "装肩部 J2",
+        "en": "Seat the shoulder servo",
+        "add": [
+          "motor2"
+        ],
+        "focus": [
+          "motor2",
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "009",
+          "010"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "备 J2 双盘，锁驱动端中心件。由开口放入，009 与 010 分别承接两颗机身件。接入 J1 来线，给 J3 留一路。",
+        "check": "两套零件的局部 Z 正向相反。看实物孔口、插头出口与减速比，不按屏幕上下认面。",
+        "reverse": "断电释放两端连接，托住舵机，分侧退四颗机身件并收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor2"
+        ],
+        "wire": 1,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C06",
+        "title": "对接大臂",
+        "en": "Fit the upper arm",
+        "add": [
+          "upper"
+        ],
+        "focus": [
+          "upper",
+          "motor2"
+        ],
+        "drawings": [
+          "011",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "把 011 的线夹转向线束。双耳沿导向跨入 J2 两盘，外圈分别四颗。把向肘部的线引至大臂外侧。",
+        "check": "两侧小口为 R1.50 圆弧，对 Ø3 杆无额外径向余量。检查盘位和孔口，防止压迫线束。",
+        "reverse": "托住大臂和背盘，释放大臂线夹，取下两侧外圈件，再退 011。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "upper"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C07",
+        "title": "装肘部 J3",
+        "en": "Seat the elbow servo",
+        "add": [
+          "motor3"
+        ],
+        "focus": [
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "011"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "在 011 远端凹座装入带双盘的 J3，驱动端中心一颗，机壳两侧各两颗。接 J2 来线，预留通 J4 的一端。",
+        "check": "+Z 排偏约 0.085 mm。沿 J3 孔轴的 Ø2 试棒在 C054、C058 均干涉。实测杆径与孔轴，试不通即停，勿强锁或扩孔。",
+        "reverse": "记录插头面，释放线束，退两侧机身件，支承舵机并分别收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor3"
+        ],
+        "wire": 2,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C08",
+        "title": "接小臂过肘",
+        "en": "Fit the forearm",
+        "add": [
+          "forearm"
+        ],
+        "focus": [
+          "forearm",
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "012",
+          "011"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "线槽朝线束，沿 012 内导向跨入 J3 两盘。先查两面就位，再装每侧四颗外圈件。",
+        "check": "小孔 R1.50。负 Z 面有斜切，扩口深度不同。折肘时灯照确认线缆不受夹压。",
+        "reverse": "托小臂，先解除折返线束，再退 J3 两侧八颗，稳住支承盘。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "forearm"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C09",
+        "title": "合腕座和 J4",
+        "en": "Fit J4 and its holder",
+        "add": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "focus": [
+          "wrist_motor",
+          "motor4",
+          "forearm"
+        ],
+        "drawings": [
+          "013",
+          "012"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先将 013 套在 012 末端，两处线夹同侧。接 J3 来线并留 J5 一端，装双盘和 J4。机身件两颗落在 012，两颗落在 013。",
+        "check": "确认 J4 双盘与线夹，驱动端中心只装一颗。下一步在旁边单独准备 003 和 J5。",
+        "reverse": "腕架分离后再松下一段线，托住 J4，退机身四颗、收盘并取 013。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "wire": 3,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C10",
+        "title": "在台面预装 J5",
+        "en": "Build the roll module",
+        "add": [
+          "wrist",
+          "motor5"
+        ],
+        "focus": [
+          "wrist",
+          "motor5"
+        ],
+        "drawings": [
+          "003"
+        ],
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "operation": "把 003 当作独立小总成。预穿 J4 来线和通 J6 的线，J5 入腔，前面只用两颗机身件。只装输出盘，锁中心一颗。",
+        "check": "J5 无背盘。按 003 核两孔和过线窗，旧总装的腕架型号不同。此时不把 003 锁到 J4。",
+        "reverse": "在已卸的 003 上取单盘、退前方两颗，从宽口护住插头退出 J5。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C11",
+        "title": "腕架跨入 J4",
+        "en": "Attach the wrist module",
+        "add": [],
+        "focus": [
+          "wrist",
+          "motor5",
+          "motor4"
+        ],
+        "drawings": [
+          "003",
+          "012",
+          "013"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "将已装 J5 的 003 与 J4 对齐。矩形窗与接线口同侧，理好 J4 至 J5 的线，双耳每侧四颗接盘。",
+        "check": "内距 36.20 对简化盘距 36.40 mm。停检背盘侧和走线空间。不要将这八颗重复计入 J5。",
+        "reverse": "先支承整个腕架与 J5，释放 J4 至 J5 线，然后交替卸下两侧八颗，再整体移开。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": 4,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "F01",
+        "title": "固定爪接 J5",
+        "en": "Mount the fixed finger",
+        "add": [
+          "finger"
+        ],
+        "focus": [
+          "finger",
+          "motor5"
+        ],
+        "drawings": [
+          "001",
+          "003",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "固定爪与腕件为一体。以 B 面对 J5 输出盘。先查四处外圈孔的工具与接合路径，保留双孔一侧的空间。",
+        "check": "J6 未装时负 X 侧 扩口 C049、C051 仍挡住直入工具，对应小口 C048、C050。先实核侧送及驱动通路。F-J5 禁发。",
+        "reverse": "支承固定爪，沿已核实的退件通路卸四颗，再分离 J5，不能牵拉插头。",
+        "sources": [
+          "H",
+          "RF",
+          "W",
+          "M"
+        ],
+        "move": [
+          "finger"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "F02",
+        "title": "先放两枚螺母",
+        "en": "Seat both captive nuts",
+        "add": [
+          "nut_left",
+          "nut_right"
+        ],
+        "focus": [
+          "nut_left",
+          "nut_right",
+          "finger"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "按本项目从臂 BOM，在 001 内侧六角槽就位两枚 M3 螺母。用支承托住，对中外侧两孔。J6 尚未装入。",
+        "check": "槽对边 5.60、深 3.30、孔距 8.10 mm。螺母须平放，检查无松动物。已装臂补装按 N 先释放 J6。",
+        "reverse": "在 J6 移出后，从内侧取两枚螺母，分别记下厚度和倒角，不从小孔硬推。",
+        "sources": [
+          "RF",
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "nut_left",
+          "nut_right"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M3 螺母两枚"
+      },
+      {
+        "id": "F03",
+        "title": "封闭 J6 腔",
+        "en": "Seat the gripper servo",
+        "add": [
+          "motor6"
+        ],
+        "focus": [
+          "motor6",
+          "finger",
+          "nut_left",
+          "nut_right"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先核螺母仍在槽内。接 J5 至 J6，壳体两侧各两颗。装驱动盘和背盘，驱动面中央一颗。",
+        "check": "核实两只槽内螺母与舵机侧面的余量，原腕件与 J6 模型有 10.253 mm³ 重叠。",
+        "reverse": "先收盘和四颗机身件，释放 J5 至 J6 的线，托住螺母后取出舵机。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor6"
+        ],
+        "wire": 5,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "F04",
+        "title": "合上活动爪",
+        "en": "Fit the moving jaw",
+        "add": [
+          "jaw"
+        ],
+        "focus": [
+          "jaw",
+          "motor6",
+          "finger"
+        ],
+        "drawings": [
+          "002",
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "按导向让 002 双耳跨入 J6 两侧盘。微雪图示接近垂直的装入姿态仅供辨向。每侧外圈各四颗。",
+        "check": "两耳沉台不等深。试合指面和开口端，检查背盘与线束。装入姿态不定义编码器零点。F-J6 禁发。",
+        "reverse": "托住活动爪，分侧卸下八颗，稳住支承盘并沿导向退出。如只补螺母可按 N 连同 J6 整体退。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "N",
+          "M"
+        ],
+        "move": [
+          "jaw"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "B01-W",
+        "title": "对准微雪板柱",
+        "en": "Prepare the Waveshare module",
+        "add": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "focus": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "drawings": [
+          "007",
+          "006"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "先将板柱与 007 四角对位，A 面 Z = 0 朝 PCB，卡扣朝反面。接口随板卡一体显示。按实物板柱和随件紧固方式定位。",
+        "check": "PCB 基板与 A 面有约 2 mm 间隔。板柱与孔、卡扣与底座均需实测，孔口为部分弧，禁止按 M5 下单。",
+        "reverse": "若需分离板和安装板，确认紧固件或隔柱类型。接口保留在板上。",
+        "sources": [
+          "W",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "B02",
+        "title": "接入底座",
+        "en": "Dock controller at the base",
+        "add": [],
+        "focus": [
+          "mount",
+          "board",
+          "base_motor",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "007"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "断电检查后槽和插头触达方向。将预装组件与 006 对位，核对 J1 来线、USB 和电源插拔空间。",
+        "check": "006 与 007 模型重叠约 141.242 mm³，禁止压过干涉。按实际可达性确定先接线还是先入槽。",
+        "reverse": "先断电，支承板组件，拔下无载插头并解除扣位。按实际方向退出板组件。",
+        "sources": [
+          "W",
+          "RF",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "wire": 0,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "F05",
+        "title": "试配外挂板 A",
+        "en": "Check side plate A",
+        "add": [
+          "plate_A"
+        ],
+        "focus": [
+          "plate_A",
+          "finger",
+          "nut_left",
+          "nut_right",
+          "jaw"
+        ],
+        "drawings": [
+          "004",
+          "001",
+          "018",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "先用 018 检孔口。只取一块板，底面贴 001 的 F-ADD，沉孔朝外，沿局部 -Z 对准已就位的两枚螺母。此步独立于空载联动。",
+        "check": "A 和 B 互斥。两颗 M3×8 只是候选，先验证头部、有效旋合、活动爪和 J6 余量，未通过不得加载。",
+        "reverse": "先清负载，托板退出两个候选件，沿 F-ADD 的 +Z 取板，确认螺母仍受控。",
+        "sources": [
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "plate_A"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "拟用 M3×8 两颗，待验证"
+      }
+    ],
+    "follower-waveshare-B": [
+      {
+        "id": "C01",
+        "title": "让 J1 坐稳",
+        "en": "Seat J1 in the base",
+        "add": [
+          "base",
+          "motor1"
+        ],
+        "focus": [
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "005"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先排好通板和通 J2 的两条线。辨清带齿输出端朝上，装双盘，只锁输出端中心。J1 入 005 中央腔，机身上下各两颗。",
+        "check": "上、下孔组横距分别为 21.00 和 20.50 mm。核对方向与腔宽，原模型存在局部穿插。",
+        "reverse": "托住 J1，退机身上下四颗，护住线束退出，再按原次序收好盘和中心件。底座最后松夹。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor1"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C02",
+        "title": "套底座支座",
+        "en": "Fit the base carrier",
+        "add": [
+          "base_motor"
+        ],
+        "focus": [
+          "base_motor",
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "005"
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "operation": "让 006 跨过 005 两侧，对准两只侧孔。板侧线经中口退出，另一条沿支座侧夹上行。两侧各上一个连接件。",
+        "check": "叉口 34.90 对外宽 34.70 mm。只算宽度的总间隙 0.04～0.36 mm。不能用宽度合格替代孔轴检查。",
+        "reverse": "先从卡线位释放线束，拆两侧各一颗，直退支座，不拉接头。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "base_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗"
+      },
+      {
+        "id": "C03",
+        "title": "合上回转架",
+        "en": "Couple the pan yoke",
+        "add": [
+          "shoulder"
+        ],
+        "focus": [
+          "shoulder",
+          "motor1"
+        ],
+        "drawings": [
+          "009",
+          "005"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "沿 009 内侧导向水平跨入 J1 双盘，叉耳一侧对驱动盘，另一侧对背盘。对孔后上、下各四颗外圈件。",
+        "check": "模型孔组偏心约 0.202 mm，名义径向余量只有 0.10 mm。对不上孔先停检，不能强拧拉正。",
+        "reverse": "托住 009，收回上下八颗外圈件，稳住松置背盘，沿导向退出。",
+        "sources": [
+          "H",
+          "W",
+          "M"
+        ],
+        "move": [
+          "shoulder"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C04",
+        "title": "辨认肩座线夹",
+        "en": "Locate the shoulder holder",
+        "add": [
+          "shoulder_motor"
+        ],
+        "focus": [
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "010",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "将 010 套到 009 对应台面，线夹朝上行线一侧。此处先定位，下一步由 J2 的壳体连接共同固定。",
+        "check": "010 与 013 的扣位不同。按图号和侧面线夹核件，不能只凭两排孔认件。",
+        "reverse": "确认 J2 已退出，先松线夹，再将 010 与 009 分开。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "P"
+        ],
+        "move": [
+          "shoulder_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "本步不另计螺钉"
+      },
+      {
+        "id": "C05",
+        "title": "装肩部 J2",
+        "en": "Seat the shoulder servo",
+        "add": [
+          "motor2"
+        ],
+        "focus": [
+          "motor2",
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "009",
+          "010"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "备 J2 双盘，锁驱动端中心件。由开口放入，009 与 010 分别承接两颗机身件。接入 J1 来线，给 J3 留一路。",
+        "check": "两套零件的局部 Z 正向相反。看实物孔口、插头出口与减速比，不按屏幕上下认面。",
+        "reverse": "断电释放两端连接，托住舵机，分侧退四颗机身件并收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor2"
+        ],
+        "wire": 1,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C06",
+        "title": "对接大臂",
+        "en": "Fit the upper arm",
+        "add": [
+          "upper"
+        ],
+        "focus": [
+          "upper",
+          "motor2"
+        ],
+        "drawings": [
+          "011",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "把 011 的线夹转向线束。双耳沿导向跨入 J2 两盘，外圈分别四颗。把向肘部的线引至大臂外侧。",
+        "check": "两侧小口为 R1.50 圆弧，对 Ø3 杆无额外径向余量。检查盘位和孔口，防止压迫线束。",
+        "reverse": "托住大臂和背盘，释放大臂线夹，取下两侧外圈件，再退 011。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "upper"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C07",
+        "title": "装肘部 J3",
+        "en": "Seat the elbow servo",
+        "add": [
+          "motor3"
+        ],
+        "focus": [
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "011"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "在 011 远端凹座装入带双盘的 J3，驱动端中心一颗，机壳两侧各两颗。接 J2 来线，预留通 J4 的一端。",
+        "check": "+Z 排偏约 0.085 mm。沿 J3 孔轴的 Ø2 试棒在 C054、C058 均干涉。实测杆径与孔轴，试不通即停，勿强锁或扩孔。",
+        "reverse": "记录插头面，释放线束，退两侧机身件，支承舵机并分别收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor3"
+        ],
+        "wire": 2,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C08",
+        "title": "接小臂过肘",
+        "en": "Fit the forearm",
+        "add": [
+          "forearm"
+        ],
+        "focus": [
+          "forearm",
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "012",
+          "011"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "线槽朝线束，沿 012 内导向跨入 J3 两盘。先查两面就位，再装每侧四颗外圈件。",
+        "check": "小孔 R1.50。负 Z 面有斜切，扩口深度不同。折肘时灯照确认线缆不受夹压。",
+        "reverse": "托小臂，先解除折返线束，再退 J3 两侧八颗，稳住支承盘。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "forearm"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C09",
+        "title": "合腕座和 J4",
+        "en": "Fit J4 and its holder",
+        "add": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "focus": [
+          "wrist_motor",
+          "motor4",
+          "forearm"
+        ],
+        "drawings": [
+          "013",
+          "012"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先将 013 套在 012 末端，两处线夹同侧。接 J3 来线并留 J5 一端，装双盘和 J4。机身件两颗落在 012，两颗落在 013。",
+        "check": "确认 J4 双盘与线夹，驱动端中心只装一颗。下一步在旁边单独准备 003 和 J5。",
+        "reverse": "腕架分离后再松下一段线，托住 J4，退机身四颗、收盘并取 013。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "wire": 3,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C10",
+        "title": "在台面预装 J5",
+        "en": "Build the roll module",
+        "add": [
+          "wrist",
+          "motor5"
+        ],
+        "focus": [
+          "wrist",
+          "motor5"
+        ],
+        "drawings": [
+          "003"
+        ],
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "operation": "把 003 当作独立小总成。预穿 J4 来线和通 J6 的线，J5 入腔，前面只用两颗机身件。只装输出盘，锁中心一颗。",
+        "check": "J5 无背盘。按 003 核两孔和过线窗，旧总装的腕架型号不同。此时不把 003 锁到 J4。",
+        "reverse": "在已卸的 003 上取单盘、退前方两颗，从宽口护住插头退出 J5。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C11",
+        "title": "腕架跨入 J4",
+        "en": "Attach the wrist module",
+        "add": [],
+        "focus": [
+          "wrist",
+          "motor5",
+          "motor4"
+        ],
+        "drawings": [
+          "003",
+          "012",
+          "013"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "将已装 J5 的 003 与 J4 对齐。矩形窗与接线口同侧，理好 J4 至 J5 的线，双耳每侧四颗接盘。",
+        "check": "内距 36.20 对简化盘距 36.40 mm。停检背盘侧和走线空间。不要将这八颗重复计入 J5。",
+        "reverse": "先支承整个腕架与 J5，释放 J4 至 J5 线，然后交替卸下两侧八颗，再整体移开。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": 4,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "F01",
+        "title": "固定爪接 J5",
+        "en": "Mount the fixed finger",
+        "add": [
+          "finger"
+        ],
+        "focus": [
+          "finger",
+          "motor5"
+        ],
+        "drawings": [
+          "001",
+          "003",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "固定爪与腕件为一体。以 B 面对 J5 输出盘。先查四处外圈孔的工具与接合路径，保留双孔一侧的空间。",
+        "check": "J6 未装时负 X 侧 扩口 C049、C051 仍挡住直入工具，对应小口 C048、C050。先实核侧送及驱动通路。F-J5 禁发。",
+        "reverse": "支承固定爪，沿已核实的退件通路卸四颗，再分离 J5，不能牵拉插头。",
+        "sources": [
+          "H",
+          "RF",
+          "W",
+          "M"
+        ],
+        "move": [
+          "finger"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "F02",
+        "title": "先放两枚螺母",
+        "en": "Seat both captive nuts",
+        "add": [
+          "nut_left",
+          "nut_right"
+        ],
+        "focus": [
+          "nut_left",
+          "nut_right",
+          "finger"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "按本项目从臂 BOM，在 001 内侧六角槽就位两枚 M3 螺母。用支承托住，对中外侧两孔。J6 尚未装入。",
+        "check": "槽对边 5.60、深 3.30、孔距 8.10 mm。螺母须平放，检查无松动物。已装臂补装按 N 先释放 J6。",
+        "reverse": "在 J6 移出后，从内侧取两枚螺母，分别记下厚度和倒角，不从小孔硬推。",
+        "sources": [
+          "RF",
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "nut_left",
+          "nut_right"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M3 螺母两枚"
+      },
+      {
+        "id": "F03",
+        "title": "封闭 J6 腔",
+        "en": "Seat the gripper servo",
+        "add": [
+          "motor6"
+        ],
+        "focus": [
+          "motor6",
+          "finger",
+          "nut_left",
+          "nut_right"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先核螺母仍在槽内。接 J5 至 J6，壳体两侧各两颗。装驱动盘和背盘，驱动面中央一颗。",
+        "check": "核实两只槽内螺母与舵机侧面的余量，原腕件与 J6 模型有 10.253 mm³ 重叠。",
+        "reverse": "先收盘和四颗机身件，释放 J5 至 J6 的线，托住螺母后取出舵机。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor6"
+        ],
+        "wire": 5,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "F04",
+        "title": "合上活动爪",
+        "en": "Fit the moving jaw",
+        "add": [
+          "jaw"
+        ],
+        "focus": [
+          "jaw",
+          "motor6",
+          "finger"
+        ],
+        "drawings": [
+          "002",
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "按导向让 002 双耳跨入 J6 两侧盘。微雪图示接近垂直的装入姿态仅供辨向。每侧外圈各四颗。",
+        "check": "两耳沉台不等深。试合指面和开口端，检查背盘与线束。装入姿态不定义编码器零点。F-J6 禁发。",
+        "reverse": "托住活动爪，分侧卸下八颗，稳住支承盘并沿导向退出。如只补螺母可按 N 连同 J6 整体退。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "N",
+          "M"
+        ],
+        "move": [
+          "jaw"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "B01-W",
+        "title": "对准微雪板柱",
+        "en": "Prepare the Waveshare module",
+        "add": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "focus": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "drawings": [
+          "007",
+          "006"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "先将板柱与 007 四角对位，A 面 Z = 0 朝 PCB，卡扣朝反面。接口随板卡一体显示。按实物板柱和随件紧固方式定位。",
+        "check": "PCB 基板与 A 面有约 2 mm 间隔。板柱与孔、卡扣与底座均需实测，孔口为部分弧，禁止按 M5 下单。",
+        "reverse": "若需分离板和安装板，确认紧固件或隔柱类型。接口保留在板上。",
+        "sources": [
+          "W",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "B02",
+        "title": "接入底座",
+        "en": "Dock controller at the base",
+        "add": [],
+        "focus": [
+          "mount",
+          "board",
+          "base_motor",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "007"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "断电检查后槽和插头触达方向。将预装组件与 006 对位，核对 J1 来线、USB 和电源插拔空间。",
+        "check": "006 与 007 模型重叠约 141.242 mm³，禁止压过干涉。按实际可达性确定先接线还是先入槽。",
+        "reverse": "先断电，支承板组件，拔下无载插头并解除扣位。按实际方向退出板组件。",
+        "sources": [
+          "W",
+          "RF",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount",
+          "board",
+          "socket1",
+          "socket2"
+        ],
+        "wire": 0,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "F05",
+        "title": "试配外挂板 B",
+        "en": "Check side plate B",
+        "add": [
+          "plate_B"
+        ],
+        "focus": [
+          "plate_B",
+          "finger",
+          "nut_left",
+          "nut_right",
+          "jaw"
+        ],
+        "drawings": [
+          "017",
+          "001",
+          "018",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "先用 018 检孔口。只取一块板，底面贴 001 的 F-ADD，沉孔朝外，沿局部 -Z 对准已就位的两枚螺母。此步独立于空载联动。",
+        "check": "A 和 B 互斥。两颗 M3×8 只是候选，先验证头部、有效旋合、活动爪和 J6 余量，未通过不得加载。",
+        "reverse": "先清负载，托板退出两个候选件，沿 F-ADD 的 +Z 取板，确认螺母仍受控。",
+        "sources": [
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "plate_B"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "拟用 M3×8 两颗，待验证"
+      }
+    ],
+    "follower-seeed-none": [
+      {
+        "id": "C01",
+        "title": "让 J1 坐稳",
+        "en": "Seat J1 in the base",
+        "add": [
+          "base",
+          "motor1"
+        ],
+        "focus": [
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "005"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先排好通板和通 J2 的两条线。辨清带齿输出端朝上，装双盘，只锁输出端中心。J1 入 005 中央腔，机身上下各两颗。",
+        "check": "上、下孔组横距分别为 21.00 和 20.50 mm。核对方向与腔宽，原模型存在局部穿插。",
+        "reverse": "托住 J1，退机身上下四颗，护住线束退出，再按原次序收好盘和中心件。底座最后松夹。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor1"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C02",
+        "title": "套底座支座",
+        "en": "Fit the base carrier",
+        "add": [
+          "base_motor"
+        ],
+        "focus": [
+          "base_motor",
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "005"
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "operation": "让 006 跨过 005 两侧，对准两只侧孔。板侧线经中口退出，另一条沿支座侧夹上行。两侧各上一个连接件。",
+        "check": "叉口 34.90 对外宽 34.70 mm。只算宽度的总间隙 0.04～0.36 mm。不能用宽度合格替代孔轴检查。",
+        "reverse": "先从卡线位释放线束，拆两侧各一颗，直退支座，不拉接头。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "base_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗"
+      },
+      {
+        "id": "C03",
+        "title": "合上回转架",
+        "en": "Couple the pan yoke",
+        "add": [
+          "shoulder"
+        ],
+        "focus": [
+          "shoulder",
+          "motor1"
+        ],
+        "drawings": [
+          "009",
+          "005"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "沿 009 内侧导向水平跨入 J1 双盘，叉耳一侧对驱动盘，另一侧对背盘。对孔后上、下各四颗外圈件。",
+        "check": "模型孔组偏心约 0.202 mm，名义径向余量只有 0.10 mm。对不上孔先停检，不能强拧拉正。",
+        "reverse": "托住 009，收回上下八颗外圈件，稳住松置背盘，沿导向退出。",
+        "sources": [
+          "H",
+          "W",
+          "M"
+        ],
+        "move": [
+          "shoulder"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C04",
+        "title": "辨认肩座线夹",
+        "en": "Locate the shoulder holder",
+        "add": [
+          "shoulder_motor"
+        ],
+        "focus": [
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "010",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "将 010 套到 009 对应台面，线夹朝上行线一侧。此处先定位，下一步由 J2 的壳体连接共同固定。",
+        "check": "010 与 013 的扣位不同。按图号和侧面线夹核件，不能只凭两排孔认件。",
+        "reverse": "确认 J2 已退出，先松线夹，再将 010 与 009 分开。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "P"
+        ],
+        "move": [
+          "shoulder_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "本步不另计螺钉"
+      },
+      {
+        "id": "C05",
+        "title": "装肩部 J2",
+        "en": "Seat the shoulder servo",
+        "add": [
+          "motor2"
+        ],
+        "focus": [
+          "motor2",
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "009",
+          "010"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "备 J2 双盘，锁驱动端中心件。由开口放入，009 与 010 分别承接两颗机身件。接入 J1 来线，给 J3 留一路。",
+        "check": "两套零件的局部 Z 正向相反。看实物孔口、插头出口与减速比，不按屏幕上下认面。",
+        "reverse": "断电释放两端连接，托住舵机，分侧退四颗机身件并收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor2"
+        ],
+        "wire": 1,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C06",
+        "title": "对接大臂",
+        "en": "Fit the upper arm",
+        "add": [
+          "upper"
+        ],
+        "focus": [
+          "upper",
+          "motor2"
+        ],
+        "drawings": [
+          "011",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "把 011 的线夹转向线束。双耳沿导向跨入 J2 两盘，外圈分别四颗。把向肘部的线引至大臂外侧。",
+        "check": "两侧小口为 R1.50 圆弧，对 Ø3 杆无额外径向余量。检查盘位和孔口，防止压迫线束。",
+        "reverse": "托住大臂和背盘，释放大臂线夹，取下两侧外圈件，再退 011。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "upper"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C07",
+        "title": "装肘部 J3",
+        "en": "Seat the elbow servo",
+        "add": [
+          "motor3"
+        ],
+        "focus": [
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "011"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "在 011 远端凹座装入带双盘的 J3，驱动端中心一颗，机壳两侧各两颗。接 J2 来线，预留通 J4 的一端。",
+        "check": "+Z 排偏约 0.085 mm。沿 J3 孔轴的 Ø2 试棒在 C054、C058 均干涉。实测杆径与孔轴，试不通即停，勿强锁或扩孔。",
+        "reverse": "记录插头面，释放线束，退两侧机身件，支承舵机并分别收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor3"
+        ],
+        "wire": 2,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C08",
+        "title": "接小臂过肘",
+        "en": "Fit the forearm",
+        "add": [
+          "forearm"
+        ],
+        "focus": [
+          "forearm",
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "012",
+          "011"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "线槽朝线束，沿 012 内导向跨入 J3 两盘。先查两面就位，再装每侧四颗外圈件。",
+        "check": "小孔 R1.50。负 Z 面有斜切，扩口深度不同。折肘时灯照确认线缆不受夹压。",
+        "reverse": "托小臂，先解除折返线束，再退 J3 两侧八颗，稳住支承盘。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "forearm"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C09",
+        "title": "合腕座和 J4",
+        "en": "Fit J4 and its holder",
+        "add": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "focus": [
+          "wrist_motor",
+          "motor4",
+          "forearm"
+        ],
+        "drawings": [
+          "013",
+          "012"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先将 013 套在 012 末端，两处线夹同侧。接 J3 来线并留 J5 一端，装双盘和 J4。机身件两颗落在 012，两颗落在 013。",
+        "check": "确认 J4 双盘与线夹，驱动端中心只装一颗。下一步在旁边单独准备 003 和 J5。",
+        "reverse": "腕架分离后再松下一段线，托住 J4，退机身四颗、收盘并取 013。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "wire": 3,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C10",
+        "title": "在台面预装 J5",
+        "en": "Build the roll module",
+        "add": [
+          "wrist",
+          "motor5"
+        ],
+        "focus": [
+          "wrist",
+          "motor5"
+        ],
+        "drawings": [
+          "003"
+        ],
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "operation": "把 003 当作独立小总成。预穿 J4 来线和通 J6 的线，J5 入腔，前面只用两颗机身件。只装输出盘，锁中心一颗。",
+        "check": "J5 无背盘。按 003 核两孔和过线窗，旧总装的腕架型号不同。此时不把 003 锁到 J4。",
+        "reverse": "在已卸的 003 上取单盘、退前方两颗，从宽口护住插头退出 J5。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C11",
+        "title": "腕架跨入 J4",
+        "en": "Attach the wrist module",
+        "add": [],
+        "focus": [
+          "wrist",
+          "motor5",
+          "motor4"
+        ],
+        "drawings": [
+          "003",
+          "012",
+          "013"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "将已装 J5 的 003 与 J4 对齐。矩形窗与接线口同侧，理好 J4 至 J5 的线，双耳每侧四颗接盘。",
+        "check": "内距 36.20 对简化盘距 36.40 mm。停检背盘侧和走线空间。不要将这八颗重复计入 J5。",
+        "reverse": "先支承整个腕架与 J5，释放 J4 至 J5 线，然后交替卸下两侧八颗，再整体移开。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": 4,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "F01",
+        "title": "固定爪接 J5",
+        "en": "Mount the fixed finger",
+        "add": [
+          "finger"
+        ],
+        "focus": [
+          "finger",
+          "motor5"
+        ],
+        "drawings": [
+          "001",
+          "003",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "固定爪与腕件为一体。以 B 面对 J5 输出盘。先查四处外圈孔的工具与接合路径，保留双孔一侧的空间。",
+        "check": "J6 未装时负 X 侧 扩口 C049、C051 仍挡住直入工具，对应小口 C048、C050。先实核侧送及驱动通路。F-J5 禁发。",
+        "reverse": "支承固定爪，沿已核实的退件通路卸四颗，再分离 J5，不能牵拉插头。",
+        "sources": [
+          "H",
+          "RF",
+          "W",
+          "M"
+        ],
+        "move": [
+          "finger"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "F02",
+        "title": "先放两枚螺母",
+        "en": "Seat both captive nuts",
+        "add": [
+          "nut_left",
+          "nut_right"
+        ],
+        "focus": [
+          "nut_left",
+          "nut_right",
+          "finger"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "按本项目从臂 BOM，在 001 内侧六角槽就位两枚 M3 螺母。用支承托住，对中外侧两孔。J6 尚未装入。",
+        "check": "槽对边 5.60、深 3.30、孔距 8.10 mm。螺母须平放，检查无松动物。已装臂补装按 N 先释放 J6。",
+        "reverse": "在 J6 移出后，从内侧取两枚螺母，分别记下厚度和倒角，不从小孔硬推。",
+        "sources": [
+          "RF",
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "nut_left",
+          "nut_right"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M3 螺母两枚"
+      },
+      {
+        "id": "F03",
+        "title": "封闭 J6 腔",
+        "en": "Seat the gripper servo",
+        "add": [
+          "motor6"
+        ],
+        "focus": [
+          "motor6",
+          "finger",
+          "nut_left",
+          "nut_right"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先核螺母仍在槽内。接 J5 至 J6，壳体两侧各两颗。装驱动盘和背盘，驱动面中央一颗。",
+        "check": "核实两只槽内螺母与舵机侧面的余量，原腕件与 J6 模型有 10.253 mm³ 重叠。",
+        "reverse": "先收盘和四颗机身件，释放 J5 至 J6 的线，托住螺母后取出舵机。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor6"
+        ],
+        "wire": 5,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "F04",
+        "title": "合上活动爪",
+        "en": "Fit the moving jaw",
+        "add": [
+          "jaw"
+        ],
+        "focus": [
+          "jaw",
+          "motor6",
+          "finger"
+        ],
+        "drawings": [
+          "002",
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "按导向让 002 双耳跨入 J6 两侧盘。微雪图示接近垂直的装入姿态仅供辨向。每侧外圈各四颗。",
+        "check": "两耳沉台不等深。试合指面和开口端，检查背盘与线束。装入姿态不定义编码器零点。F-J6 禁发。",
+        "reverse": "托住活动爪，分侧卸下八颗，稳住支承盘并沿导向退出。如只补螺母可按 N 连同 J6 整体退。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "N",
+          "M"
+        ],
+        "move": [
+          "jaw"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "B01-S",
+        "title": "核备选安装板",
+        "en": "Inspect the Seeed alternative",
+        "add": [
+          "mount"
+        ],
+        "focus": [
+          "mount"
+        ],
+        "drawings": [
+          "008",
+          "006"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "用 008 替换 007，复核偏置孔组和板柱。当前只演示安装板，微雪板卡与接口一并移除。",
+        "check": "两处内列孔的同轴通路受遮约 0.359 mm。检查真实板卡、头型与装入路径后才可试制。",
+        "reverse": "解除实物的板柱或连接，记录偏置孔朝向，不按微雪板卡拆法操作。",
+        "sources": [
+          "S",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "B02",
+        "title": "试对背槽",
+        "en": "Check the carrier slot",
+        "add": [],
+        "focus": [
+          "mount",
+          "base_motor",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "008"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "把 008 背部凸台对准 006 的槽位核对几何。留出插头和线夹空间。此构型不含已定位的 Seeed 电子件。",
+        "check": "板卡、隔柱、卡扣弹性和走线均未验证，当前不执行通电或硬件配置。",
+        "reverse": "先确认断电和无载，检查槽口和锁止方式，支承后沿可退出方向分开。",
+        "sources": [
+          "S",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      }
+    ],
+    "follower-seeed-A": [
+      {
+        "id": "C01",
+        "title": "让 J1 坐稳",
+        "en": "Seat J1 in the base",
+        "add": [
+          "base",
+          "motor1"
+        ],
+        "focus": [
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "005"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先排好通板和通 J2 的两条线。辨清带齿输出端朝上，装双盘，只锁输出端中心。J1 入 005 中央腔，机身上下各两颗。",
+        "check": "上、下孔组横距分别为 21.00 和 20.50 mm。核对方向与腔宽，原模型存在局部穿插。",
+        "reverse": "托住 J1，退机身上下四颗，护住线束退出，再按原次序收好盘和中心件。底座最后松夹。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor1"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C02",
+        "title": "套底座支座",
+        "en": "Fit the base carrier",
+        "add": [
+          "base_motor"
+        ],
+        "focus": [
+          "base_motor",
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "005"
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "operation": "让 006 跨过 005 两侧，对准两只侧孔。板侧线经中口退出，另一条沿支座侧夹上行。两侧各上一个连接件。",
+        "check": "叉口 34.90 对外宽 34.70 mm。只算宽度的总间隙 0.04～0.36 mm。不能用宽度合格替代孔轴检查。",
+        "reverse": "先从卡线位释放线束，拆两侧各一颗，直退支座，不拉接头。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "base_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗"
+      },
+      {
+        "id": "C03",
+        "title": "合上回转架",
+        "en": "Couple the pan yoke",
+        "add": [
+          "shoulder"
+        ],
+        "focus": [
+          "shoulder",
+          "motor1"
+        ],
+        "drawings": [
+          "009",
+          "005"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "沿 009 内侧导向水平跨入 J1 双盘，叉耳一侧对驱动盘，另一侧对背盘。对孔后上、下各四颗外圈件。",
+        "check": "模型孔组偏心约 0.202 mm，名义径向余量只有 0.10 mm。对不上孔先停检，不能强拧拉正。",
+        "reverse": "托住 009，收回上下八颗外圈件，稳住松置背盘，沿导向退出。",
+        "sources": [
+          "H",
+          "W",
+          "M"
+        ],
+        "move": [
+          "shoulder"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C04",
+        "title": "辨认肩座线夹",
+        "en": "Locate the shoulder holder",
+        "add": [
+          "shoulder_motor"
+        ],
+        "focus": [
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "010",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "将 010 套到 009 对应台面，线夹朝上行线一侧。此处先定位，下一步由 J2 的壳体连接共同固定。",
+        "check": "010 与 013 的扣位不同。按图号和侧面线夹核件，不能只凭两排孔认件。",
+        "reverse": "确认 J2 已退出，先松线夹，再将 010 与 009 分开。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "P"
+        ],
+        "move": [
+          "shoulder_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "本步不另计螺钉"
+      },
+      {
+        "id": "C05",
+        "title": "装肩部 J2",
+        "en": "Seat the shoulder servo",
+        "add": [
+          "motor2"
+        ],
+        "focus": [
+          "motor2",
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "009",
+          "010"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "备 J2 双盘，锁驱动端中心件。由开口放入，009 与 010 分别承接两颗机身件。接入 J1 来线，给 J3 留一路。",
+        "check": "两套零件的局部 Z 正向相反。看实物孔口、插头出口与减速比，不按屏幕上下认面。",
+        "reverse": "断电释放两端连接，托住舵机，分侧退四颗机身件并收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor2"
+        ],
+        "wire": 1,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C06",
+        "title": "对接大臂",
+        "en": "Fit the upper arm",
+        "add": [
+          "upper"
+        ],
+        "focus": [
+          "upper",
+          "motor2"
+        ],
+        "drawings": [
+          "011",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "把 011 的线夹转向线束。双耳沿导向跨入 J2 两盘，外圈分别四颗。把向肘部的线引至大臂外侧。",
+        "check": "两侧小口为 R1.50 圆弧，对 Ø3 杆无额外径向余量。检查盘位和孔口，防止压迫线束。",
+        "reverse": "托住大臂和背盘，释放大臂线夹，取下两侧外圈件，再退 011。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "upper"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C07",
+        "title": "装肘部 J3",
+        "en": "Seat the elbow servo",
+        "add": [
+          "motor3"
+        ],
+        "focus": [
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "011"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "在 011 远端凹座装入带双盘的 J3，驱动端中心一颗，机壳两侧各两颗。接 J2 来线，预留通 J4 的一端。",
+        "check": "+Z 排偏约 0.085 mm。沿 J3 孔轴的 Ø2 试棒在 C054、C058 均干涉。实测杆径与孔轴，试不通即停，勿强锁或扩孔。",
+        "reverse": "记录插头面，释放线束，退两侧机身件，支承舵机并分别收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor3"
+        ],
+        "wire": 2,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C08",
+        "title": "接小臂过肘",
+        "en": "Fit the forearm",
+        "add": [
+          "forearm"
+        ],
+        "focus": [
+          "forearm",
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "012",
+          "011"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "线槽朝线束，沿 012 内导向跨入 J3 两盘。先查两面就位，再装每侧四颗外圈件。",
+        "check": "小孔 R1.50。负 Z 面有斜切，扩口深度不同。折肘时灯照确认线缆不受夹压。",
+        "reverse": "托小臂，先解除折返线束，再退 J3 两侧八颗，稳住支承盘。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "forearm"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C09",
+        "title": "合腕座和 J4",
+        "en": "Fit J4 and its holder",
+        "add": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "focus": [
+          "wrist_motor",
+          "motor4",
+          "forearm"
+        ],
+        "drawings": [
+          "013",
+          "012"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先将 013 套在 012 末端，两处线夹同侧。接 J3 来线并留 J5 一端，装双盘和 J4。机身件两颗落在 012，两颗落在 013。",
+        "check": "确认 J4 双盘与线夹，驱动端中心只装一颗。下一步在旁边单独准备 003 和 J5。",
+        "reverse": "腕架分离后再松下一段线，托住 J4，退机身四颗、收盘并取 013。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "wire": 3,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C10",
+        "title": "在台面预装 J5",
+        "en": "Build the roll module",
+        "add": [
+          "wrist",
+          "motor5"
+        ],
+        "focus": [
+          "wrist",
+          "motor5"
+        ],
+        "drawings": [
+          "003"
+        ],
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "operation": "把 003 当作独立小总成。预穿 J4 来线和通 J6 的线，J5 入腔，前面只用两颗机身件。只装输出盘，锁中心一颗。",
+        "check": "J5 无背盘。按 003 核两孔和过线窗，旧总装的腕架型号不同。此时不把 003 锁到 J4。",
+        "reverse": "在已卸的 003 上取单盘、退前方两颗，从宽口护住插头退出 J5。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C11",
+        "title": "腕架跨入 J4",
+        "en": "Attach the wrist module",
+        "add": [],
+        "focus": [
+          "wrist",
+          "motor5",
+          "motor4"
+        ],
+        "drawings": [
+          "003",
+          "012",
+          "013"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "将已装 J5 的 003 与 J4 对齐。矩形窗与接线口同侧，理好 J4 至 J5 的线，双耳每侧四颗接盘。",
+        "check": "内距 36.20 对简化盘距 36.40 mm。停检背盘侧和走线空间。不要将这八颗重复计入 J5。",
+        "reverse": "先支承整个腕架与 J5，释放 J4 至 J5 线，然后交替卸下两侧八颗，再整体移开。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": 4,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "F01",
+        "title": "固定爪接 J5",
+        "en": "Mount the fixed finger",
+        "add": [
+          "finger"
+        ],
+        "focus": [
+          "finger",
+          "motor5"
+        ],
+        "drawings": [
+          "001",
+          "003",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "固定爪与腕件为一体。以 B 面对 J5 输出盘。先查四处外圈孔的工具与接合路径，保留双孔一侧的空间。",
+        "check": "J6 未装时负 X 侧 扩口 C049、C051 仍挡住直入工具，对应小口 C048、C050。先实核侧送及驱动通路。F-J5 禁发。",
+        "reverse": "支承固定爪，沿已核实的退件通路卸四颗，再分离 J5，不能牵拉插头。",
+        "sources": [
+          "H",
+          "RF",
+          "W",
+          "M"
+        ],
+        "move": [
+          "finger"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "F02",
+        "title": "先放两枚螺母",
+        "en": "Seat both captive nuts",
+        "add": [
+          "nut_left",
+          "nut_right"
+        ],
+        "focus": [
+          "nut_left",
+          "nut_right",
+          "finger"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "按本项目从臂 BOM，在 001 内侧六角槽就位两枚 M3 螺母。用支承托住，对中外侧两孔。J6 尚未装入。",
+        "check": "槽对边 5.60、深 3.30、孔距 8.10 mm。螺母须平放，检查无松动物。已装臂补装按 N 先释放 J6。",
+        "reverse": "在 J6 移出后，从内侧取两枚螺母，分别记下厚度和倒角，不从小孔硬推。",
+        "sources": [
+          "RF",
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "nut_left",
+          "nut_right"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M3 螺母两枚"
+      },
+      {
+        "id": "F03",
+        "title": "封闭 J6 腔",
+        "en": "Seat the gripper servo",
+        "add": [
+          "motor6"
+        ],
+        "focus": [
+          "motor6",
+          "finger",
+          "nut_left",
+          "nut_right"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先核螺母仍在槽内。接 J5 至 J6，壳体两侧各两颗。装驱动盘和背盘，驱动面中央一颗。",
+        "check": "核实两只槽内螺母与舵机侧面的余量，原腕件与 J6 模型有 10.253 mm³ 重叠。",
+        "reverse": "先收盘和四颗机身件，释放 J5 至 J6 的线，托住螺母后取出舵机。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor6"
+        ],
+        "wire": 5,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "F04",
+        "title": "合上活动爪",
+        "en": "Fit the moving jaw",
+        "add": [
+          "jaw"
+        ],
+        "focus": [
+          "jaw",
+          "motor6",
+          "finger"
+        ],
+        "drawings": [
+          "002",
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "按导向让 002 双耳跨入 J6 两侧盘。微雪图示接近垂直的装入姿态仅供辨向。每侧外圈各四颗。",
+        "check": "两耳沉台不等深。试合指面和开口端，检查背盘与线束。装入姿态不定义编码器零点。F-J6 禁发。",
+        "reverse": "托住活动爪，分侧卸下八颗，稳住支承盘并沿导向退出。如只补螺母可按 N 连同 J6 整体退。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "N",
+          "M"
+        ],
+        "move": [
+          "jaw"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "B01-S",
+        "title": "核备选安装板",
+        "en": "Inspect the Seeed alternative",
+        "add": [
+          "mount"
+        ],
+        "focus": [
+          "mount"
+        ],
+        "drawings": [
+          "008",
+          "006"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "用 008 替换 007，复核偏置孔组和板柱。当前只演示安装板，微雪板卡与接口一并移除。",
+        "check": "两处内列孔的同轴通路受遮约 0.359 mm。检查真实板卡、头型与装入路径后才可试制。",
+        "reverse": "解除实物的板柱或连接，记录偏置孔朝向，不按微雪板卡拆法操作。",
+        "sources": [
+          "S",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "B02",
+        "title": "试对背槽",
+        "en": "Check the carrier slot",
+        "add": [],
+        "focus": [
+          "mount",
+          "base_motor",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "008"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "把 008 背部凸台对准 006 的槽位核对几何。留出插头和线夹空间。此构型不含已定位的 Seeed 电子件。",
+        "check": "板卡、隔柱、卡扣弹性和走线均未验证，当前不执行通电或硬件配置。",
+        "reverse": "先确认断电和无载，检查槽口和锁止方式，支承后沿可退出方向分开。",
+        "sources": [
+          "S",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "F05",
+        "title": "试配外挂板 A",
+        "en": "Check side plate A",
+        "add": [
+          "plate_A"
+        ],
+        "focus": [
+          "plate_A",
+          "finger",
+          "nut_left",
+          "nut_right",
+          "jaw"
+        ],
+        "drawings": [
+          "004",
+          "001",
+          "018",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "先用 018 检孔口。只取一块板，底面贴 001 的 F-ADD，沉孔朝外，沿局部 -Z 对准已就位的两枚螺母。此步独立于空载联动。",
+        "check": "A 和 B 互斥。两颗 M3×8 只是候选，先验证头部、有效旋合、活动爪和 J6 余量，未通过不得加载。",
+        "reverse": "先清负载，托板退出两个候选件，沿 F-ADD 的 +Z 取板，确认螺母仍受控。",
+        "sources": [
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "plate_A"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "拟用 M3×8 两颗，待验证"
+      }
+    ],
+    "follower-seeed-B": [
+      {
+        "id": "C01",
+        "title": "让 J1 坐稳",
+        "en": "Seat J1 in the base",
+        "add": [
+          "base",
+          "motor1"
+        ],
+        "focus": [
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "005"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先排好通板和通 J2 的两条线。辨清带齿输出端朝上，装双盘，只锁输出端中心。J1 入 005 中央腔，机身上下各两颗。",
+        "check": "上、下孔组横距分别为 21.00 和 20.50 mm。核对方向与腔宽，原模型存在局部穿插。",
+        "reverse": "托住 J1，退机身上下四颗，护住线束退出，再按原次序收好盘和中心件。底座最后松夹。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor1"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C02",
+        "title": "套底座支座",
+        "en": "Fit the base carrier",
+        "add": [
+          "base_motor"
+        ],
+        "focus": [
+          "base_motor",
+          "base",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "005"
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "operation": "让 006 跨过 005 两侧，对准两只侧孔。板侧线经中口退出，另一条沿支座侧夹上行。两侧各上一个连接件。",
+        "check": "叉口 34.90 对外宽 34.70 mm。只算宽度的总间隙 0.04～0.36 mm。不能用宽度合格替代孔轴检查。",
+        "reverse": "先从卡线位释放线束，拆两侧各一颗，直退支座，不拉接头。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "M"
+        ],
+        "move": [
+          "base_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗"
+      },
+      {
+        "id": "C03",
+        "title": "合上回转架",
+        "en": "Couple the pan yoke",
+        "add": [
+          "shoulder"
+        ],
+        "focus": [
+          "shoulder",
+          "motor1"
+        ],
+        "drawings": [
+          "009",
+          "005"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "沿 009 内侧导向水平跨入 J1 双盘，叉耳一侧对驱动盘，另一侧对背盘。对孔后上、下各四颗外圈件。",
+        "check": "模型孔组偏心约 0.202 mm，名义径向余量只有 0.10 mm。对不上孔先停检，不能强拧拉正。",
+        "reverse": "托住 009，收回上下八颗外圈件，稳住松置背盘，沿导向退出。",
+        "sources": [
+          "H",
+          "W",
+          "M"
+        ],
+        "move": [
+          "shoulder"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C04",
+        "title": "辨认肩座线夹",
+        "en": "Locate the shoulder holder",
+        "add": [
+          "shoulder_motor"
+        ],
+        "focus": [
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "010",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "将 010 套到 009 对应台面，线夹朝上行线一侧。此处先定位，下一步由 J2 的壳体连接共同固定。",
+        "check": "010 与 013 的扣位不同。按图号和侧面线夹核件，不能只凭两排孔认件。",
+        "reverse": "确认 J2 已退出，先松线夹，再将 010 与 009 分开。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "P"
+        ],
+        "move": [
+          "shoulder_motor"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "本步不另计螺钉"
+      },
+      {
+        "id": "C05",
+        "title": "装肩部 J2",
+        "en": "Seat the shoulder servo",
+        "add": [
+          "motor2"
+        ],
+        "focus": [
+          "motor2",
+          "shoulder_motor",
+          "shoulder"
+        ],
+        "drawings": [
+          "009",
+          "010"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "备 J2 双盘，锁驱动端中心件。由开口放入，009 与 010 分别承接两颗机身件。接入 J1 来线，给 J3 留一路。",
+        "check": "两套零件的局部 Z 正向相反。看实物孔口、插头出口与减速比，不按屏幕上下认面。",
+        "reverse": "断电释放两端连接，托住舵机，分侧退四颗机身件并收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor2"
+        ],
+        "wire": 1,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C06",
+        "title": "对接大臂",
+        "en": "Fit the upper arm",
+        "add": [
+          "upper"
+        ],
+        "focus": [
+          "upper",
+          "motor2"
+        ],
+        "drawings": [
+          "011",
+          "009"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "把 011 的线夹转向线束。双耳沿导向跨入 J2 两盘，外圈分别四颗。把向肘部的线引至大臂外侧。",
+        "check": "两侧小口为 R1.50 圆弧，对 Ø3 杆无额外径向余量。检查盘位和孔口，防止压迫线束。",
+        "reverse": "托住大臂和背盘，释放大臂线夹，取下两侧外圈件，再退 011。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "upper"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C07",
+        "title": "装肘部 J3",
+        "en": "Seat the elbow servo",
+        "add": [
+          "motor3"
+        ],
+        "focus": [
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "011"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "在 011 远端凹座装入带双盘的 J3，驱动端中心一颗，机壳两侧各两颗。接 J2 来线，预留通 J4 的一端。",
+        "check": "+Z 排偏约 0.085 mm。沿 J3 孔轴的 Ø2 试棒在 C054、C058 均干涉。实测杆径与孔轴，试不通即停，勿强锁或扩孔。",
+        "reverse": "记录插头面，释放线束，退两侧机身件，支承舵机并分别收盘。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "motor3"
+        ],
+        "wire": 2,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C08",
+        "title": "接小臂过肘",
+        "en": "Fit the forearm",
+        "add": [
+          "forearm"
+        ],
+        "focus": [
+          "forearm",
+          "motor3",
+          "upper"
+        ],
+        "drawings": [
+          "012",
+          "011"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "线槽朝线束，沿 012 内导向跨入 J3 两盘。先查两面就位，再装每侧四颗外圈件。",
+        "check": "小孔 R1.50。负 Z 面有斜切，扩口深度不同。折肘时灯照确认线缆不受夹压。",
+        "reverse": "托小臂，先解除折返线束，再退 J3 两侧八颗，稳住支承盘。",
+        "sources": [
+          "H",
+          "W",
+          "S",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "forearm"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "C09",
+        "title": "合腕座和 J4",
+        "en": "Fit J4 and its holder",
+        "add": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "focus": [
+          "wrist_motor",
+          "motor4",
+          "forearm"
+        ],
+        "drawings": [
+          "013",
+          "012"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先将 013 套在 012 末端，两处线夹同侧。接 J3 来线并留 J5 一端，装双盘和 J4。机身件两颗落在 012，两颗落在 013。",
+        "check": "确认 J4 双盘与线夹，驱动端中心只装一颗。下一步在旁边单独准备 003 和 J5。",
+        "reverse": "腕架分离后再松下一段线，托住 J4，退机身四颗、收盘并取 013。",
+        "sources": [
+          "H",
+          "W",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist_motor",
+          "motor4"
+        ],
+        "wire": 3,
+        "hold": false,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C10",
+        "title": "在台面预装 J5",
+        "en": "Build the roll module",
+        "add": [
+          "wrist",
+          "motor5"
+        ],
+        "focus": [
+          "wrist",
+          "motor5"
+        ],
+        "drawings": [
+          "003"
+        ],
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "operation": "把 003 当作独立小总成。预穿 J4 来线和通 J6 的线，J5 入腔，前面只用两颗机身件。只装输出盘，锁中心一颗。",
+        "check": "J5 无背盘。按 003 核两孔和过线窗，旧总装的腕架型号不同。此时不把 003 锁到 J4。",
+        "reverse": "在已卸的 003 上取单盘、退前方两颗，从宽口护住插头退出 J5。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M2×6 2 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "C11",
+        "title": "腕架跨入 J4",
+        "en": "Attach the wrist module",
+        "add": [],
+        "focus": [
+          "wrist",
+          "motor5",
+          "motor4"
+        ],
+        "drawings": [
+          "003",
+          "012",
+          "013"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "将已装 J5 的 003 与 J4 对齐。矩形窗与接线口同侧，理好 J4 至 J5 的线，双耳每侧四颗接盘。",
+        "check": "内距 36.20 对简化盘距 36.40 mm。停检背盘侧和走线空间。不要将这八颗重复计入 J5。",
+        "reverse": "先支承整个腕架与 J5，释放 J4 至 J5 线，然后交替卸下两侧八颗，再整体移开。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "RL",
+          "M"
+        ],
+        "move": [
+          "wrist",
+          "motor5"
+        ],
+        "wire": 4,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "F01",
+        "title": "固定爪接 J5",
+        "en": "Mount the fixed finger",
+        "add": [
+          "finger"
+        ],
+        "focus": [
+          "finger",
+          "motor5"
+        ],
+        "drawings": [
+          "001",
+          "003",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "operation": "固定爪与腕件为一体。以 B 面对 J5 输出盘。先查四处外圈孔的工具与接合路径，保留双孔一侧的空间。",
+        "check": "J6 未装时负 X 侧 扩口 C049、C051 仍挡住直入工具，对应小口 C048、C050。先实核侧送及驱动通路。F-J5 禁发。",
+        "reverse": "支承固定爪，沿已核实的退件通路卸四颗，再分离 J5，不能牵拉插头。",
+        "sources": [
+          "H",
+          "RF",
+          "W",
+          "M"
+        ],
+        "move": [
+          "finger"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 4 颗"
+      },
+      {
+        "id": "F02",
+        "title": "先放两枚螺母",
+        "en": "Seat both captive nuts",
+        "add": [
+          "nut_left",
+          "nut_right"
+        ],
+        "focus": [
+          "nut_left",
+          "nut_right",
+          "finger"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "按本项目从臂 BOM，在 001 内侧六角槽就位两枚 M3 螺母。用支承托住，对中外侧两孔。J6 尚未装入。",
+        "check": "槽对边 5.60、深 3.30、孔距 8.10 mm。螺母须平放，检查无松动物。已装臂补装按 N 先释放 J6。",
+        "reverse": "在 J6 移出后，从内侧取两枚螺母，分别记下厚度和倒角，不从小孔硬推。",
+        "sources": [
+          "RF",
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "nut_left",
+          "nut_right"
+        ],
+        "wire": null,
+        "hold": false,
+        "fasteners": "M3 螺母两枚"
+      },
+      {
+        "id": "F03",
+        "title": "封闭 J6 腔",
+        "en": "Seat the gripper servo",
+        "add": [
+          "motor6"
+        ],
+        "focus": [
+          "motor6",
+          "finger",
+          "nut_left",
+          "nut_right"
+        ],
+        "drawings": [
+          "001",
+          "A04"
+        ],
+        "counts": [
+          4,
+          1,
+          0
+        ],
+        "operation": "先核螺母仍在槽内。接 J5 至 J6，壳体两侧各两颗。装驱动盘和背盘，驱动面中央一颗。",
+        "check": "核实两只槽内螺母与舵机侧面的余量，原腕件与 J6 模型有 10.253 mm³ 重叠。",
+        "reverse": "先收盘和四颗机身件，释放 J5 至 J6 的线，托住螺母后取出舵机。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "M"
+        ],
+        "move": [
+          "motor6"
+        ],
+        "wire": 5,
+        "hold": true,
+        "fasteners": "M2×6 4 颗，M3×6 中心 1 颗"
+      },
+      {
+        "id": "F04",
+        "title": "合上活动爪",
+        "en": "Fit the moving jaw",
+        "add": [
+          "jaw"
+        ],
+        "focus": [
+          "jaw",
+          "motor6",
+          "finger"
+        ],
+        "drawings": [
+          "002",
+          "001",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "operation": "按导向让 002 双耳跨入 J6 两侧盘。微雪图示接近垂直的装入姿态仅供辨向。每侧外圈各四颗。",
+        "check": "两耳沉台不等深。试合指面和开口端，检查背盘与线束。装入姿态不定义编码器零点。F-J6 禁发。",
+        "reverse": "托住活动爪，分侧卸下八颗，稳住支承盘并沿导向退出。如只补螺母可按 N 连同 J6 整体退。",
+        "sources": [
+          "H",
+          "W",
+          "RF",
+          "N",
+          "M"
+        ],
+        "move": [
+          "jaw"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "M3×6 外圈 8 颗"
+      },
+      {
+        "id": "B01-S",
+        "title": "核备选安装板",
+        "en": "Inspect the Seeed alternative",
+        "add": [
+          "mount"
+        ],
+        "focus": [
+          "mount"
+        ],
+        "drawings": [
+          "008",
+          "006"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "用 008 替换 007，复核偏置孔组和板柱。当前只演示安装板，微雪板卡与接口一并移除。",
+        "check": "两处内列孔的同轴通路受遮约 0.359 mm。检查真实板卡、头型与装入路径后才可试制。",
+        "reverse": "解除实物的板柱或连接，记录偏置孔朝向，不按微雪板卡拆法操作。",
+        "sources": [
+          "S",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "B02",
+        "title": "试对背槽",
+        "en": "Check the carrier slot",
+        "add": [],
+        "focus": [
+          "mount",
+          "base_motor",
+          "motor1"
+        ],
+        "drawings": [
+          "006",
+          "008"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "把 008 背部凸台对准 006 的槽位核对几何。留出插头和线夹空间。此构型不含已定位的 Seeed 电子件。",
+        "check": "板卡、隔柱、卡扣弹性和走线均未验证，当前不执行通电或硬件配置。",
+        "reverse": "先确认断电和无载，检查槽口和锁止方式，支承后沿可退出方向分开。",
+        "sources": [
+          "S",
+          "M",
+          "P"
+        ],
+        "move": [
+          "mount"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "按板卡实物核实"
+      },
+      {
+        "id": "F05",
+        "title": "试配外挂板 B",
+        "en": "Check side plate B",
+        "add": [
+          "plate_B"
+        ],
+        "focus": [
+          "plate_B",
+          "finger",
+          "nut_left",
+          "nut_right",
+          "jaw"
+        ],
+        "drawings": [
+          "017",
+          "001",
+          "018",
+          "A04"
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "operation": "先用 018 检孔口。只取一块板，底面贴 001 的 F-ADD，沉孔朝外，沿局部 -Z 对准已就位的两枚螺母。此步独立于空载联动。",
+        "check": "A 和 B 互斥。两颗 M3×8 只是候选，先验证头部、有效旋合、活动爪和 J6 余量，未通过不得加载。",
+        "reverse": "先清负载，托板退出两个候选件，沿 F-ADD 的 +Z 取板，确认螺母仍受控。",
+        "sources": [
+          "N",
+          "M",
+          "P"
+        ],
+        "move": [
+          "plate_B"
+        ],
+        "wire": null,
+        "hold": true,
+        "fasteners": "拟用 M3×8 两颗，待验证"
+      }
+    ]
+  }
+}

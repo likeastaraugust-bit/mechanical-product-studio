@@ -1,0 +1,23 @@
+﻿图号,名称,English,key,图册起页,图册止页,A2张数,原生尺寸数,剖切数,独立评分,数字评审,目录,清单_SHA256
+SO101-001,固定夹爪与腕件,Fixed finger & wrist,finger,2,6,5,14,3,99,PASS,drawings/SO101-001/,8b60db3f781f4b3ec20e299196d491247876a6e9b2f07c6eaf3822ea35383917
+SO101-002,活动夹爪,Moving jaw,jaw,7,10,4,9,1,97,PASS,drawings/SO101-002/,1e4f16b7ded07b0846c4b834ec24276800e353e600325226b072e1ea6215f9a5
+SO101-003,腕部俯仰架,Wrist yoke,wrist,11,14,4,11,1,97,PASS,drawings/SO101-003/,0966189fe8d601254cac104bcb4e72ad5642d2cdda3cf92885257ea6dacc8d9b
+SO101-004,外挂试装板 A,Adapter plate A,plate_A,15,16,2,12,1,99,PASS,drawings/SO101-004/,552effb547f8857b094e0efa59423dde539dc8f591f75498077089dac74e2ab1
+SO101-005,底座,Base,base,17,20,4,9,1,100,PASS,drawings/SO101-005/,631a299ae4f169e5e159c32e71b11839d713e9064b8b6e28efe4fe9d4ea78471
+SO101-006,底座舵机支座,Base servo holder,base_motor,21,24,4,9,1,100,PASS,drawings/SO101-006/,b5b27a5e3c4f99f6b127d05ebfa4afe0b1d3a563c96c1432c68a8e5d6f25749f
+SO101-007,微雪安装板,Waveshare mount,mount,25,28,4,13,2,99,PASS,drawings/SO101-007/,a85adfad53e7141cdc85b51b0f1f013565fc6f71a18c225f205f2a25bcb8a841
+SO101-008,Seeed 备选安装板,Seeed mount,seeed,29,33,5,16,4,98,PASS,drawings/SO101-008/,f267e242d51498c09dd97350bca813bdd9d70c5d5da5337e5cfa79c536a0c0e2
+SO101-009,肩部回转架,Shoulder carrier,shoulder,34,37,4,10,1,98,PASS,drawings/SO101-009/,028da922e1931c9473d58e82b6756a67347fe4e3537d4dd9897d2fb111b8d550
+SO101-010,肩关节舵机架,Shoulder servo holder,shoulder_motor,38,41,4,17,2,98,PASS,drawings/SO101-010/,dd5857f1b1b0916a72a3e324150a83e4ba7d022fc85b2298965ab3265ec97340
+SO101-011,大臂,Upper arm,upper,42,45,4,10,1,99,PASS,drawings/SO101-011/,c9841c0aa5fd4883540ba2684f91382e07afb14f1ef0bceab21331b5d85bbcb4
+SO101-012,小臂,Forearm,forearm,46,49,4,10,1,98,PASS,drawings/SO101-012/,a0f1f75befb451082a429d70026ec2cc869a6f2f532667ef703e0fe5007af28c
+SO101-013,腕部舵机架,Wrist servo holder,wrist_motor,50,53,4,17,2,99,PASS,drawings/SO101-013/,78157d42f280a6571b7987b781b463f5bae1916b192370edb94a21d8f517814c
+SO101-014,主臂腕件,Leader wrist,grip,54,58,5,15,3,99,PASS,drawings/SO101-014/,969815acb3d2c89f03693f42b443e71b79d969e2e29cfb65bfddb05c958b89ec
+SO101-015,主臂手柄,Leader handle,handle,59,63,5,16,5,99,PASS,drawings/SO101-015/,7fa434646c96c6a0377ecafb0b847b8e409fb73a9fa1309bb9c507ad32e4cb51
+SO101-016,扳机,Trigger,trigger,64,68,5,16,3,98,PASS,drawings/SO101-016/,2b0e465886ab160ce3fe89cbe0a5d279c635278e76f1c7f0c7bcdc9b493f1fc2
+SO101-017,外挂试装板 B,Adapter plate B,plate_B,69,70,2,12,1,99,PASS,drawings/SO101-017/,a5e45aa84550be2232faab5fd867c53639711adc94ed1bfb419aa7cec916935b
+SO101-018,双孔试片,Twin-hole coupon,coupon,71,72,2,9,1,99,PASS,drawings/SO101-018/,23aca46438792b3198a6a9014de5cfea8750016f09ee87b7ae29b750f89d9a06
+SO101-A01,主臂总装,Leader assembly,leader,73,79,7,18,7,100,PASS,drawings/SO101-A01/,f8f033525d18b179e06b53435bc1744e856e7ce23bb984995e0cf48602b73f8a
+SO101-A02,从臂总装,Follower assembly,follower,80,86,7,18,7,100,PASS,drawings/SO101-A02/,14c6dd26e4435962b6bbc5d5980549b9802129d0d5810e453261c9ca086b41a5
+SO101-A03,主臂手柄机构,Leader end assembly,leader_end,87,91,5,13,4,100,PASS,drawings/SO101-A03/,db206a0384e9126ef2edb06a0ac3e9d837b2e696c4074737b1e4b12cb836d131
+SO101-A04,从臂夹爪与外挂板,Gripper & adapter,follower_end,92,96,5,15,6,100,PASS,drawings/SO101-A04/,e72c357d9257316e3265613bf2d7ab54243280b762149e1950b776bf8cb50aae

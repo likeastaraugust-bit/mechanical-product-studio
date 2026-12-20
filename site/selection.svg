@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 418" fill="#112547" font-family="sans-serif" font-size="21">
+<rect width="740" height="418" fill="#f2f6fd"/><rect x="30" y="25" width="680" height="368" rx="12" fill="white" stroke="#cfdbed"/>
+<g transform="translate(55 76)">
+<text font-size="27" font-weight="bold">选择样件与交付范围</text><text x="628" text-anchor="end" fill="#526481" font-size="18">示意数据</text>
+<path d="M0 24h630M0 179h630" stroke="#dbe2ef"/>
+<text y="69" font-weight="bold">腕部总成</text><text x="628" y="69" text-anchor="end" fill="#1559de">◉　作为样件</text>
+<text y="114">建模　法兰、夹爪与连接件</text>
+<text y="150" fill="#566882">待核　螺钉长度、工具空间</text>
+<text y="222" font-weight="bold">本批交付项</text>
+<g transform="translate(0 252)"><rect width="24" height="24" rx="4" fill="#1559de"/><path d="M5 11l5 5 9-10" fill="none" stroke="white" stroke-width="3"/><text x="35" y="20">STEP</text></g><g transform="translate(145 252)"><rect width="24" height="24" rx="4" fill="#1559de"/><path d="M5 11l5 5 9-10" fill="none" stroke="white" stroke-width="3"/><text x="35" y="20">交互 HTML</text></g><g transform="translate(366 252)"><rect width="24" height="24" rx="4" fill="#1559de"/><path d="M5 11l5 5 9-10" fill="none" stroke="white" stroke-width="3"/><text x="35" y="20">DWG</text></g><g transform="translate(518 252)"><rect width="24" height="24" rx="4" fill="#1559de"/><path d="M5 11l5 5 9-10" fill="none" stroke="white" stroke-width="3"/><text x="35" y="20">PDF</text></g>
+</g></svg>

@@ -1,0 +1,177 @@
+{
+  "method": "在新解压的工程副本中按表宽调用 source.plate.plate，逐个导出 STEP 并在独立文件中回读实体，测圆柱面与轴向范围。34 mm 两次均与基线双向布尔相减。仅用于数字尺寸验证。",
+  "reference": "models/plate_A.step",
+  "reference_sha256": "a0b6553380e4cd2a8f170022675c67dbc2be10fb44f9937bbe8d61579f17d035",
+  "generator": "source/plate.py",
+  "generator_sha256": "20aa61bd71aa7f1222c7af61fb411276a2dc6a16640df174c0ce96cfcf20d3e6",
+  "unit": "mm",
+  "runs": [
+    {
+      "run": 1,
+      "width_mm": 34,
+      "x_range_mm": [
+        -25.0,
+        9.0
+      ],
+      "readback_volume_mm3": 1619.6088503371273,
+      "cylinders": [
+        {
+          "xy_mm": [
+            -4.05,
+            0.0
+          ],
+          "diameter_mm": 3.3,
+          "z_range_mm": [
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "xy_mm": [
+            4.05,
+            0.0
+          ],
+          "diameter_mm": 3.3,
+          "z_range_mm": [
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "xy_mm": [
+            -4.05,
+            0.0
+          ],
+          "diameter_mm": 5.4,
+          "z_range_mm": [
+            2.0,
+            4.0
+          ]
+        },
+        {
+          "xy_mm": [
+            4.05,
+            0.0
+          ],
+          "diameter_mm": 5.4,
+          "z_range_mm": [
+            2.0,
+            4.0
+          ]
+        }
+      ],
+      "restored_difference_mm3": 0.0
+    },
+    {
+      "run": 2,
+      "width_mm": 35,
+      "x_range_mm": [
+        -26.0,
+        9.0
+      ],
+      "readback_volume_mm3": 1687.4863503373003,
+      "cylinders": [
+        {
+          "xy_mm": [
+            -4.05,
+            0.0
+          ],
+          "diameter_mm": 3.3,
+          "z_range_mm": [
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "xy_mm": [
+            4.05,
+            0.0
+          ],
+          "diameter_mm": 3.3,
+          "z_range_mm": [
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "xy_mm": [
+            -4.05,
+            0.0
+          ],
+          "diameter_mm": 5.4,
+          "z_range_mm": [
+            2.0,
+            4.0
+          ]
+        },
+        {
+          "xy_mm": [
+            4.05,
+            0.0
+          ],
+          "diameter_mm": 5.4,
+          "z_range_mm": [
+            2.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "width_mm": 34,
+      "x_range_mm": [
+        -25.0,
+        9.0
+      ],
+      "readback_volume_mm3": 1619.6088503371273,
+      "cylinders": [
+        {
+          "xy_mm": [
+            -4.05,
+            0.0
+          ],
+          "diameter_mm": 3.3,
+          "z_range_mm": [
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "xy_mm": [
+            4.05,
+            0.0
+          ],
+          "diameter_mm": 3.3,
+          "z_range_mm": [
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "xy_mm": [
+            -4.05,
+            0.0
+          ],
+          "diameter_mm": 5.4,
+          "z_range_mm": [
+            2.0,
+            4.0
+          ]
+        },
+        {
+          "xy_mm": [
+            4.05,
+            0.0
+          ],
+          "diameter_mm": 5.4,
+          "z_range_mm": [
+            2.0,
+            4.0
+          ]
+        }
+      ],
+      "restored_difference_mm3": 0.0
+    }
+  ]
+}

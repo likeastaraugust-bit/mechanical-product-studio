@@ -1,0 +1,682 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" data-front="+Z" data-right="+X" data-scale="5">
+<polyline points="10,10 410,10 410,287 10,287 10,10" fill="none" stroke="#000000" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43.333" y="7.065" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">1</text>
+<text x="43.333" y="292.665" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">1</text>
+<polyline points="76.667,10 76.667,5.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="7.065" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">2</text>
+<polyline points="76.667,287 76.667,291.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="292.665" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">2</text>
+<polyline points="143.333,10 143.333,5.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176.667" y="7.065" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">3</text>
+<polyline points="143.333,287 143.333,291.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176.667" y="292.665" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">3</text>
+<polyline points="210,10 210,5.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="243.333" y="7.065" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">4</text>
+<polygon points="207.8,6 210,10 212.2,6" stroke="none" fill="#000000"/>
+<polyline points="210,287 210,291.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="243.333" y="292.665" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">4</text>
+<polygon points="207.8,291 210,287 212.2,291" stroke="none" fill="#000000"/>
+<polyline points="276.667,10 276.667,5.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="310" y="7.065" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">5</text>
+<polyline points="276.667,287 276.667,291.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="310" y="292.665" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">5</text>
+<polyline points="343.333,10 343.333,5.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="376.667" y="7.065" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">6</text>
+<polyline points="343.333,287 343.333,291.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="376.667" y="292.665" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">6</text>
+<text x="5.6" y="45.99" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<text x="414.4" y="45.99" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<polyline points="10,79.25 5.5,79.25" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="5.6" y="115.24" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<polyline points="410,79.25 414.5,79.25" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="414.4" y="115.24" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<polyline points="10,148.5 5.5,148.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="5.6" y="184.49" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<polygon points="6,146.3 10,148.5 6,150.7" stroke="none" fill="#000000"/>
+<polyline points="410,148.5 414.5,148.5" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="414.4" y="184.49" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<polygon points="414,146.3 410,148.5 414,150.7" stroke="none" fill="#000000"/>
+<polyline points="10,217.75 5.5,217.75" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="5.6" y="253.74" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">D</text>
+<polyline points="410,217.75 414.5,217.75" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="414.4" y="253.74" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.9" font-weight="normal" fill="#000000" text-anchor="middle">D</text>
+<polyline points="4,4 16,4" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="4,4 4,14" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="4,293 16,293" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="4,293 4,283" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="416,4 404,4" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="416,4 416,14" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="416,293 404,293" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="416,293 416,283" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10,21 83,21 83,10" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="31,10 31,21" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20.5" y="14.302" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="normal" fill="#000000" text-anchor="middle">图纸号</text>
+<text x="20.5" y="18.84" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.97" font-weight="normal" fill="#000000" text-anchor="middle">DWG NO.</text>
+<text x="57" y="16.942" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4.12" font-weight="bold" fill="#000000" text-anchor="middle">SO101-004 / 01</text>
+<text x="174" y="17.37" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4.2" font-weight="bold" fill="#000000" text-anchor="middle">外形、安装孔与承压面    /    PROFILE AND FASTENER SEATS</text>
+<polyline points="267,10 410,10 410,24.4 267,24.4 267,10" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="283,10 283,24.4" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="304,10 304,24.4" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="379,10 379,24.4" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="275" y="14.652" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="bold" fill="#000000" text-anchor="middle">版 REV</text>
+<text x="293.5" y="14.652" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="bold" fill="#000000" text-anchor="middle">区 ZONE</text>
+<text x="341.5" y="14.652" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="bold" fill="#000000" text-anchor="middle">变更内容   /   CHANGE</text>
+<text x="394.5" y="14.652" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="bold" fill="#000000" text-anchor="middle">日期 DATE</text>
+<polyline points="267,17.1 410,17.1" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="275" y="21.852" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="normal" fill="#000000" text-anchor="middle">I1</text>
+<text x="293.5" y="21.852" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="normal" fill="#000000" text-anchor="middle">全图  ALL</text>
+<text x="341.5" y="21.852" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="normal" fill="#000000" text-anchor="middle">原几何  /  ORIGINAL</text>
+<text x="394.5" y="21.852" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="normal" fill="#000000" text-anchor="middle">2026-12-20</text>
+<polyline points="247,237 410,237 410,287 247,287 247,237" fill="none" stroke="#000000" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="247,249 410,249" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="247,262 410,262" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="247,274 410,274" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="297,237 297,249" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="377,237 377,249" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272" y="245.345" font-family="Arial Unicode MS, Arial, sans-serif" font-size="6.7" font-weight="bold" fill="#000000" text-anchor="middle">SO–101</text>
+<text x="337" y="242.078" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.65" font-weight="bold" fill="#000000" text-anchor="middle">工业样图    /    工艺评审与首件准备</text>
+<text x="337" y="247" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3" font-weight="normal" fill="#000000" text-anchor="middle">PROCESS REVIEW    /    NO PRODUCTION RELEASE</text>
+<text x="393.5" y="244.4" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4" font-weight="bold" fill="#000000" text-anchor="middle">A3    /    mm</text>
+<polyline points="272,249 272,287" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="342,249 342,287" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="376,249 376,287" fill="none" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="259.5" y="254.508" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.45" font-weight="normal" fill="#000000" text-anchor="middle">零件名称</text>
+<text x="259.5" y="258.915" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.9" font-weight="normal" fill="#000000" text-anchor="middle">ITEM</text>
+<text x="259.5" y="267.007" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.45" font-weight="normal" fill="#000000" text-anchor="middle">材料 · 工艺</text>
+<text x="259.5" y="271.415" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.9" font-weight="normal" fill="#000000" text-anchor="middle">MATERIAL</text>
+<text x="259.5" y="279.507" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.45" font-weight="normal" fill="#000000" text-anchor="middle">零件号</text>
+<text x="259.5" y="283.915" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.9" font-weight="normal" fill="#000000" text-anchor="middle">PART NO.</text>
+<text x="307" y="254.442" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4.12" font-weight="bold" fill="#000000" text-anchor="middle">外挂试装板 A</text>
+<text x="307" y="259.537" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.25" font-weight="normal" fill="#000000" text-anchor="middle">Adapter plate A</text>
+<text x="307" y="269.418" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4.05" font-weight="normal" fill="#000000" text-anchor="middle">6061-T6  /  CNC</text>
+<text x="307" y="282.25" font-family="Arial Unicode MS, Arial, sans-serif" font-size="5" font-weight="bold" fill="#000000" text-anchor="middle">SO101-004</text>
+<text x="359" y="253.958" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.08" font-weight="normal" fill="#000000" text-anchor="middle">质量 g   MASS</text>
+<text x="359" y="259.219" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.77" font-weight="bold" fill="#000000" text-anchor="middle">4.37</text>
+<text x="359" y="266.458" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.08" font-weight="normal" fill="#000000" text-anchor="middle">比例   SCALE</text>
+<text x="359" y="271.719" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.77" font-weight="bold" fill="#000000" text-anchor="middle">5:1</text>
+<text x="359" y="278.958" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.08" font-weight="normal" fill="#000000" text-anchor="middle">页次   SHEET</text>
+<text x="359" y="284.219" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.77" font-weight="bold" fill="#000000" text-anchor="middle">01  /  01</text>
+<text x="393" y="256.795" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.7" font-weight="bold" fill="#000000" text-anchor="middle">版次 REV    I1</text>
+<text x="393" y="269.207" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.45" font-weight="normal" fill="#000000" text-anchor="middle">第一角   /   1st</text>
+<circle cx="385.6" cy="280.6" r="4.7" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="385.6" cy="280.6" r="2.35" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="392,275.9 403,278.25 403,282.95 392,285.3 392,275.9" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="379,280.6 407,280.6" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="385.6,274.8 385.6,286.3" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="10,278 247,278" fill="none" stroke="#000000" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="106,278 106,287" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="187,278 187,287" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="15,280.45 14.499,281.81 13.05,281.867 14.189,282.764 13.795,284.158 15,283.353 16.205,284.158 15.811,282.764 16.95,281.867 15.501,281.81 15,280.45" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="19" y="283.561" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.03" font-weight="normal" fill="#000000" text-anchor="start">关键特性  KEY     (   ) 参考  REF     禁止量图  DO NOT SCALE</text>
+<text x="146.5" y="283.7" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.43" font-weight="normal" fill="#000000" text-anchor="middle">未注线性与角度   GB/T 1804-2000 m</text>
+<text x="217" y="283.666" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.33" font-weight="normal" fill="#000000" text-anchor="middle">形位标注   GB/T 1182-2018</text>
+<polyline points="70,143.5 104.333,143.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,135.5 62.03,136.197 62.122,136.889 62.273,137.571 62.482,138.236 62.75,138.881 63.072,139.5 63.447,140.089 63.872,140.642 64.343,141.157 64.858,141.628 65.411,142.053 66,142.428 66.619,142.75 67.264,143.018 67.929,143.227 68.611,143.378 69.303,143.47 70,143.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,141.75 104.333,141.75" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="104.333,143.5 104.976,143.474 105.615,143.397 106.245,143.268 106.863,143.089 107.465,142.862 108.046,142.586 108.604,142.265 109.133,141.9" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="63.75,135.5 63.78,136.113 63.87,136.719 64.019,137.314 64.226,137.892 64.488,138.446 64.803,138.972 65.169,139.465 65.581,139.919 66.035,140.331 66.528,140.697 67.054,141.012 67.608,141.274 68.186,141.481 68.781,141.63 69.387,141.72 70,141.75" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,66.5 62,135.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="104.333,141.75 104.907,141.724 105.476,141.645 106.035,141.514 106.58,141.332 107.106,141.101 107.609,140.823 108.083,140.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="108.083,140.5 123.817,128.7" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="123.817,128.7 124.462,128.255 125.142,127.864 125.85,127.528 126.583,127.25 127.337,127.033 128.105,126.876 128.883,126.782 129.667,126.75" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="129.667,126.75 224,126.75" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224,126.75 224.613,126.72 225.219,126.63 225.814,126.481 226.392,126.274 226.946,126.012 227.472,125.697 227.965,125.331 228.419,124.919 228.831,124.465 229.197,123.972 229.512,123.446 229.774,122.892 229.981,122.314 230.13,121.719 230.22,121.113 230.25,120.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230.25,120.5 230.25,81.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="230.25,81.5 230.22,80.887 230.13,80.281 229.981,79.686 229.774,79.108 229.512,78.554 229.197,78.028 228.831,77.535 228.419,77.081 227.965,76.669 227.472,76.303 226.946,75.988 226.392,75.726 225.814,75.519 225.219,75.37 224.613,75.28 224,75.25" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224,75.25 129.667,75.25" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="129.667,75.25 128.883,75.218 128.105,75.124 127.337,74.967 126.583,74.75 125.85,74.472 125.142,74.136 124.462,73.745 123.817,73.3" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="123.817,73.3 108.083,61.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="108.083,61.5 107.609,61.177 107.106,60.899 106.58,60.668 106.035,60.486 105.476,60.355 104.907,60.276 104.333,60.25" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="104.333,60.25 70,60.25" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,60.25 69.387,60.28 68.781,60.37 68.186,60.519 67.608,60.726 67.054,60.988 66.528,61.303 66.035,61.669 65.581,62.081 65.169,62.535 64.803,63.028 64.488,63.554 64.226,64.108 64.019,64.686 63.87,65.281 63.78,65.887 63.75,66.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="63.75,66.5 63.75,135.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="153.25,101 153.281,100.079 153.376,99.162 153.532,98.253 153.751,97.358 154.029,96.479 154.368,95.622 154.764,94.789 155.215,93.986 155.721,93.215 156.278,92.48 156.884,91.786 157.536,91.134 158.23,90.528 158.965,89.971 159.736,89.465 160.539,89.014 161.372,88.618 162.229,88.279 163.108,88.001 164.003,87.782 164.912,87.626 165.829,87.531 166.75,87.5 167.671,87.531 168.588,87.626 169.497,87.782 170.392,88.001 171.271,88.279 172.128,88.618 172.961,89.014 173.764,89.465 174.535,89.971 175.27,90.528 175.964,91.134 176.616,91.786 177.222,92.48 177.779,93.215 178.285,93.986 178.736,94.789 179.132,95.622 179.471,96.479 179.749,97.358 179.968,98.253 180.124,99.162 180.219,100.079 180.25,101 180.219,101.921 180.124,102.838 179.968,103.747 179.749,104.642 179.471,105.521 179.132,106.378 178.736,107.211 178.285,108.014 177.779,108.785 177.222,109.52 176.616,110.214 175.964,110.866 175.27,111.472 174.535,112.029 173.764,112.535 172.961,112.986 172.128,113.382 171.271,113.721 170.392,113.999 169.497,114.218 168.588,114.374 167.671,114.469 166.75,114.5 165.829,114.469 164.912,114.374 164.003,114.218 163.108,113.999 162.229,113.721 161.372,113.382 160.539,112.986 159.736,112.535 158.965,112.029 158.23,111.472 157.536,110.866 156.884,110.214 156.278,109.52 155.721,108.785 155.215,108.014 154.764,107.211 154.368,106.378 154.029,105.521 153.751,104.642 153.532,103.747 153.376,102.838 153.281,101.921 153.25,101" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="193.75,101 193.781,100.079 193.876,99.162 194.032,98.253 194.251,97.358 194.529,96.479 194.868,95.622 195.264,94.789 195.715,93.986 196.221,93.215 196.778,92.48 197.384,91.786 198.036,91.134 198.73,90.528 199.465,89.971 200.236,89.465 201.039,89.014 201.872,88.618 202.729,88.279 203.608,88.001 204.503,87.782 205.412,87.626 206.329,87.531 207.25,87.5 208.171,87.531 209.088,87.626 209.997,87.782 210.892,88.001 211.771,88.279 212.628,88.618 213.461,89.014 214.264,89.465 215.035,89.971 215.77,90.528 216.464,91.134 217.116,91.786 217.722,92.48 218.279,93.215 218.785,93.986 219.236,94.789 219.632,95.622 219.971,96.479 220.249,97.358 220.468,98.253 220.624,99.162 220.719,100.079 220.75,101 220.719,101.921 220.624,102.838 220.468,103.747 220.249,104.642 219.971,105.521 219.632,106.378 219.236,107.211 218.785,108.014 218.279,108.785 217.722,109.52 217.116,110.214 216.464,110.866 215.77,111.472 215.035,112.029 214.264,112.535 213.461,112.986 212.628,113.382 211.771,113.721 210.892,113.999 209.997,114.218 209.088,114.374 208.171,114.469 207.25,114.5 206.329,114.469 205.412,114.374 204.503,114.218 203.608,113.999 202.729,113.721 201.872,113.382 201.039,112.986 200.236,112.535 199.465,112.029 198.73,111.472 198.036,110.866 197.384,110.214 196.778,109.52 196.221,108.785 195.715,108.014 195.264,107.211 194.868,106.378 194.529,105.521 194.251,104.642 194.032,103.747 193.876,102.838 193.781,101.921 193.75,101" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="109.133,141.9 124.867,130.1" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,58.5 69.303,58.53 68.611,58.622 67.929,58.773 67.264,58.982 66.619,59.25 66,59.572 65.411,59.947 64.858,60.372 64.343,60.843 63.872,61.358 63.447,61.911 63.072,62.5 62.75,63.119 62.482,63.764 62.273,64.429 62.122,65.111 62.03,65.803 62,66.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="124.867,130.1 125.396,129.735 125.954,129.414 126.535,129.138 127.137,128.911 127.755,128.732 128.385,128.603 129.024,128.526 129.667,128.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="104.333,58.5 70,58.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="129.667,128.5 224,128.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="109.133,60.1 108.604,59.735 108.046,59.414 107.465,59.138 106.863,58.911 106.245,58.732 105.615,58.603 104.976,58.526 104.333,58.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224,128.5 224.697,128.47 225.389,128.378 226.071,128.227 226.736,128.018 227.381,127.75 228,127.428 228.589,127.053 229.142,126.628 229.657,126.157 230.128,125.642 230.553,125.089 230.928,124.5 231.25,123.881 231.518,123.236 231.727,122.571 231.878,121.889 231.97,121.197 232,120.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="124.867,71.9 109.133,60.1" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,120.5 232,81.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="129.667,73.5 129.024,73.474 128.385,73.397 127.755,73.268 127.137,73.089 126.535,72.862 125.954,72.586 125.396,72.265 124.867,71.9" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,81.5 231.97,80.803 231.878,80.111 231.727,79.429 231.518,78.764 231.25,78.119 230.928,77.5 230.553,76.911 230.128,76.358 229.657,75.843 229.142,75.372 228.589,74.947 228,74.572 227.381,74.25 226.736,73.982 226.071,73.773 225.389,73.622 224.697,73.53 224,73.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224,73.5 129.667,73.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="158.5,101 158.531,100.281 158.625,99.567 158.781,98.865 158.998,98.178 159.273,97.513 159.605,96.875 159.992,96.268 160.43,95.697 160.916,95.166 161.447,94.68 162.018,94.242 162.625,93.855 163.263,93.523 163.928,93.248 164.615,93.031 165.317,92.875 166.031,92.781 166.75,92.75 167.469,92.781 168.183,92.875 168.885,93.031 169.572,93.248 170.237,93.523 170.875,93.855 171.482,94.242 172.053,94.68 172.584,95.166 173.07,95.697 173.508,96.268 173.895,96.875 174.227,97.513 174.502,98.178 174.719,98.865 174.875,99.567 174.969,100.281 175,101 174.969,101.719 174.875,102.433 174.719,103.135 174.502,103.822 174.227,104.487 173.895,105.125 173.508,105.732 173.07,106.303 172.584,106.834 172.053,107.32 171.482,107.758 170.875,108.145 170.237,108.477 169.572,108.752 168.885,108.969 168.183,109.125 167.469,109.219 166.75,109.25 166.031,109.219 165.317,109.125 164.615,108.969 163.928,108.752 163.263,108.477 162.625,108.145 162.018,107.758 161.447,107.32 160.916,106.834 160.43,106.303 159.992,105.732 159.605,105.125 159.273,104.487 158.998,103.822 158.781,103.135 158.625,102.433 158.531,101.719 158.5,101" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="199,101 199.031,100.281 199.125,99.567 199.281,98.865 199.498,98.178 199.773,97.513 200.105,96.875 200.492,96.268 200.93,95.697 201.416,95.166 201.947,94.68 202.518,94.242 203.125,93.855 203.763,93.523 204.428,93.248 205.115,93.031 205.817,92.875 206.531,92.781 207.25,92.75 207.969,92.781 208.683,92.875 209.385,93.031 210.072,93.248 210.737,93.523 211.375,93.855 211.982,94.242 212.553,94.68 213.084,95.166 213.57,95.697 214.008,96.268 214.395,96.875 214.727,97.513 215.002,98.178 215.219,98.865 215.375,99.567 215.469,100.281 215.5,101 215.469,101.719 215.375,102.433 215.219,103.135 215.002,103.822 214.727,104.487 214.395,105.125 214.008,105.732 213.57,106.303 213.084,106.834 212.553,107.32 211.982,107.758 211.375,108.145 210.737,108.477 210.072,108.752 209.385,108.969 208.683,109.125 207.969,109.219 207.25,109.25 206.531,109.219 205.817,109.125 205.115,108.969 204.428,108.752 203.763,108.477 203.125,108.145 202.518,107.758 201.947,107.32 201.416,106.834 200.93,106.303 200.492,105.732 200.105,105.125 199.773,104.487 199.498,103.822 199.281,103.135 199.125,102.433 199.031,101.719 199,101" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,143.5 21,141.75" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="22.75,58.5 21,60.25" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="22.75,128.5 21,126.75" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="22.75,73.5 21,75.25" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="41,143.5 22.75,143.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,143.5 21,141.75" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,143.5 41,143.492 41,143.466 41,143.424 41,143.365 41,143.29 41,143.198 41,143.089 41,142.965 41,142.825 41,142.67 41,142.499 41,142.314 41,142.114 41,141.9" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,141.9 41,130.1" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,130.1 41,129.886 41,129.686 41,129.501 41,129.33 41,129.175 41,129.035 41,128.911 41,128.802 41,128.71 41,128.635 41,128.576 41,128.534 41,128.508 41,128.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,128.5 41,128.45 41,128.299 41,128.051 41,127.708 41,127.274 41,126.755 41,126.157 41,125.488 41,124.756 41,123.971 41,123.142 41,122.28 41,121.396 41,120.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,120.5 41,81.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,81.5 41,80.604 41,79.72 41,78.858 41,78.029 41,77.244 41,76.512 41,75.843 41,75.245 41,74.726 41,74.292 41,73.949 41,73.701 41,73.55 41,73.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,73.5 41,73.492 41,73.466 41,73.424 41,73.365 41,73.29 41,73.198 41,73.089 41,72.965 41,72.825 41,72.67 41,72.499 41,72.314 41,72.114 41,71.9" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,71.9 41,60.1" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,60.1 41,59.886 41,59.686 41,59.501 41,59.33 41,59.175 41,59.035 41,58.911 41,58.802 41,58.71 41,58.635 41,58.576 41,58.534 41,58.508 41,58.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,143.5 22.75,143.492 22.75,143.466 22.75,143.424 22.75,143.365 22.75,143.29 22.75,143.198 22.75,143.089 22.75,142.965 22.75,142.825 22.75,142.67 22.75,142.499 22.75,142.314 22.75,142.114 22.75,141.9" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,141.75 21,141.743 21,141.724 21,141.691 21,141.645 21,141.586 21,141.514 21,141.429 21,141.332 21,141.223 21,141.101 21,140.968 21,140.823 21,140.667 21,140.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,140.5 21,128.7" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,128.7 21,128.439 21,128.196 21,127.97 21,127.762 21,127.572 21,127.402 21,127.25 21,127.118 21,127.006 21,126.914 21,126.843 21,126.791 21,126.76 21,126.75" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,126.75 21,126.711 21,126.593 21,126.399 21,126.131 21,125.792 21,125.386 21,124.919 21,124.397 21,123.825 21,123.212 21,122.564 21,121.891 21,121.2 21,120.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,120.5 21,81.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,81.5 21,80.8 21,80.109 21,79.436 21,78.788 21,78.175 21,77.603 21,77.081 21,76.614 21,76.208 21,75.869 21,75.601 21,75.407 21,75.289 21,75.25" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,75.25 21,75.24 21,75.209 21,75.157 21,75.086 21,74.994 21,74.882 21,74.75 21,74.598 21,74.428 21,74.238 21,74.03 21,73.804 21,73.561 21,73.3" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,73.3 21,61.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,61.5 21,61.333 21,61.177 21,61.032 21,60.899 21,60.777 21,60.668 21,60.571 21,60.486 21,60.414 21,60.355 21,60.309 21,60.276 21,60.257 21,60.25" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,141.9 22.75,130.1" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,130.1 22.75,129.886 22.75,129.686 22.75,129.501 22.75,129.33 22.75,129.175 22.75,129.035 22.75,128.911 22.75,128.802 22.75,128.71 22.75,128.635 22.75,128.576 22.75,128.534 22.75,128.508 22.75,128.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,58.5 22.75,58.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,128.5 22.75,128.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,60.1 22.75,59.886 22.75,59.686 22.75,59.501 22.75,59.33 22.75,59.175 22.75,59.035 22.75,58.911 22.75,58.802 22.75,58.71 22.75,58.635 22.75,58.576 22.75,58.534 22.75,58.508 22.75,58.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,128.5 22.75,128.45 22.75,128.299 22.75,128.051 22.75,127.708 22.75,127.274 22.75,126.755 22.75,126.157 22.75,125.488 22.75,124.756 22.75,123.971 22.75,123.142 22.75,122.28 22.75,121.396 22.75,120.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,71.9 22.75,60.1" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,120.5 22.75,81.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,73.5 22.75,73.492 22.75,73.466 22.75,73.424 22.75,73.365 22.75,73.29 22.75,73.198 22.75,73.089 22.75,72.965 22.75,72.825 22.75,72.67 22.75,72.499 22.75,72.314 22.75,72.114 22.75,71.9" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,73.5 22.75,73.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,81.5 22.75,80.604 22.75,79.72 22.75,78.858 22.75,78.029 22.75,77.244 22.75,76.512 22.75,75.843 22.75,75.245 22.75,74.726 22.75,74.292 22.75,73.949 22.75,73.701 22.75,73.55 22.75,73.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,58.5 21,60.25" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,128.5 21,126.75" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.75,73.5 21,75.25" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="31,114.5 31,87.5" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="31,109.25 41,109.25" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="31,92.75 41,92.75" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="21,114.5 31,114.5" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="21,87.5 31,87.5" fill="none" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.3 1.1"/>
+<polyline points="149.25,101 184.25,101" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="166.75,83.5 166.75,118.5" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="189.75,101 224.75,101" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="207.25,83.5 207.25,118.5" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="55,101 240,101" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="17,101 45,101" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="19.801,40.43 19.332,41.704 17.975,41.757 19.042,42.597 18.673,43.903 19.801,43.149 20.93,43.903 20.561,42.597 21.627,41.757 20.271,41.704 19.801,40.43" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="22.451" y="43.418" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.05" font-weight="bold" fill="#000000" text-anchor="start">01</text>
+<text x="26.985" y="43.631" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start">4.00 ±0.05</text>
+<polyline points="21,59.3 21,44.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,57.55 41,44.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="17.2,46 44.8,46" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="21,46 18.45,45.605 18.45,46.395" stroke="none" fill="#000000"/>
+<polygon points="41,46 43.55,46.395 43.55,45.605" stroke="none" fill="#000000"/>
+<text x="31" y="157.12" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.2" font-weight="normal" fill="#000000" text-anchor="middle">右视  RIGHT</text>
+<text x="137.278" y="28.381" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start">34.00 ±0.10</text>
+<polyline points="62,65.55 62,28.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,80.55 232,28.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,30 232,30" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="62,30 64.55,30.395 64.55,29.605" stroke="none" fill="#000000"/>
+<polygon points="232,30 229.45,29.605 229.45,30.395" stroke="none" fill="#000000"/>
+<polyline points="104.85,58.5 109.15,58.5" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="107,56.35 107,60.65" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<text x="157.133" y="38.381" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start">T1 25.00 ±0.10</text>
+<polyline points="107,57.55 107,38.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,80.55 232,38.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="107,40 232,40" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="107,40 109.55,40.395 109.55,39.605" stroke="none" fill="#000000"/>
+<polygon points="232,40 229.45,39.605 229.45,40.395" stroke="none" fill="#000000"/>
+<polyline points="124.85,73.5 129.15,73.5" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="127,71.35 127,75.65" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<text x="167.133" y="48.381" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start">T2 21.00 ±0.10</text>
+<polyline points="127,72.55 127,48.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,80.55 232,48.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="127,50 232,50" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="127,50 129.55,50.395 129.55,49.605" stroke="none" fill="#000000"/>
+<polygon points="232,50 229.45,49.605 229.45,50.395" stroke="none" fill="#000000"/>
+<text x="49.1" y="112.003" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start" transform="rotate(-90 49.1 110.722)">17.00 ±0.10</text>
+<polyline points="69.05,58.5 50.8,58.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="69.05,143.5 50.8,143.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="52,58.5 52,143.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="52,58.5 51.605,61.05 52.395,61.05" stroke="none" fill="#000000"/>
+<polygon points="52,143.5 52.395,140.95 51.605,140.95" stroke="none" fill="#000000"/>
+<text x="247.1" y="112.003" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start" transform="rotate(-90 247.1 110.722)">11.00 ±0.08</text>
+<polyline points="224.95,73.5 251.2,73.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224.95,128.5 251.2,128.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250,73.5 250,128.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="250,73.5 249.605,76.05 250.395,76.05" stroke="none" fill="#000000"/>
+<polygon points="250,128.5 250.395,125.95 249.605,125.95" stroke="none" fill="#000000"/>
+<text x="237.35" y="119.591" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start" transform="rotate(-90 237.35 118.31)">5.50</text>
+<polyline points="234.76,119.31 234.76,110.19 239.94,110.19 239.94,119.31 234.76,119.31" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="208.2,101 242.2,101" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224.95,128.5 242.2,128.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="241,101 241,128.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="241,101 240.605,103.55 241.395,103.55" stroke="none" fill="#000000"/>
+<polygon points="241,128.5 241.395,125.95 240.605,125.95" stroke="none" fill="#000000"/>
+<polygon points="232,88.8 232,92.2 234.9,90.5" stroke="none" fill="#000000"/>
+<polyline points="234.4,90.5 236.9,90.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="236.9,87.2 243.5,87.2 243.5,93.8 236.9,93.8 236.9,87.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240.2" y="91.882" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.95" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<polygon points="159.2,128.5 155.8,128.5 157.5,131.4" stroke="none" fill="#000000"/>
+<polyline points="157.5,130.9 157.5,135.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="154.2,135.2 160.8,135.2 160.8,141.8 154.2,141.8 154.2,135.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="157.5" y="139.882" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.95" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<polyline points="120,139.5 146,139.5 146,146.5 120,146.5 120,139.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="127,139.5 127,146.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="133" y="144.27" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.63" font-weight="normal" fill="#000000" text-anchor="middle">0.05</text>
+<polyline points="139,139.5 139,146.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="142.5" y="144.305" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<polyline points="121.5,144.55 125.5,144.55" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="123.5,141 123.5,144.55" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="147.5,128.5 147.082,131.2 147.918,131.2" stroke="none" fill="#000000"/>
+<polyline points="147.5,128.5 147.5,143 146,143" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="240,43.5 273,43.5 273,50.5 240,50.5 240,43.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="247,43.5 247,50.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="253" y="48.27" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.63" font-weight="normal" fill="#000000" text-anchor="middle">0.05</text>
+<polyline points="259,43.5 259,50.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.5" y="48.306" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<polyline points="266,43.5 266,50.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="269.5" y="48.306" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<polyline points="241.5,48.55 245.5,48.55" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="243.5,45 243.5,48.55" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="232,85 234.7,85.418 234.7,84.582" stroke="none" fill="#000000"/>
+<polyline points="232,85 239,85 240,47" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183.44" y="141.631" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start">8.10</text>
+<polyline points="182.44,137.76 191.56,137.76 191.56,142.94 182.44,142.94 182.44,137.76" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="166.75,101.95 166.75,145.2" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="207.25,101.95 207.25,145.2" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="166.75,144 207.25,144" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="166.75,144 169.3,144.395 169.3,143.605" stroke="none" fill="#000000"/>
+<polygon points="207.25,144 204.7,143.605 204.7,144.395" stroke="none" fill="#000000"/>
+<text x="216.065" y="141.631" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start">4.95</text>
+<polyline points="215.065,137.76 224.185,137.76 224.185,142.94 215.065,142.94 215.065,137.76" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="207.25,101.95 207.25,145.2" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,121.45 232,145.2" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="207.25,144 232,144" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="207.25,144 209.8,144.395 209.8,143.605" stroke="none" fill="#000000"/>
+<polygon points="232,144 229.45,143.605 229.45,144.395" stroke="none" fill="#000000"/>
+<polyline points="56,101 62,101" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="57,108 57,101" fill="none" stroke="#000000" stroke-width="0.38" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 1.8 1.5 1.8"/>
+<polygon points="57,101 56.535,104 57.465,104" stroke="none" fill="#000000"/>
+<text x="57" y="113.175" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4.5" font-weight="bold" fill="#000000" text-anchor="middle">D</text>
+<polyline points="258,101 252,101" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="257,108 257,101" fill="none" stroke="#000000" stroke-width="0.38" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 1.8 1.5 1.8"/>
+<polygon points="257,101 256.535,104 257.465,104" stroke="none" fill="#000000"/>
+<text x="257" y="113.175" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4.5" font-weight="bold" fill="#000000" text-anchor="middle">D</text>
+<text x="80.25" y="77.428" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.65" font-weight="normal" fill="#000000" text-anchor="start">8× R1.60 ±0.10</text>
+<polygon points="64.343,60.843 65.713,63.207 66.365,62.681" stroke="none" fill="#000000"/>
+<polyline points="64.343,60.843 79,79 106.679,79" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155.403,55.08 154.933,56.354 153.577,56.407 154.643,57.247 154.274,58.553 155.403,57.799 156.531,58.553 156.163,57.247 157.229,56.407 155.872,56.354 155.403,55.08" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="158.053" y="58.068" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.05" font-weight="bold" fill="#000000" text-anchor="start">02</text>
+<text x="162.587" y="58.278" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.65" font-weight="normal" fill="#000000" text-anchor="start">2× Ø3.30</text>
+<text x="178.728" y="56.445" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.774" font-weight="normal" fill="#000000" text-anchor="start">+0.05</text>
+<text x="178.728" y="59.497" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.774" font-weight="normal" fill="#000000" text-anchor="start">0</text>
+<polygon points="203.505,93.649 202.66,91.051 201.913,91.428" stroke="none" fill="#000000"/>
+<polyline points="203.505,93.649 187,61 151.953,61" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="145.966,61 187,61 187,68 145.966,68 145.966,61" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.966,61 152.966,68" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="159.483" y="65.77" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.63" font-weight="normal" fill="#000000" text-anchor="middle">Ø0.03</text>
+<polyline points="166,61 166,68" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="169.5" y="65.805" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<polyline points="173,61 173,68" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176.5" y="65.805" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<polyline points="180,61 180,68" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183.5" y="65.805" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<circle cx="149.466" cy="64.5" r="1.6" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="146.866,64.5 152.066,64.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="149.466,61.9 149.466,67.1" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="98" y="116.243" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.55" font-weight="normal" fill="#000000" text-anchor="middle">2× 光孔   /   NO TAP</text>
+<text x="98" y="124.165" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.33" font-weight="normal" fill="#000000" text-anchor="middle">两段中面偏距 ≤0.05</text>
+<text x="98" y="131.05" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3" font-weight="normal" fill="#000000" text-anchor="middle">PAD CENTRE OFFSET ≤0.05</text>
+<polyline points="230.846,198 232,196.846" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="227.734,198 232,193.734" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224.623,198 232,190.623" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="221.512,198 232,187.512" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="218.401,198 232,184.401" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215.5,197.789 232,181.289" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215.5,194.678 231.214,178.964" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215.5,191.567 219.067,188" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220.75,186.317 229.067,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215.5,188.456 215.956,188" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220.75,183.206 225.956,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220.75,180.094 222.844,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="196.622,198 199,195.622" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="193.51,198 199,192.51" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190.399,198 199,189.399" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="187.288,198 197.288,188" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="184.177,198 194.177,188" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="181.065,198 193.75,185.315" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="177.954,198 193.75,182.204" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="175,197.843 193.75,179.093" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="175,194.732 191.732,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="175,191.62 178.62,188" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180.25,186.37 188.62,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="175,188.509 175.509,188" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180.25,183.259 185.509,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180.25,180.148 182.398,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="156.175,198 158.5,195.675" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="153.064,198 158.5,192.564" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="149.953,198 158.5,189.453" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="146.841,198 156.841,188" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="143.73,198 153.73,188" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="140.619,198 153.25,185.369" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="137.508,198 153.25,182.258" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134.396,198 153.25,179.146" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="131.285,198 151.285,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="128.174,198 148.174,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="125.063,198 145.063,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="121.951,198 141.951,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="118.84,198 138.84,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="115.729,198 135.729,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="112.617,198 132.617,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="109.506,198 129.506,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="106.395,198 126.395,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="103.284,198 123.284,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100.172,198 120.172,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="97.061,198 117.061,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="93.95,198 113.95,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90.839,198 110.839,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="87.727,198 107.727,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="84.616,198 104.616,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="81.505,198 101.505,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78.393,198 98.393,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="75.282,198 95.282,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="72.171,198 92.171,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="69.06,198 89.06,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="65.948,198 85.948,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62.837,198 82.837,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,195.726 79.726,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,192.615 76.615,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,189.503 73.503,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,186.392 70.392,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,183.281 67.281,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,180.17 64.17,178" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="158.5,188 158.5,198" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,198 158.5,198" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62,179.75 62,198" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="63.75,178 62,179.75" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="63.75,178 153.25,178" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="153.25,178 153.25,188" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="158.5,188 153.25,188" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="199,188 199,198" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="175,198 199,198" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="175,188 175,198" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180.25,188 175,188" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180.25,178 180.25,188" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180.25,178 193.75,178" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="193.75,178 193.75,188" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="199,188 193.75,188" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215.5,188 215.5,198" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220.75,188 215.5,188" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220.75,178 220.75,188" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220.75,178 230.25,178" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,179.75 230.25,178" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,198 232,179.75" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215.5,198 232,198" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144" y="167.267" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.62" font-weight="bold" fill="#000000" text-anchor="middle">D–D    5:1</text>
+<polyline points="166.75,203 166.75,173" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polyline points="207.25,203 207.25,173" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<polygon points="83.7,198 80.3,198 82,200.9" stroke="none" fill="#000000"/>
+<polyline points="82,200.4 82,203.7" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78.7,203.7 85.3,203.7 85.3,210.3 78.7,210.3 78.7,203.7" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="208.382" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.95" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<polyline points="96,207.5 115,207.5 115,214.5 96,214.5 96,207.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="103,207.5 103,214.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="109" y="212.27" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.63" font-weight="normal" fill="#000000" text-anchor="middle">0.05</text>
+<polyline points="118,208.95 117.499,210.31 116.05,210.367 117.189,211.264 116.795,212.658 118,211.853 119.205,212.658 118.811,211.264 119.95,210.367 118.501,210.31 118,208.95" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120.8" y="212.12" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.2" font-weight="bold" fill="#000000" text-anchor="start">01</text>
+<polyline points="97.15,212.1 100.45,212.1 101.85,209.9 98.55,209.9 97.15,212.1" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="92,198 91.582,200.7 92.418,200.7" stroke="none" fill="#000000"/>
+<polyline points="92,198 92,211 96,211" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="107,161.5 133,161.5 133,168.5 107,168.5 107,161.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="114,161.5 114,168.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="166.27" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.63" font-weight="normal" fill="#000000" text-anchor="middle">0.08</text>
+<polyline points="126,161.5 126,168.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="129.5" y="166.305" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<polyline points="108.6,166.8 110.4,163.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110.6,166.8 112.4,163.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="87,178 88.194,175.542 87.394,175.296" stroke="none" fill="#000000"/>
+<polyline points="87,178 91,165 107,165" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="67.5,174.54 69.5,178" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="69.5,178 74,170.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="67.5,174.54 71.5,174.54" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="74,170.2 87.5,170.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="81" y="174.055" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.3" font-weight="normal" fill="#000000" text-anchor="middle">Ra 6.3</text>
+<polyline points="232,198 260,198" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="256,194.54 254,198" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="254,198 249.5,190.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="256,194.54 252,194.54" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="249.5,190.2 236,190.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="242.5" y="194.055" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.3" font-weight="normal" fill="#000000" text-anchor="middle">Ra 3.2</text>
+<circle cx="230.5" cy="179.5" r="4.5" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.5 .95"/>
+<polyline points="233.844,176.489 238.303,172.474" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240.532" y="171.867" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4" font-weight="bold" fill="#000000" text-anchor="middle">E</text>
+<circle cx="207.25" cy="188" r="17.9" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.5 .95"/>
+<polyline points="216.736,203.18 219.915,208.268" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="221.505" y="212.212" font-family="Arial Unicode MS, Arial, sans-serif" font-size="4" font-weight="bold" fill="#000000" text-anchor="middle">F</text>
+<polyline points="169.45,157.08 168.981,158.354 167.624,158.407 168.69,159.247 168.321,160.553 169.45,159.799 170.579,160.553 170.21,159.247 171.276,158.407 169.919,158.354 169.45,157.08" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172.1" y="160.067" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.05" font-weight="bold" fill="#000000" text-anchor="start">03</text>
+<text x="176.634" y="160.278" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.65" font-weight="normal" fill="#000000" text-anchor="start">2× Ø5.40</text>
+<text x="192.775" y="158.445" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.774" font-weight="normal" fill="#000000" text-anchor="start">+0.05</text>
+<text x="192.775" y="161.497" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.774" font-weight="normal" fill="#000000" text-anchor="start">0</text>
+<polygon points="153.25,183 155.054,180.948 154.349,180.498" stroke="none" fill="#000000"/>
+<polyline points="153.25,183 166,163 201.047,163" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="166,163 207.034,163 207.034,170 166,170 166,163" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173,163 173,170" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="179.517" y="167.77" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.63" font-weight="normal" fill="#000000" text-anchor="middle">Ø0.03</text>
+<polyline points="186.034,163 186.034,170" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="189.534" y="167.805" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<polyline points="193.034,163 193.034,170" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196.534" y="167.805" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<polyline points="200.034,163 200.034,170" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="203.534" y="167.805" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<circle cx="169.5" cy="166.5" r="1.6" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="166.9,166.5 172.1,166.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="169.5,163.9 169.5,169.1" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="156.102" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="normal" fill="#000000" text-anchor="start">T1 / T2  圆角前理论交点  THEORETICAL CORNERS</text>
+<text x="151" y="151.102" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.15" font-weight="normal" fill="#000000" text-anchor="start">B 仅取下颈直边  /  LOWER NECK ONLY</text>
+<text x="170" y="216.141" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.26" font-weight="normal" fill="#000000" text-anchor="middle">台阶底面见 F  /  SEAT DETAIL F</text>
+<text x="16" y="180.218" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.48" font-weight="normal" fill="#000000" text-anchor="start">两孔同制</text>
+<text x="16" y="187.067" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.05" font-weight="normal" fill="#000000" text-anchor="start">2 PLACES</text>
+<text x="16" y="196.218" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.48" font-weight="normal" fill="#000000" text-anchor="start">平底沉孔</text>
+<text x="16" y="203.067" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.05" font-weight="normal" fill="#000000" text-anchor="start">FLAT BOTTOM</text>
+<polyline points="291.697,80.3 291.045,79.924" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="278.249,72.536 291.045,79.924" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="345.207,95.876 345.308,95.812 345.403,95.74 345.493,95.658 345.578,95.569 345.656,95.471 345.728,95.366 345.794,95.253 345.853,95.133 345.906,95.005 345.952,94.871 346.023,94.585 346.066,94.275 346.08,93.946" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346.08,93.946 346.08,77.162" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346.08,77.162 346.066,76.817 346.023,76.458 345.952,76.089 345.853,75.714 345.728,75.336 345.578,74.959 345.403,74.587 345.207,74.224 344.99,73.872 344.755,73.535 344.504,73.216 344.24,72.919 343.964,72.646 343.68,72.4 343.391,72.183 343.099,71.998" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="343.099,71.998 307.941,51.7" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="307.941,51.7 307.701,51.55 307.463,51.379 307.228,51.189 306.998,50.979 306.774,50.751 306.557,50.508 306.349,50.249 306.152,49.978" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="306.152,49.978 300.288,41.515" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300.288,41.515 300.091,41.244 299.883,40.985 299.666,40.742 299.442,40.514 299.212,40.304 298.977,40.113 298.739,39.943 298.499,39.793" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="298.499,39.793 285.703,32.405" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="285.703,32.405 285.411,32.253 285.121,32.136 284.838,32.054 284.699,32.027 284.562,32.009 284.428,32 284.298,32.001 284.17,32.01 284.047,32.029 283.927,32.058 283.812,32.095 283.701,32.141 283.595,32.197" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291.697,80.3 291.937,80.428 292.175,80.532 292.41,80.612 292.64,80.668 292.864,80.699 293.081,80.706 293.289,80.688 293.486,80.645" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="275.92,68.501 275.931,68.772 275.965,69.052 276.02,69.34 276.097,69.633 276.195,69.928 276.312,70.222 276.449,70.513 276.602,70.797 276.771,71.072 276.955,71.336 277.151,71.584 277.358,71.817 277.573,72.03 277.795,72.222 278.021,72.391 278.249,72.536" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291.045,79.924 291.232,80.023 291.418,80.104 291.602,80.167 291.782,80.211 291.957,80.236 292.126,80.241 292.288,80.226 292.443,80.193" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="292.443,80.193 298.307,78.5" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="298.307,78.5 298.547,78.447 298.8,78.425 299.064,78.433 299.338,78.471 299.618,78.54 299.905,78.638 300.195,78.765 300.487,78.92" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300.487,78.92 335.645,99.218" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="335.645,99.218 335.873,99.337 336.099,99.429 336.321,99.493 336.536,99.528 336.743,99.534 336.939,99.512 337.122,99.461 337.292,99.381 337.445,99.274 337.581,99.141 337.699,98.982 337.797,98.8 337.874,98.596 337.929,98.372 337.963,98.13 337.974,97.873" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337.974,97.873 337.974,81.089" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337.974,81.089 337.963,80.819 337.929,80.539 337.874,80.251 337.797,79.958 337.699,79.663 337.581,79.368 337.445,79.078 337.292,78.793 337.122,78.518 336.939,78.255 336.743,78.006 336.536,77.774 336.321,77.561 336.099,77.369 335.873,77.2 335.645,77.055" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="335.645,77.055 300.487,56.756" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300.487,56.756 300.195,56.574 299.905,56.366 299.618,56.133 299.338,55.878 299.064,55.6 298.8,55.303 298.547,54.989 298.307,54.658" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="298.307,54.658 292.443,46.195" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="292.443,46.195 292.288,45.983 292.126,45.781 291.957,45.591 291.782,45.413 291.602,45.249 291.418,45.1 291.232,44.967 291.045,44.85" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291.045,44.85 278.249,37.462" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="278.249,37.462 278.021,37.343 277.795,37.251 277.573,37.188 277.358,37.152 277.151,37.146 276.955,37.168 276.771,37.219 276.602,37.299 276.449,37.406 276.312,37.539 276.195,37.698 276.097,37.88 276.02,38.084 275.965,38.308 275.931,38.55 275.92,38.807" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="275.92,38.807 275.92,68.501" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="309.276,72.913 309.282,72.631 309.3,72.357 309.331,72.092 309.373,71.835 309.427,71.588 309.493,71.351 309.57,71.125 309.659,70.91 309.759,70.707 309.87,70.517 309.992,70.339 310.124,70.174 310.266,70.023 310.418,69.886 310.58,69.763 310.75,69.655" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="310.75,69.655 310.929,69.562 311.116,69.484 311.31,69.421 311.512,69.373 311.721,69.341 311.936,69.324 312.156,69.323 312.382,69.338 312.613,69.369 312.847,69.415 313.085,69.476 313.326,69.553 313.569,69.644 313.815,69.751 314.061,69.872 314.308,70.008 314.555,70.157 314.801,70.32 315.046,70.497 315.289,70.686 315.53,70.888 315.768,71.101 316.003,71.326 316.233,71.562 316.459,71.807 316.679,72.063 316.894,72.328 317.103,72.601 317.305,72.881 317.5,73.169 317.687,73.464 317.865,73.763 318.036,74.068 318.197,74.377 318.349,74.69 318.491,75.005 318.623,75.322 318.745,75.641 318.856,75.959 318.956,76.278 319.045,76.595 319.122,76.911 319.188,77.224 319.242,77.533 319.285,77.838 319.315,78.139 319.333,78.434 319.339,78.722 319.333,79.004 319.315,79.278 319.285,79.543 319.242,79.8 319.188,80.047 319.122,80.284 319.045,80.51 318.956,80.725 318.856,80.927 318.745,81.118 318.623,81.296 318.491,81.461 318.349,81.612 318.197,81.749 318.036,81.871 317.865,81.98" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="317.865,81.98 317.732,82.051 317.594,82.114 317.452,82.169 317.305,82.214 317.154,82.252 316.999,82.28 316.841,82.3 316.679,82.311 316.515,82.313 316.347,82.306 316.003,82.266 315.65,82.192 315.289,82.082 314.924,81.939 314.555,81.763 314.184,81.554 313.815,81.315 313.448,81.045 313.085,80.747 312.729,80.423 312.382,80.073 312.046,79.701 311.721,79.307 311.411,78.895 311.116,78.466 310.838,78.022 310.58,77.567 310.341,77.102 310.124,76.63 309.93,76.154 309.759,75.675 309.613,75.198 309.493,74.724 309.399,74.256 309.331,73.796 309.29,73.348 309.276,72.913" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="324.371,81.627 324.377,81.346 324.395,81.072 324.425,80.806 324.467,80.55 324.521,80.303 324.587,80.066 324.665,79.84 324.754,79.625 324.854,79.422 324.965,79.232 325.086,79.054 325.218,78.889 325.361,78.738 325.513,78.601 325.674,78.478 325.844,78.37" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="325.844,78.37 326.023,78.277 326.21,78.198 326.405,78.135 326.607,78.088 326.815,78.056 327.03,78.039 327.251,78.038 327.477,78.053 327.707,78.083 327.941,78.129 328.179,78.191 328.42,78.267 328.664,78.359 328.909,78.466 329.155,78.587 329.402,78.722 329.649,78.872 329.895,79.035 330.14,79.211 330.384,79.401 330.624,79.602 330.863,79.816 331.097,80.041 331.327,80.276 331.553,80.522 331.774,80.778 331.989,81.042 332.197,81.315 332.399,81.596 332.594,81.884 332.781,82.178 332.96,82.478 333.13,82.783 333.291,83.092 333.443,83.404 333.585,83.72 333.718,84.037 333.839,84.355 333.95,84.674 334.05,84.993 334.139,85.31 334.217,85.625 334.283,85.938 334.337,86.248 334.379,86.553 334.409,86.854 334.427,87.148 334.433,87.437 334.427,87.719 334.409,87.993 334.379,88.258 334.337,88.515 334.283,88.762 334.217,88.998 334.139,89.224 334.05,89.439 333.95,89.642 333.839,89.833 333.718,90.011 333.585,90.175 333.443,90.326 333.291,90.463 333.13,90.586 332.96,90.694" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="332.96,90.694 332.826,90.766 332.688,90.829 332.546,90.883 332.399,90.929 332.248,90.966 332.094,90.995 331.935,91.014 331.774,91.025 331.609,91.027 331.441,91.021 331.097,90.981 330.744,90.906 330.384,90.797 330.018,90.654 329.649,90.477 329.278,90.269 328.909,90.029 328.542,89.76 328.179,89.462 327.824,89.137 327.477,88.788 327.14,88.416 326.815,88.022 326.505,87.609 326.21,87.18 325.933,86.737 325.674,86.281 325.435,85.816 325.218,85.345 325.024,84.868 324.854,84.39 324.708,83.913 324.587,83.439 324.493,82.971 324.425,82.511 324.384,82.063 324.371,81.627" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="293.486,80.645 299.35,78.952" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="278.901,36.332 278.609,36.18 278.32,36.063 278.036,35.981 277.897,35.954 277.76,35.936 277.627,35.927 277.496,35.927 277.369,35.937 277.245,35.956 277.125,35.985 277.01,36.022 276.899,36.068 276.793,36.124" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="276.793,36.124 276.692,36.188 276.597,36.26 276.507,36.342 276.422,36.431 276.344,36.529 276.272,36.634 276.206,36.747 276.147,36.867 276.094,36.995 276.048,37.129 275.977,37.415 275.934,37.725 275.92,38.054" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="299.35,78.952 299.548,78.909 299.755,78.89 299.972,78.897 300.196,78.928 300.427,78.985 300.661,79.065 300.899,79.169 301.139,79.296" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291.697,43.72 278.901,36.332" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="293.486,45.442 293.289,45.171 293.081,44.912 292.864,44.669 292.64,44.441 292.41,44.231 292.175,44.04 291.937,43.87 291.697,43.72" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="336.297,99.595 336.589,99.747 336.879,99.864 337.162,99.946 337.301,99.973 337.438,99.991 337.572,100 337.702,99.999 337.83,99.99 337.953,99.971 338.073,99.942 338.188,99.905 338.299,99.859 338.405,99.803" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="338.405,99.803 338.506,99.739 338.602,99.666 338.692,99.585 338.776,99.496 338.854,99.398 338.926,99.293 338.992,99.18 339.051,99.06 339.104,98.932 339.15,98.798 339.221,98.512 339.264,98.202 339.278,97.873" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="299.35,53.905 293.486,45.442" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="339.278,97.873 339.278,81.089" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="301.139,55.627 300.899,55.477 300.661,55.306 300.427,55.116 300.196,54.906 299.972,54.678 299.755,54.434 299.548,54.176 299.35,53.905" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="339.278,81.089 339.264,80.744 339.221,80.385 339.15,80.016 339.051,79.641 338.926,79.263 338.776,78.886 338.602,78.514 338.405,78.151 338.188,77.799 337.953,77.462 337.702,77.143 337.438,76.846 337.162,76.573 336.879,76.327 336.589,76.11 336.297,75.925" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="336.297,75.925 301.139,55.627" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="314.96,71.89 314.976,71.538 314.996,71.369 315.024,71.207 315.06,71.051 315.103,70.902 315.155,70.76 315.213,70.625" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="319.257,77.629 319.08,77.608 318.899,77.572 318.715,77.521 318.529,77.455 318.34,77.375 318.15,77.28 317.96,77.172 317.77,77.05 317.581,76.916 317.394,76.769 317.21,76.61 317.028,76.439 316.85,76.258 316.677,76.068 316.509,75.868 316.347,75.659 316.191,75.443 316.043,75.22 315.902,74.992 315.769,74.758 315.645,74.52 315.53,74.278 315.424,74.035 315.329,73.79 315.244,73.544 315.169,73.299 315.106,73.055 315.054,72.814 315.013,72.576 314.983,72.342 314.966,72.113 314.96,71.89" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330.054,80.605 330.07,80.252 330.09,80.084 330.118,79.921 330.154,79.765 330.198,79.616 330.249,79.474 330.308,79.34" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="334.351,86.344 334.174,86.323 333.994,86.287 333.81,86.236 333.623,86.17 333.434,86.09 333.245,85.995 333.054,85.887 332.865,85.765 332.676,85.63 332.489,85.483 332.304,85.324 332.122,85.154 331.945,84.973 331.771,84.782 331.603,84.582 331.441,84.374 331.286,84.158 331.137,83.935 330.996,83.706 330.863,83.472 330.739,83.234 330.624,82.993 330.519,82.749 330.423,82.504 330.338,82.259 330.264,82.014 330.2,81.77 330.148,81.529 330.107,81.291 330.078,81.057 330.06,80.828 330.054,80.605" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="275.92,38.054 275.92,38.807" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="336.297,99.595 335.645,99.218" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="313.003,70.761 313.012,70.426 313.038,70.102 313.081,69.791 313.141,69.492" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="319.202,79.991 318.924,79.897 318.644,79.784 318.361,79.652 318.077,79.5 317.794,79.33 317.511,79.141 317.23,78.936 316.951,78.713 316.676,78.475 316.405,78.221 316.139,77.953 315.879,77.671 315.626,77.376 315.381,77.07 315.144,76.752 314.917,76.425 314.699,76.09 314.492,75.746 314.296,75.396 314.112,75.04 313.941,74.68 313.783,74.317 313.638,73.951 313.507,73.585 313.39,73.219 313.289,72.854 313.202,72.492 313.131,72.134 313.075,71.781 313.035,71.433 313.011,71.093 313.003,70.761" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="328.098,79.475 328.106,79.141 328.132,78.817 328.175,78.505 328.235,78.207" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="334.296,88.706 334.018,88.612 333.738,88.499 333.455,88.366 333.172,88.215 332.888,88.044 332.605,87.856 332.324,87.65 332.045,87.428 331.77,87.19 331.499,86.936 331.233,86.667 330.973,86.386 330.721,86.091 330.475,85.784 330.239,85.467 330.011,85.14 329.793,84.804 329.586,84.461 329.391,84.11 329.207,83.755 329.035,83.395 328.877,83.031 328.732,82.666 328.601,82.3 328.485,81.934 328.383,81.569 328.296,81.207 328.225,80.849 328.169,80.495 328.129,80.148 328.106,79.808 328.098,79.475" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="283.595,32.197 276.793,36.124" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="345.207,95.876 338.405,99.803" fill="none" stroke="#000000" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="311" y="106.267" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.62" font-weight="bold" fill="#000000" text-anchor="middle">轴测  ISO    NTS</text>
+<polyline points="378.732,76 381,73.732" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="375.62,76 381,70.62" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="372.509,76 381,67.509" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="369.398,76 381,64.398" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="366.287,76 381,61.287" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="363.175,76 379.588,59.588" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360.064,76 378.032,58.032" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359,73.953 376.476,56.476" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359,70.841 374.921,54.921" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359,67.73 372.73,54" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359,64.619 369.619,54" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359,61.508 366.508,54" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359,58.396 363.396,54" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359,55.285 360.285,54" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359,54 374,54" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381,61 374,54" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381,76 381,61" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="361.045" y="40.427" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.65" font-weight="normal" fill="#000000" text-anchor="start">0.35 ±0.05 × 45° ±1°</text>
+<polygon points="377.5,57.5 379.838,56.087 379.301,55.445" stroke="none" fill="#000000"/>
+<polyline points="377.5,57.5 396,42 359.795,42" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="381" y="83.183" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.38" font-weight="normal" fill="#000000" text-anchor="middle">正面   +Z</text>
+<text x="381" y="90.267" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.62" font-weight="bold" fill="#000000" text-anchor="middle">E    20:1</text>
+<text x="381" y="99.138" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.25" font-weight="normal" fill="#000000" text-anchor="middle">仅上侧外缘</text>
+<text x="381" y="105.043" font-family="Arial Unicode MS, Arial, sans-serif" font-size="2.98" font-weight="normal" fill="#000000" text-anchor="middle">TOP OUTER EDGE</text>
+<polyline points="375.123,174 377,172.123" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="372.012,174 377,169.012" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="368.901,174 377,165.901" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="365.789,174 377,162.789" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="362.678,174 377,159.678" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="359.567,174 377,156.567" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="356.456,174 377,153.456" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="353.344,174 377,150.344" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350.233,174 377,147.233" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,171.622 377,144.122" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,168.51 377,141.01" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,165.399 377,137.899" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,162.288 357.788,154" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,151.788 377,134.788" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,159.177 354.677,154" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,148.677 374.677,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,156.065 351.565,154" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,145.565 371.565,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,142.454 368.454,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,139.343 365.343,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,136.232 362.232,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="316.009,174 316.5,173.509" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="312.898,174 316.5,170.398" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="309.787,174 316.5,167.287" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="306.675,174 316.5,164.175" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="303.564,174 316.5,161.064" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300.453,174 316.5,157.953" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="297.341,174 316.5,154.841" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="294.23,174 314.23,154" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291.119,174 311.119,154" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,171.008 308.008,154" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,167.896 306,152.896" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,164.785 306,149.785" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,161.674 306,146.674" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,158.563 306,143.563" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,155.451 306,140.451" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,152.34 306,137.34" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,149.229 306,134.229" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,146.117 303.117,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,143.006 300.006,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,139.895 296.895,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,136.784 293.784,134" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="316.5,154 316.5,174" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,174 316.5,174" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="291,134 306,134" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="306,134 306,154" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="316.5,154 306,154" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,154 349.5,174" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,154 349.5,154" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,134 360,154" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,134 377,134" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,174 377,174" fill="none" stroke="#000000" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="333,126 333,180" fill="none" stroke="#000000" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 1.1 1.1 1.1"/>
+<text x="326.781" y="121.381" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start">(Ø5.40)</text>
+<polyline points="306,133.05 306,121.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,133.05 360,121.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="306,123 360,123" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="306,123 308.55,123.395 308.55,122.605" stroke="none" fill="#000000"/>
+<polygon points="360,123 357.45,122.605 357.45,123.395" stroke="none" fill="#000000"/>
+<text x="326.781" y="184.381" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start">(Ø3.30)</text>
+<polyline points="316.5,174.95 316.5,187.2" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="349.5,174.95 349.5,187.2" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="316.5,186 349.5,186" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="316.5,186 319.05,186.395 319.05,185.605" stroke="none" fill="#000000"/>
+<polygon points="349.5,186 346.95,185.605 346.95,186.395" stroke="none" fill="#000000"/>
+<text x="388.1" y="153.988" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start" transform="rotate(-90 388.1 152.707)">2.00 ±0.05</text>
+<polyline points="360.95,134 392.2,134" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360.95,154 392.2,154" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="391,130.2 391,157.8" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="391,134 391.395,131.45 390.605,131.45" stroke="none" fill="#000000"/>
+<polygon points="391,154 390.605,156.55 391.395,156.55" stroke="none" fill="#000000"/>
+<text x="276.1" y="170.07" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.66" font-weight="normal" fill="#000000" text-anchor="start" transform="rotate(-90 276.1 168.789)">(2.00)</text>
+<polyline points="305.05,154 277.8,154" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315.55,174 277.8,174" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="279,154 279,174" fill="none" stroke="#000000" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="279,154 278.605,156.55 279.395,156.55" stroke="none" fill="#000000"/>
+<polygon points="279,174 279.395,171.45 278.605,171.45" stroke="none" fill="#000000"/>
+<polyline points="268,110.5 294,110.5 294,117.5 268,117.5 268,110.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="275,110.5 275,117.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="281" y="115.27" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.63" font-weight="normal" fill="#000000" text-anchor="middle">0.05</text>
+<polyline points="287,110.5 287,117.5" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="290.5" y="115.305" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.73" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<polyline points="269.6,115.8 271.4,112.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="271.6,115.8 273.4,112.2" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="311.25,154 311.668,151.3 310.832,151.3" stroke="none" fill="#000000"/>
+<polyline points="311.25,154 311.25,114 294,114" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="333" y="195.267" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.62" font-weight="bold" fill="#000000" text-anchor="middle">F   承压台阶  /  SEAT    10:1</text>
+<text x="15" y="226.218" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.48" font-weight="bold" fill="#000000" text-anchor="start">首件检验   /   FIRST ARTICLE      20 °C    ·    去毛刺后检验  AFTER DEBURRING</text>
+<polyline points="15,230 239,230 239,274 15,274 15,230" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="32,230 32,274" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="89,230 89,274" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168,230 168,274" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="23.5" y="234.669" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="bold" fill="#000000" text-anchor="middle">特性 ID</text>
+<text x="60.5" y="234.669" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="bold" fill="#000000" text-anchor="middle">检查项目  /  ITEM</text>
+<text x="128.5" y="234.669" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="bold" fill="#000000" text-anchor="middle">判定值  mm   /   LIMITS</text>
+<text x="203.5" y="234.669" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="bold" fill="#000000" text-anchor="middle">检验方法  /  METHOD</text>
+<polyline points="15,237 239,237" fill="none" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="23.5" y="242.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">01</text>
+<text x="60.5" y="242.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">贴合面与厚度  Seat</text>
+<text x="128.5" y="242.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">A 平面度 0.05    t  3.95–4.05</text>
+<text x="203.5" y="242.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">三坐标扫面  /  CMM scan</text>
+<polyline points="15,245 239,245" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="23.5" y="250.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">02</text>
+<text x="60.5" y="250.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">2× 通孔  Through</text>
+<text x="128.5" y="250.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">Ø3.30–3.35     位置度 Ø0.03</text>
+<text x="203.5" y="250.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">针规、三坐标  /  Pins + CMM</text>
+<polyline points="15,253 239,253" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="23.5" y="260.669" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">03</text>
+<text x="60.5" y="260.669" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">2× 沉孔  Counterbore</text>
+<text x="128.5" y="258.499" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">Ø5.40–5.45     深 1.95–2.05</text>
+<text x="128.5" y="262.745" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.073" font-weight="normal" fill="#000000" text-anchor="middle">位置度 Ø0.03    台阶对 A 平行度 0.05</text>
+<text x="203.5" y="260.669" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">三坐标测两轴及底面  /  CMM</text>
+<polyline points="15,266 239,266" fill="none" stroke="#000000" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="23.5" y="271.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">REF</text>
+<text x="60.5" y="271.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">双孔中心距  Pitch</text>
+<text x="128.5" y="271.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">(8.10)   两孔 FCF 控制  /  BY POSITION</text>
+<text x="203.5" y="271.169" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="middle">影像复核  /  Optical cross-check</text>
+<text x="250" y="202.327" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.79" font-weight="bold" fill="#000000" text-anchor="start">技术要求  /  TECHNICAL NOTES    ·    质量按 2.70 g/cm³ 估算</text>
+<text x="250" y="208.836" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="start">1. 两孔一次装夹。分别检查通孔及沉孔轴线。  MACHINE BOTH IN ONE SETUP.</text>
+<text x="250" y="214.486" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="start">2. 其余机加工面 Ra 6.3 μm。A 面裸铝，无凸刺、磕伤。  BARE / BURR FREE.</text>
+<text x="250" y="220.136" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="start">3. 不得在贴合面刻码。包装标图号、版次和批次。  LABEL BAG WITH LOT.</text>
+<text x="250" y="225.786" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="start">4. 仅配 A04。螺钉有效旋合待核。  CHECK ENGAGEMENT BEFORE TRIAL.</text>
+<text x="250" y="231.436" font-family="Arial Unicode MS, Arial, sans-serif" font-size="3.34" font-weight="normal" fill="#000000" text-anchor="start">5. 非功能外缘直线度 0.15。方框为理论正确尺寸。  BOXED = BASIC.</text>
+</svg>

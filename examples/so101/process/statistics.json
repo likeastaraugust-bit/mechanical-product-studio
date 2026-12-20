@@ -1,0 +1,194 @@
+{
+  "R1": {
+    "STEP": {
+      "leader": [
+        21,
+        149
+      ],
+      "follower": [
+        22,
+        150
+      ],
+      "plate_A": [
+        1,
+        1
+      ],
+      "fit_A": [
+        23,
+        151
+      ],
+      "plate_B": [
+        1,
+        1
+      ],
+      "fit_B": [
+        23,
+        151
+      ],
+      "coupon": [
+        1,
+        1
+      ]
+    },
+    "routes": 8,
+    "holes": {
+      "n": 616,
+      "max_mm": 7.597600449048961e-05
+    },
+    "sheets": 22,
+    "drawing_pages": 95,
+    "ui_checks": {
+      "desktop": 16,
+      "touch": 20,
+      "fallback": 1
+    },
+    "fastener_references": 149,
+    "sample_groups": 26,
+    "sample_rows": 311,
+    "flagged_rows": 142,
+    "flagged_percent": 45.7,
+    "candidates": 497,
+    "by_step": {
+      "B01-W": [
+        3,
+        11
+      ],
+      "B02-S": [
+        10,
+        13
+      ],
+      "B02-W": [
+        10,
+        13
+      ],
+      "C01": [
+        6,
+        13
+      ],
+      "C02": [
+        8,
+        13
+      ],
+      "C03": [
+        6,
+        13
+      ],
+      "C04": [
+        7,
+        12
+      ],
+      "C05": [
+        6,
+        13
+      ],
+      "C06": [
+        7,
+        13
+      ],
+      "C07": [
+        6,
+        12
+      ],
+      "C08": [
+        7,
+        13
+      ],
+      "C09": [
+        14,
+        26
+      ],
+      "C10": [
+        10,
+        12
+      ],
+      "C11": [
+        7,
+        13
+      ],
+      "F01": [
+        1,
+        12
+      ],
+      "F02": [
+        0,
+        18
+      ],
+      "F03": [
+        9,
+        12
+      ],
+      "F04": [
+        6,
+        11
+      ],
+      "F05-A": [
+        0,
+        10
+      ],
+      "F05-B": [
+        0,
+        10
+      ],
+      "L01": [
+        1,
+        12
+      ],
+      "L02": [
+        7,
+        12
+      ],
+      "L03": [
+        9,
+        12
+      ],
+      "L04": [
+        2,
+        12
+      ]
+    }
+  },
+  "I1": {
+    "sheets": {
+      "SO101-001": {
+        "pages": 7,
+        "dimensions": 68,
+        "svg_elements": 5267
+      },
+      "SO101-004": {
+        "pages": 1,
+        "dimensions": 13,
+        "svg_elements": 680
+      },
+      "SO101-004P": {
+        "pages": 1,
+        "dimensions": 13,
+        "svg_elements": 675
+      },
+      "SO101-A04": {
+        "pages": 6,
+        "dimensions": 35,
+        "svg_elements": 6858
+      },
+      "SO101-A04P": {
+        "pages": 6,
+        "dimensions": 35,
+        "svg_elements": 6850
+      }
+    },
+    "totals": {
+      "pages": 21,
+      "dimensions": 164,
+      "svg_elements": 20330
+    },
+    "corrections": {
+      "frame": 172,
+      "open": 3,
+      "hex": 2,
+      "dimension": 16
+    },
+    "total_corrections": 193,
+    "sweep_poses": 114,
+    "distances": 912,
+    "min_mm": 1.5169799752289848
+  }
+}

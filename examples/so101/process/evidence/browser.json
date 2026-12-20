@@ -1,0 +1,812 @@
+{
+  "sha256": "7ccbcc8b683f128e42e9fe05546a138b33723f3156e5e18d5c14f52a99779020",
+  "errors": [],
+  "remote": [],
+  "pages": 95,
+  "max_abs_error": 1.7053025658242404e-13,
+  "routes": {
+    "leader-waveshare-none": {
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "B01-W",
+        "B02"
+      ],
+      "bad": [],
+      "allScrews": 71,
+      "arm": "leader",
+      "board": "waveshare",
+      "plate": "none",
+      "count": 21,
+      "undo_titles": {
+        "C01": [
+          "取出底座 J1",
+          "Remove the base servo J1"
+        ],
+        "C02": [
+          "移开底座支座",
+          "Remove the servo holder"
+        ],
+        "C03": [
+          "拆下回转架",
+          "Release the shoulder carrier"
+        ],
+        "C04": [
+          "松开肩座线夹",
+          "Release the shoulder cable clip"
+        ],
+        "C05": [
+          "取出肩部 J2",
+          "Remove the shoulder servo J2"
+        ],
+        "C06": [
+          "拆下大臂",
+          "Detach the upper arm"
+        ],
+        "C07": [
+          "取出肘部 J3",
+          "Remove the elbow servo J3"
+        ],
+        "C08": [
+          "拆下小臂",
+          "Detach the forearm"
+        ],
+        "C09": [
+          "拆下腕座与 J4",
+          "Remove the wrist holder and J4"
+        ],
+        "C10": [
+          "在台面取出 J5",
+          "Remove J5 on the bench"
+        ],
+        "C11": [
+          "从 J4 卸下腕架",
+          "Detach the wrist yoke from J4"
+        ],
+        "L01": [
+          "拆下主腕",
+          "Detach the leader wrist"
+        ],
+        "L02": [
+          "滑出手柄",
+          "Slide out the handle"
+        ],
+        "L03": [
+          "取出扳机驱动",
+          "Remove the trigger servo"
+        ],
+        "L04": [
+          "拆下扳机",
+          "Detach the trigger"
+        ],
+        "B01-W": [
+          "核对板柱连接",
+          "Check the board fasteners"
+        ],
+        "B02": [
+          "退出背槽",
+          "Release the rear mount"
+        ]
+      }
+    },
+    "leader-seeed-none": {
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "B01-S",
+        "B02"
+      ],
+      "bad": [],
+      "allScrews": 71,
+      "arm": "leader",
+      "board": "seeed",
+      "plate": "none",
+      "count": 18,
+      "undo_titles": {
+        "C01": [
+          "取出底座 J1",
+          "Remove the base servo J1"
+        ],
+        "C02": [
+          "移开底座支座",
+          "Remove the servo holder"
+        ],
+        "C03": [
+          "拆下回转架",
+          "Release the shoulder carrier"
+        ],
+        "C04": [
+          "松开肩座线夹",
+          "Release the shoulder cable clip"
+        ],
+        "C05": [
+          "取出肩部 J2",
+          "Remove the shoulder servo J2"
+        ],
+        "C06": [
+          "拆下大臂",
+          "Detach the upper arm"
+        ],
+        "C07": [
+          "取出肘部 J3",
+          "Remove the elbow servo J3"
+        ],
+        "C08": [
+          "拆下小臂",
+          "Detach the forearm"
+        ],
+        "C09": [
+          "拆下腕座与 J4",
+          "Remove the wrist holder and J4"
+        ],
+        "C10": [
+          "在台面取出 J5",
+          "Remove J5 on the bench"
+        ],
+        "C11": [
+          "从 J4 卸下腕架",
+          "Detach the wrist yoke from J4"
+        ],
+        "L01": [
+          "拆下主腕",
+          "Detach the leader wrist"
+        ],
+        "L02": [
+          "滑出手柄",
+          "Slide out the handle"
+        ],
+        "L03": [
+          "取出扳机驱动",
+          "Remove the trigger servo"
+        ],
+        "L04": [
+          "拆下扳机",
+          "Detach the trigger"
+        ],
+        "B01-S": [
+          "核对备选板拆法",
+          "Check the Seeed mounting scheme"
+        ],
+        "B02": [
+          "退出背槽",
+          "Release the rear mount"
+        ]
+      }
+    },
+    "follower-waveshare-none": {
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "B01-W",
+        "B02"
+      ],
+      "bad": [],
+      "allScrews": 74,
+      "arm": "follower",
+      "board": "waveshare",
+      "plate": "none",
+      "count": 22,
+      "undo_titles": {
+        "C01": [
+          "取出底座 J1",
+          "Remove the base servo J1"
+        ],
+        "C02": [
+          "移开底座支座",
+          "Remove the servo holder"
+        ],
+        "C03": [
+          "拆下回转架",
+          "Release the shoulder carrier"
+        ],
+        "C04": [
+          "松开肩座线夹",
+          "Release the shoulder cable clip"
+        ],
+        "C05": [
+          "取出肩部 J2",
+          "Remove the shoulder servo J2"
+        ],
+        "C06": [
+          "拆下大臂",
+          "Detach the upper arm"
+        ],
+        "C07": [
+          "取出肘部 J3",
+          "Remove the elbow servo J3"
+        ],
+        "C08": [
+          "拆下小臂",
+          "Detach the forearm"
+        ],
+        "C09": [
+          "拆下腕座与 J4",
+          "Remove the wrist holder and J4"
+        ],
+        "C10": [
+          "在台面取出 J5",
+          "Remove J5 on the bench"
+        ],
+        "C11": [
+          "从 J4 卸下腕架",
+          "Detach the wrist yoke from J4"
+        ],
+        "F01": [
+          "从 J5 卸下固定爪",
+          "Detach the fixed finger from J5"
+        ],
+        "F02": [
+          "取出两枚螺母",
+          "Recover both captive nuts"
+        ],
+        "F03": [
+          "取出 J6",
+          "Remove the gripper servo J6"
+        ],
+        "F04": [
+          "拆下活动爪",
+          "Remove the moving jaw"
+        ],
+        "B01-W": [
+          "核对板柱连接",
+          "Check the board fasteners"
+        ],
+        "B02": [
+          "退出背槽",
+          "Release the rear mount"
+        ]
+      }
+    },
+    "follower-waveshare-A": {
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "B01-W",
+        "B02",
+        "F05"
+      ],
+      "bad": [],
+      "allScrews": 76,
+      "arm": "follower",
+      "board": "waveshare",
+      "plate": "A",
+      "count": 23,
+      "undo_titles": {
+        "C01": [
+          "取出底座 J1",
+          "Remove the base servo J1"
+        ],
+        "C02": [
+          "移开底座支座",
+          "Remove the servo holder"
+        ],
+        "C03": [
+          "拆下回转架",
+          "Release the shoulder carrier"
+        ],
+        "C04": [
+          "松开肩座线夹",
+          "Release the shoulder cable clip"
+        ],
+        "C05": [
+          "取出肩部 J2",
+          "Remove the shoulder servo J2"
+        ],
+        "C06": [
+          "拆下大臂",
+          "Detach the upper arm"
+        ],
+        "C07": [
+          "取出肘部 J3",
+          "Remove the elbow servo J3"
+        ],
+        "C08": [
+          "拆下小臂",
+          "Detach the forearm"
+        ],
+        "C09": [
+          "拆下腕座与 J4",
+          "Remove the wrist holder and J4"
+        ],
+        "C10": [
+          "在台面取出 J5",
+          "Remove J5 on the bench"
+        ],
+        "C11": [
+          "从 J4 卸下腕架",
+          "Detach the wrist yoke from J4"
+        ],
+        "F01": [
+          "从 J5 卸下固定爪",
+          "Detach the fixed finger from J5"
+        ],
+        "F02": [
+          "取出两枚螺母",
+          "Recover both captive nuts"
+        ],
+        "F03": [
+          "取出 J6",
+          "Remove the gripper servo J6"
+        ],
+        "F04": [
+          "拆下活动爪",
+          "Remove the moving jaw"
+        ],
+        "B01-W": [
+          "核对板柱连接",
+          "Check the board fasteners"
+        ],
+        "B02": [
+          "退出背槽",
+          "Release the rear mount"
+        ],
+        "F05": [
+          "卸下外挂板 A",
+          "Remove the adapter plate A"
+        ]
+      }
+    },
+    "follower-waveshare-B": {
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "B01-W",
+        "B02",
+        "F05"
+      ],
+      "bad": [],
+      "allScrews": 76,
+      "arm": "follower",
+      "board": "waveshare",
+      "plate": "B",
+      "count": 23,
+      "undo_titles": {
+        "C01": [
+          "取出底座 J1",
+          "Remove the base servo J1"
+        ],
+        "C02": [
+          "移开底座支座",
+          "Remove the servo holder"
+        ],
+        "C03": [
+          "拆下回转架",
+          "Release the shoulder carrier"
+        ],
+        "C04": [
+          "松开肩座线夹",
+          "Release the shoulder cable clip"
+        ],
+        "C05": [
+          "取出肩部 J2",
+          "Remove the shoulder servo J2"
+        ],
+        "C06": [
+          "拆下大臂",
+          "Detach the upper arm"
+        ],
+        "C07": [
+          "取出肘部 J3",
+          "Remove the elbow servo J3"
+        ],
+        "C08": [
+          "拆下小臂",
+          "Detach the forearm"
+        ],
+        "C09": [
+          "拆下腕座与 J4",
+          "Remove the wrist holder and J4"
+        ],
+        "C10": [
+          "在台面取出 J5",
+          "Remove J5 on the bench"
+        ],
+        "C11": [
+          "从 J4 卸下腕架",
+          "Detach the wrist yoke from J4"
+        ],
+        "F01": [
+          "从 J5 卸下固定爪",
+          "Detach the fixed finger from J5"
+        ],
+        "F02": [
+          "取出两枚螺母",
+          "Recover both captive nuts"
+        ],
+        "F03": [
+          "取出 J6",
+          "Remove the gripper servo J6"
+        ],
+        "F04": [
+          "拆下活动爪",
+          "Remove the moving jaw"
+        ],
+        "B01-W": [
+          "核对板柱连接",
+          "Check the board fasteners"
+        ],
+        "B02": [
+          "退出背槽",
+          "Release the rear mount"
+        ],
+        "F05": [
+          "卸下外挂板 B",
+          "Remove the adapter plate B"
+        ]
+      }
+    },
+    "follower-seeed-none": {
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "B01-S",
+        "B02"
+      ],
+      "bad": [],
+      "allScrews": 74,
+      "arm": "follower",
+      "board": "seeed",
+      "plate": "none",
+      "count": 19,
+      "undo_titles": {
+        "C01": [
+          "取出底座 J1",
+          "Remove the base servo J1"
+        ],
+        "C02": [
+          "移开底座支座",
+          "Remove the servo holder"
+        ],
+        "C03": [
+          "拆下回转架",
+          "Release the shoulder carrier"
+        ],
+        "C04": [
+          "松开肩座线夹",
+          "Release the shoulder cable clip"
+        ],
+        "C05": [
+          "取出肩部 J2",
+          "Remove the shoulder servo J2"
+        ],
+        "C06": [
+          "拆下大臂",
+          "Detach the upper arm"
+        ],
+        "C07": [
+          "取出肘部 J3",
+          "Remove the elbow servo J3"
+        ],
+        "C08": [
+          "拆下小臂",
+          "Detach the forearm"
+        ],
+        "C09": [
+          "拆下腕座与 J4",
+          "Remove the wrist holder and J4"
+        ],
+        "C10": [
+          "在台面取出 J5",
+          "Remove J5 on the bench"
+        ],
+        "C11": [
+          "从 J4 卸下腕架",
+          "Detach the wrist yoke from J4"
+        ],
+        "F01": [
+          "从 J5 卸下固定爪",
+          "Detach the fixed finger from J5"
+        ],
+        "F02": [
+          "取出两枚螺母",
+          "Recover both captive nuts"
+        ],
+        "F03": [
+          "取出 J6",
+          "Remove the gripper servo J6"
+        ],
+        "F04": [
+          "拆下活动爪",
+          "Remove the moving jaw"
+        ],
+        "B01-S": [
+          "核对备选板拆法",
+          "Check the Seeed mounting scheme"
+        ],
+        "B02": [
+          "退出背槽",
+          "Release the rear mount"
+        ]
+      }
+    },
+    "follower-seeed-A": {
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "B01-S",
+        "B02",
+        "F05"
+      ],
+      "bad": [],
+      "allScrews": 76,
+      "arm": "follower",
+      "board": "seeed",
+      "plate": "A",
+      "count": 20,
+      "undo_titles": {
+        "C01": [
+          "取出底座 J1",
+          "Remove the base servo J1"
+        ],
+        "C02": [
+          "移开底座支座",
+          "Remove the servo holder"
+        ],
+        "C03": [
+          "拆下回转架",
+          "Release the shoulder carrier"
+        ],
+        "C04": [
+          "松开肩座线夹",
+          "Release the shoulder cable clip"
+        ],
+        "C05": [
+          "取出肩部 J2",
+          "Remove the shoulder servo J2"
+        ],
+        "C06": [
+          "拆下大臂",
+          "Detach the upper arm"
+        ],
+        "C07": [
+          "取出肘部 J3",
+          "Remove the elbow servo J3"
+        ],
+        "C08": [
+          "拆下小臂",
+          "Detach the forearm"
+        ],
+        "C09": [
+          "拆下腕座与 J4",
+          "Remove the wrist holder and J4"
+        ],
+        "C10": [
+          "在台面取出 J5",
+          "Remove J5 on the bench"
+        ],
+        "C11": [
+          "从 J4 卸下腕架",
+          "Detach the wrist yoke from J4"
+        ],
+        "F01": [
+          "从 J5 卸下固定爪",
+          "Detach the fixed finger from J5"
+        ],
+        "F02": [
+          "取出两枚螺母",
+          "Recover both captive nuts"
+        ],
+        "F03": [
+          "取出 J6",
+          "Remove the gripper servo J6"
+        ],
+        "F04": [
+          "拆下活动爪",
+          "Remove the moving jaw"
+        ],
+        "B01-S": [
+          "核对备选板拆法",
+          "Check the Seeed mounting scheme"
+        ],
+        "B02": [
+          "退出背槽",
+          "Release the rear mount"
+        ],
+        "F05": [
+          "卸下外挂板 A",
+          "Remove the adapter plate A"
+        ]
+      }
+    },
+    "follower-seeed-B": {
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "B01-S",
+        "B02",
+        "F05"
+      ],
+      "bad": [],
+      "allScrews": 76,
+      "arm": "follower",
+      "board": "seeed",
+      "plate": "B",
+      "count": 20,
+      "undo_titles": {
+        "C01": [
+          "取出底座 J1",
+          "Remove the base servo J1"
+        ],
+        "C02": [
+          "移开底座支座",
+          "Remove the servo holder"
+        ],
+        "C03": [
+          "拆下回转架",
+          "Release the shoulder carrier"
+        ],
+        "C04": [
+          "松开肩座线夹",
+          "Release the shoulder cable clip"
+        ],
+        "C05": [
+          "取出肩部 J2",
+          "Remove the shoulder servo J2"
+        ],
+        "C06": [
+          "拆下大臂",
+          "Detach the upper arm"
+        ],
+        "C07": [
+          "取出肘部 J3",
+          "Remove the elbow servo J3"
+        ],
+        "C08": [
+          "拆下小臂",
+          "Detach the forearm"
+        ],
+        "C09": [
+          "拆下腕座与 J4",
+          "Remove the wrist holder and J4"
+        ],
+        "C10": [
+          "在台面取出 J5",
+          "Remove J5 on the bench"
+        ],
+        "C11": [
+          "从 J4 卸下腕架",
+          "Detach the wrist yoke from J4"
+        ],
+        "F01": [
+          "从 J5 卸下固定爪",
+          "Detach the fixed finger from J5"
+        ],
+        "F02": [
+          "取出两枚螺母",
+          "Recover both captive nuts"
+        ],
+        "F03": [
+          "取出 J6",
+          "Remove the gripper servo J6"
+        ],
+        "F04": [
+          "拆下活动爪",
+          "Remove the moving jaw"
+        ],
+        "B01-S": [
+          "核对备选板拆法",
+          "Check the Seeed mounting scheme"
+        ],
+        "B02": [
+          "退出背槽",
+          "Release the rear mount"
+        ],
+        "F05": [
+          "卸下外挂板 B",
+          "Remove the adapter plate B"
+        ]
+      }
+    }
+  },
+  "browser": "159.0.8154.110",
+  "cross_area_cut": true,
+  "disc_bores": {
+    "n": 616,
+    "max_mm": 7.597600449048961e-05
+  },
+  "isolation": "role+key"
+}

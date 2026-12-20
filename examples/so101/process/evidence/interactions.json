@@ -1,0 +1,49 @@
+{
+  "sha256": "7ccbcc8b683f128e42e9fe05546a138b33723f3156e5e18d5c14f52a99779020",
+  "desktop": [
+    "desktop-overview",
+    "clip-jaw",
+    "shell-seeed-B",
+    "play-pause",
+    "reverse-one-step",
+    "nut-alignment",
+    "feature-link",
+    "read-004",
+    "negative-projection",
+    "exploded-end",
+    "sample-A",
+    "sample-B",
+    "paired-midpoint",
+    "presets",
+    "keys-dialog",
+    "viewpoint-names"
+  ],
+  "touch": [
+    "phone-overview",
+    "phone-steps",
+    "phone-motion",
+    "phone-draw",
+    "phone-explode",
+    "360-overview",
+    "360-explode",
+    "360-steps",
+    "360-motion",
+    "360-draw",
+    "844-overview",
+    "844-explode",
+    "844-steps",
+    "844-motion",
+    "844-draw",
+    "780-overview",
+    "780-explode",
+    "780-steps",
+    "780-motion",
+    "780-draw"
+  ],
+  "fallback": [
+    "no-webgl-reading"
+  ],
+  "external": [],
+  "version": "159.0.8154.110",
+  "F02_visible_margin_px": 27.575076077768955
+}

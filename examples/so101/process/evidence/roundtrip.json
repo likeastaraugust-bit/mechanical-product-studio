@@ -1,0 +1,1036 @@
+{
+  "leader": {
+    "components": 21,
+    "solid_count": 149,
+    "bounds_mm": [
+      [
+        -84.41811599537367,
+        -55.46241993888055,
+        -0.00025974372390810273
+      ],
+      [
+        291.1474273224998,
+        55.46260950472541,
+        248.35916513643932
+      ]
+    ],
+    "size_mm": [
+      375.5655433178735,
+      110.92502944360595,
+      248.35942488016323
+    ],
+    "parts": {
+      "base_motor": {
+        "bbox_error_mm": 3.019806626980426e-13,
+        "datum_error_mm": 7.327064554020083e-15,
+        "angle_error_deg": 2.4641629243169144e-15,
+        "volume_mm3": 23717.215739939744,
+        "volume_rel": 9.707167017820695e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "base": {
+        "bbox_error_mm": 5.730527163905208e-12,
+        "datum_error_mm": 7.327238621248141e-15,
+        "angle_error_deg": 2.4644270979443344e-15,
+        "volume_mm3": 122707.53720382499,
+        "volume_rel": 2.3754334084203055e-08,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor1": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 3.552713678800501e-15,
+        "angle_error_deg": 1.4124500153760508e-30,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "mount": {
+        "bbox_error_mm": 0.0,
+        "datum_error_mm": 7.109817020454388e-15,
+        "angle_error_deg": 1.8976561364626803e-15,
+        "volume_mm3": 9093.306208510023,
+        "volume_rel": 4.136806316771914e-11,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor2": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 7.621217493432102e-12,
+        "angle_error_deg": 2.5381877776822734e-15,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "shoulder_motor": {
+        "bbox_error_mm": 7.8017592386459e-12,
+        "datum_error_mm": 4.710067903068908e-13,
+        "angle_error_deg": 2.429950225973218e-15,
+        "volume_mm3": 13314.161303221515,
+        "volume_rel": 7.874540136081821e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "shoulder": {
+        "bbox_error_mm": 9.663381206337363e-13,
+        "datum_error_mm": 3.0763344531935442e-12,
+        "angle_error_deg": 1.9535410500871315e-16,
+        "volume_mm3": 68811.64956401857,
+        "volume_rel": 2.232426083824395e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor3": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 3.2295205791286467e-12,
+        "angle_error_deg": 1.559291003311169e-11,
+        "volume_mm3": 36216.99215211561,
+        "volume_rel": 9.40748177197637e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "upper": {
+        "bbox_error_mm": 2.334132886971929e-12,
+        "datum_error_mm": 8.673926269515557e-12,
+        "angle_error_deg": 4.385209440863088e-12,
+        "volume_mm3": 117417.07702660501,
+        "volume_rel": 4.22837364758292e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "forearm": {
+        "bbox_error_mm": 7.240430477395421e-12,
+        "datum_error_mm": 2.8540856493686127e-12,
+        "angle_error_deg": 1.1240921445366663e-11,
+        "volume_mm3": 92963.1742825874,
+        "volume_rel": 1.6807096535297217e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "wrist_motor": {
+        "bbox_error_mm": 7.400302592941443e-12,
+        "datum_error_mm": 7.072814708904218e-12,
+        "angle_error_deg": 1.1242508847892734e-11,
+        "volume_mm3": 13880.264403489035,
+        "volume_rel": 1.237808543623638e-05,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor4": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 9.956163156183308e-12,
+        "angle_error_deg": 1.7889473946765776e-11,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor5": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 4.366896458961836e-12,
+        "angle_error_deg": 5.333135437887224e-12,
+        "volume_mm3": 35657.86716312976,
+        "volume_rel": 9.871902604049515e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "wrist": {
+        "bbox_error_mm": 5.044853423896711e-13,
+        "datum_error_mm": 6.106840855683738e-12,
+        "angle_error_deg": 5.329954496863648e-12,
+        "volume_mm3": 32313.020275125655,
+        "volume_rel": 9.446141240447166e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor6": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 1.3014195027270076e-11,
+        "angle_error_deg": 1.7640774132015678e-11,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "grip": {
+        "bbox_error_mm": 8.988365607365267e-13,
+        "datum_error_mm": 8.563912059851557e-12,
+        "angle_error_deg": 7.750073049690671e-12,
+        "volume_mm3": 39819.303468363214,
+        "volume_rel": 9.76045657316223e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "handle": {
+        "bbox_error_mm": 2.647961261459386e-05,
+        "datum_error_mm": 8.563912059851557e-12,
+        "angle_error_deg": 7.750073049690671e-12,
+        "volume_mm3": 69665.43208353473,
+        "volume_rel": 2.475175632805664e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "trigger": {
+        "bbox_error_mm": 1.0000000116860974e-07,
+        "datum_error_mm": 1.3303000100775747e-11,
+        "angle_error_deg": 2.8655610384370817e-11,
+        "volume_mm3": 11177.059650129973,
+        "volume_rel": 6.745130577929267e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "board": {
+        "bbox_error_mm": 8.313350008393172e-12,
+        "datum_error_mm": 6.000014976057916e-11,
+        "angle_error_deg": 1.8635304000007286e-15,
+        "volume_mm3": 4698.466503376081,
+        "volume_rel": 1.6017879605696468e-06,
+        "solids": 125,
+        "shells": 137
+      },
+      "socket1": {
+        "bbox_error_mm": 9.769962616701378e-15,
+        "datum_error_mm": 6.085611936275059e-12,
+        "angle_error_deg": 1.8659265237288565e-15,
+        "volume_mm3": 234.86064836549062,
+        "volume_rel": 8.471064326758575e-15,
+        "solids": 3,
+        "shells": 3
+      },
+      "socket2": {
+        "bbox_error_mm": 9.769962616701378e-15,
+        "datum_error_mm": 1.3540247236864606e-12,
+        "angle_error_deg": 1.8679646349605274e-15,
+        "volume_mm3": 234.86064836549062,
+        "volume_rel": 8.471064326758575e-15,
+        "solids": 3,
+        "shells": 3
+      }
+    }
+  },
+  "follower": {
+    "components": 22,
+    "solid_count": 150,
+    "bounds_mm": [
+      [
+        -84.41811599537367,
+        -55.46241993888055,
+        -0.00025974372390810273
+      ],
+      [
+        319.23978628527766,
+        55.46260950472541,
+        248.35916513643932
+      ]
+    ],
+    "size_mm": [
+      403.65790228065134,
+      110.92502944360595,
+      248.35942488016323
+    ],
+    "parts": {
+      "base_motor": {
+        "bbox_error_mm": 3.019806626980426e-13,
+        "datum_error_mm": 7.327064554020083e-15,
+        "angle_error_deg": 2.4641629243169144e-15,
+        "volume_mm3": 23717.215739939744,
+        "volume_rel": 9.707167017820695e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "base": {
+        "bbox_error_mm": 5.730527163905208e-12,
+        "datum_error_mm": 7.327238621248141e-15,
+        "angle_error_deg": 2.4644270979443344e-15,
+        "volume_mm3": 122707.53720382499,
+        "volume_rel": 2.3754334084203055e-08,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor1": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 3.552713678800501e-15,
+        "angle_error_deg": 1.4124500153760508e-30,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "mount": {
+        "bbox_error_mm": 0.0,
+        "datum_error_mm": 7.109817020454388e-15,
+        "angle_error_deg": 1.8976561364626803e-15,
+        "volume_mm3": 9093.306208510023,
+        "volume_rel": 4.136806316771914e-11,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor2": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 7.621217493432102e-12,
+        "angle_error_deg": 2.5381877776822734e-15,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "shoulder_motor": {
+        "bbox_error_mm": 7.8017592386459e-12,
+        "datum_error_mm": 4.710067903068908e-13,
+        "angle_error_deg": 2.429950225973218e-15,
+        "volume_mm3": 13314.161303221515,
+        "volume_rel": 7.874540136081821e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "shoulder": {
+        "bbox_error_mm": 9.663381206337363e-13,
+        "datum_error_mm": 3.0763344531935442e-12,
+        "angle_error_deg": 1.9535410500871315e-16,
+        "volume_mm3": 68811.64956401857,
+        "volume_rel": 2.232426083824395e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor3": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 3.2295205791286467e-12,
+        "angle_error_deg": 1.559291003311169e-11,
+        "volume_mm3": 36216.99215211561,
+        "volume_rel": 9.40748177197637e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "upper": {
+        "bbox_error_mm": 2.334132886971929e-12,
+        "datum_error_mm": 8.673926269515557e-12,
+        "angle_error_deg": 4.385209440863088e-12,
+        "volume_mm3": 117417.07702660501,
+        "volume_rel": 4.22837364758292e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "forearm": {
+        "bbox_error_mm": 7.240430477395421e-12,
+        "datum_error_mm": 2.8540856493686127e-12,
+        "angle_error_deg": 1.1240921445366663e-11,
+        "volume_mm3": 92963.1742825874,
+        "volume_rel": 1.6807096535297217e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "wrist_motor": {
+        "bbox_error_mm": 7.400302592941443e-12,
+        "datum_error_mm": 7.072814708904218e-12,
+        "angle_error_deg": 1.1242508847892734e-11,
+        "volume_mm3": 13880.264403489035,
+        "volume_rel": 1.237808543623638e-05,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor4": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 9.956163156183308e-12,
+        "angle_error_deg": 1.7889473946765776e-11,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor5": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 4.366896458961836e-12,
+        "angle_error_deg": 5.333135437887224e-12,
+        "volume_mm3": 35657.86716312976,
+        "volume_rel": 9.871902604049515e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "wrist": {
+        "bbox_error_mm": 5.044853423896711e-13,
+        "datum_error_mm": 6.106840855683738e-12,
+        "angle_error_deg": 5.329954496863648e-12,
+        "volume_mm3": 32313.020275125655,
+        "volume_rel": 9.446141240447166e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor6": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 1.3014195027270076e-11,
+        "angle_error_deg": 1.7640774132015678e-11,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "finger": {
+        "bbox_error_mm": 1.000002924911314e-07,
+        "datum_error_mm": 3.3277235802574226e-12,
+        "angle_error_deg": 4.5187447488601816e-12,
+        "volume_mm3": 56623.9757931339,
+        "volume_rel": 1.6045512464485192e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "jaw": {
+        "bbox_error_mm": 4.501288231040235e-12,
+        "datum_error_mm": 2.221969296768098e-12,
+        "angle_error_deg": 1.612449426420871e-13,
+        "volume_mm3": 20692.648991168062,
+        "volume_rel": 8.729162880811724e-07,
+        "solids": 1,
+        "shells": 2
+      },
+      "board": {
+        "bbox_error_mm": 8.313350008393172e-12,
+        "datum_error_mm": 6.000014976057916e-11,
+        "angle_error_deg": 1.8635304000007286e-15,
+        "volume_mm3": 4698.466503376081,
+        "volume_rel": 1.6017879605696468e-06,
+        "solids": 125,
+        "shells": 137
+      },
+      "socket1": {
+        "bbox_error_mm": 9.769962616701378e-15,
+        "datum_error_mm": 6.085611936275059e-12,
+        "angle_error_deg": 1.8659265237288565e-15,
+        "volume_mm3": 234.86064836549062,
+        "volume_rel": 8.471064326758575e-15,
+        "solids": 3,
+        "shells": 3
+      },
+      "socket2": {
+        "bbox_error_mm": 9.769962616701378e-15,
+        "datum_error_mm": 1.3540247236864606e-12,
+        "angle_error_deg": 1.8679646349605274e-15,
+        "volume_mm3": 234.86064836549062,
+        "volume_rel": 8.471064326758575e-15,
+        "solids": 3,
+        "shells": 3
+      },
+      "nut_left": {
+        "bbox_error_mm": 6.972200594645983e-14,
+        "datum_error_mm": 1.0446092306601596e-11,
+        "angle_error_deg": 1.7640893535579596e-11,
+        "volume_mm3": 49.46090422797283,
+        "volume_rel": 3.123112954874675e-13,
+        "solids": 1,
+        "shells": 1
+      },
+      "nut_right": {
+        "bbox_error_mm": 6.084022174945858e-14,
+        "datum_error_mm": 9.248417943512565e-12,
+        "angle_error_deg": 1.7640893535579596e-11,
+        "volume_mm3": 49.46090422797224,
+        "volume_rel": 3.3242333843513977e-13,
+        "solids": 1,
+        "shells": 1
+      }
+    },
+    "wrist_pitch_mm": 8.100000000000001,
+    "wrist_bore_mm": 3.2
+  },
+  "plate_A": {
+    "components": 1,
+    "solid_count": 1,
+    "bounds_mm": [
+      [
+        -25.0,
+        -8.5,
+        0.0
+      ],
+      [
+        9.0,
+        8.5,
+        4.000000000000149
+      ]
+    ],
+    "size_mm": [
+      34.0,
+      17.0,
+      4.000000000000149
+    ],
+    "parts": {
+      "plate_A": {
+        "bbox_error_mm": 1.4832579608992091e-13,
+        "datum_error_mm": 0.0,
+        "angle_error_deg": 0.0,
+        "volume_mm3": 1619.6088503371268,
+        "volume_rel": 5.741869911178237e-14,
+        "solids": 1,
+        "shells": 1
+      }
+    },
+    "plate": {
+      "bore_mm": 3.3,
+      "pitch_mm": 8.1,
+      "counterbore_mm": 5.4,
+      "depth_mm": 2.0,
+      "width_mm": 34.0
+    }
+  },
+  "fit_A": {
+    "components": 23,
+    "solid_count": 151,
+    "bounds_mm": [
+      [
+        -84.41811599537367,
+        -55.46241993888055,
+        -0.00025974372390810273
+      ],
+      [
+        319.23978628527766,
+        55.46260950472541,
+        248.35916513643932
+      ]
+    ],
+    "size_mm": [
+      403.65790228065134,
+      110.92502944360595,
+      248.35942488016323
+    ],
+    "parts": {
+      "base_motor": {
+        "bbox_error_mm": 3.019806626980426e-13,
+        "datum_error_mm": 7.327064554020083e-15,
+        "angle_error_deg": 2.4641629243169144e-15,
+        "volume_mm3": 23717.215739939744,
+        "volume_rel": 9.707167017820695e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "base": {
+        "bbox_error_mm": 5.730527163905208e-12,
+        "datum_error_mm": 7.327238621248141e-15,
+        "angle_error_deg": 2.4644270979443344e-15,
+        "volume_mm3": 122707.53720382499,
+        "volume_rel": 2.3754334084203055e-08,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor1": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 3.552713678800501e-15,
+        "angle_error_deg": 1.4124500153760508e-30,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "mount": {
+        "bbox_error_mm": 0.0,
+        "datum_error_mm": 7.109817020454388e-15,
+        "angle_error_deg": 1.8976561364626803e-15,
+        "volume_mm3": 9093.306208510023,
+        "volume_rel": 4.136806316771914e-11,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor2": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 7.621217493432102e-12,
+        "angle_error_deg": 2.5381877776822734e-15,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "shoulder_motor": {
+        "bbox_error_mm": 7.8017592386459e-12,
+        "datum_error_mm": 4.710067903068908e-13,
+        "angle_error_deg": 2.429950225973218e-15,
+        "volume_mm3": 13314.161303221515,
+        "volume_rel": 7.874540136081821e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "shoulder": {
+        "bbox_error_mm": 9.663381206337363e-13,
+        "datum_error_mm": 3.0763344531935442e-12,
+        "angle_error_deg": 1.9535410500871315e-16,
+        "volume_mm3": 68811.64956401857,
+        "volume_rel": 2.232426083824395e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor3": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 3.2295205791286467e-12,
+        "angle_error_deg": 1.559291003311169e-11,
+        "volume_mm3": 36216.99215211561,
+        "volume_rel": 9.40748177197637e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "upper": {
+        "bbox_error_mm": 2.334132886971929e-12,
+        "datum_error_mm": 8.673926269515557e-12,
+        "angle_error_deg": 4.385209440863088e-12,
+        "volume_mm3": 117417.07702660501,
+        "volume_rel": 4.22837364758292e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "forearm": {
+        "bbox_error_mm": 7.240430477395421e-12,
+        "datum_error_mm": 2.8540856493686127e-12,
+        "angle_error_deg": 1.1240921445366663e-11,
+        "volume_mm3": 92963.1742825874,
+        "volume_rel": 1.6807096535297217e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "wrist_motor": {
+        "bbox_error_mm": 7.400302592941443e-12,
+        "datum_error_mm": 7.072814708904218e-12,
+        "angle_error_deg": 1.1242508847892734e-11,
+        "volume_mm3": 13880.264403489035,
+        "volume_rel": 1.237808543623638e-05,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor4": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 9.956163156183308e-12,
+        "angle_error_deg": 1.7889473946765776e-11,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor5": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 4.366896458961836e-12,
+        "angle_error_deg": 5.333135437887224e-12,
+        "volume_mm3": 35657.86716312976,
+        "volume_rel": 9.871902604049515e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "wrist": {
+        "bbox_error_mm": 5.044853423896711e-13,
+        "datum_error_mm": 6.106840855683738e-12,
+        "angle_error_deg": 5.329954496863648e-12,
+        "volume_mm3": 32313.020275125655,
+        "volume_rel": 9.446141240447166e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor6": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 1.3014195027270076e-11,
+        "angle_error_deg": 1.7640774132015678e-11,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "finger": {
+        "bbox_error_mm": 1.000002924911314e-07,
+        "datum_error_mm": 3.3277235802574226e-12,
+        "angle_error_deg": 4.5187447488601816e-12,
+        "volume_mm3": 56623.9757931339,
+        "volume_rel": 1.6045512464485192e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "jaw": {
+        "bbox_error_mm": 4.501288231040235e-12,
+        "datum_error_mm": 2.221969296768098e-12,
+        "angle_error_deg": 1.612449426420871e-13,
+        "volume_mm3": 20692.648991168062,
+        "volume_rel": 8.729162880811724e-07,
+        "solids": 1,
+        "shells": 2
+      },
+      "board": {
+        "bbox_error_mm": 8.313350008393172e-12,
+        "datum_error_mm": 6.000014976057916e-11,
+        "angle_error_deg": 1.8635304000007286e-15,
+        "volume_mm3": 4698.466503376081,
+        "volume_rel": 1.6017879605696468e-06,
+        "solids": 125,
+        "shells": 137
+      },
+      "socket1": {
+        "bbox_error_mm": 9.769962616701378e-15,
+        "datum_error_mm": 6.085611936275059e-12,
+        "angle_error_deg": 1.8659265237288565e-15,
+        "volume_mm3": 234.86064836549062,
+        "volume_rel": 8.471064326758575e-15,
+        "solids": 3,
+        "shells": 3
+      },
+      "socket2": {
+        "bbox_error_mm": 9.769962616701378e-15,
+        "datum_error_mm": 1.3540247236864606e-12,
+        "angle_error_deg": 1.8679646349605274e-15,
+        "volume_mm3": 234.86064836549062,
+        "volume_rel": 8.471064326758575e-15,
+        "solids": 3,
+        "shells": 3
+      },
+      "nut_left": {
+        "bbox_error_mm": 6.972200594645983e-14,
+        "datum_error_mm": 1.0446092306601596e-11,
+        "angle_error_deg": 1.7640893535579596e-11,
+        "volume_mm3": 49.46090422797283,
+        "volume_rel": 3.123112954874675e-13,
+        "solids": 1,
+        "shells": 1
+      },
+      "nut_right": {
+        "bbox_error_mm": 6.084022174945858e-14,
+        "datum_error_mm": 9.248417943512565e-12,
+        "angle_error_deg": 1.7640893535579596e-11,
+        "volume_mm3": 49.46090422797224,
+        "volume_rel": 3.3242333843513977e-13,
+        "solids": 1,
+        "shells": 1
+      },
+      "plate_A": {
+        "bbox_error_mm": 1.4832579608992091e-13,
+        "datum_error_mm": 1.0210185742400076e-11,
+        "angle_error_deg": 1.762623059202051e-11,
+        "volume_mm3": 1619.6088503371268,
+        "volume_rel": 5.741869911178237e-14,
+        "solids": 1,
+        "shells": 1
+      }
+    },
+    "wrist_pitch_mm": 8.100000000000001,
+    "wrist_bore_mm": 3.2,
+    "axis_mm": 9.999657308561054e-08,
+    "axis_deg": 0.0,
+    "plate": {
+      "bore_mm": 3.3,
+      "pitch_mm": 8.1,
+      "counterbore_mm": 5.4,
+      "depth_mm": 2.0,
+      "width_mm": 34.0
+    }
+  },
+  "plate_B": {
+    "components": 1,
+    "solid_count": 1,
+    "bounds_mm": [
+      [
+        -27.0,
+        -8.5,
+        0.0
+      ],
+      [
+        9.0,
+        8.5,
+        4.000000000000149
+      ]
+    ],
+    "size_mm": [
+      36.0,
+      17.0,
+      4.000000000000149
+    ],
+    "parts": {
+      "plate_B": {
+        "bbox_error_mm": 1.4832579608992091e-13,
+        "datum_error_mm": 0.0,
+        "angle_error_deg": 0.0,
+        "volume_mm3": 1755.363850337473,
+        "volume_rel": 5.958416580345149e-14,
+        "solids": 1,
+        "shells": 1
+      }
+    },
+    "plate": {
+      "bore_mm": 3.3,
+      "pitch_mm": 8.1,
+      "counterbore_mm": 5.4,
+      "depth_mm": 2.0,
+      "width_mm": 36.0
+    }
+  },
+  "fit_B": {
+    "components": 23,
+    "solid_count": 151,
+    "bounds_mm": [
+      [
+        -84.41811599537367,
+        -55.46241993888055,
+        -0.00025974372390810273
+      ],
+      [
+        319.23978628527766,
+        55.46260950472541,
+        248.35916513643932
+      ]
+    ],
+    "size_mm": [
+      403.65790228065134,
+      110.92502944360595,
+      248.35942488016323
+    ],
+    "parts": {
+      "base_motor": {
+        "bbox_error_mm": 3.019806626980426e-13,
+        "datum_error_mm": 7.327064554020083e-15,
+        "angle_error_deg": 2.4641629243169144e-15,
+        "volume_mm3": 23717.215739939744,
+        "volume_rel": 9.707167017820695e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "base": {
+        "bbox_error_mm": 5.730527163905208e-12,
+        "datum_error_mm": 7.327238621248141e-15,
+        "angle_error_deg": 2.4644270979443344e-15,
+        "volume_mm3": 122707.53720382499,
+        "volume_rel": 2.3754334084203055e-08,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor1": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 3.552713678800501e-15,
+        "angle_error_deg": 1.4124500153760508e-30,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "mount": {
+        "bbox_error_mm": 0.0,
+        "datum_error_mm": 7.109817020454388e-15,
+        "angle_error_deg": 1.8976561364626803e-15,
+        "volume_mm3": 9093.306208510023,
+        "volume_rel": 4.136806316771914e-11,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor2": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 7.621217493432102e-12,
+        "angle_error_deg": 2.5381877776822734e-15,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "shoulder_motor": {
+        "bbox_error_mm": 7.8017592386459e-12,
+        "datum_error_mm": 4.710067903068908e-13,
+        "angle_error_deg": 2.429950225973218e-15,
+        "volume_mm3": 13314.161303221515,
+        "volume_rel": 7.874540136081821e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "shoulder": {
+        "bbox_error_mm": 9.663381206337363e-13,
+        "datum_error_mm": 3.0763344531935442e-12,
+        "angle_error_deg": 1.9535410500871315e-16,
+        "volume_mm3": 68811.64956401857,
+        "volume_rel": 2.232426083824395e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor3": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 3.2295205791286467e-12,
+        "angle_error_deg": 1.559291003311169e-11,
+        "volume_mm3": 36216.99215211561,
+        "volume_rel": 9.40748177197637e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "upper": {
+        "bbox_error_mm": 2.334132886971929e-12,
+        "datum_error_mm": 8.673926269515557e-12,
+        "angle_error_deg": 4.385209440863088e-12,
+        "volume_mm3": 117417.07702660501,
+        "volume_rel": 4.22837364758292e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "forearm": {
+        "bbox_error_mm": 7.240430477395421e-12,
+        "datum_error_mm": 2.8540856493686127e-12,
+        "angle_error_deg": 1.1240921445366663e-11,
+        "volume_mm3": 92963.1742825874,
+        "volume_rel": 1.6807096535297217e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "wrist_motor": {
+        "bbox_error_mm": 7.400302592941443e-12,
+        "datum_error_mm": 7.072814708904218e-12,
+        "angle_error_deg": 1.1242508847892734e-11,
+        "volume_mm3": 13880.264403489035,
+        "volume_rel": 1.237808543623638e-05,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor4": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 9.956163156183308e-12,
+        "angle_error_deg": 1.7889473946765776e-11,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor5": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 4.366896458961836e-12,
+        "angle_error_deg": 5.333135437887224e-12,
+        "volume_mm3": 35657.86716312976,
+        "volume_rel": 9.871902604049515e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "wrist": {
+        "bbox_error_mm": 5.044853423896711e-13,
+        "datum_error_mm": 6.106840855683738e-12,
+        "angle_error_deg": 5.329954496863648e-12,
+        "volume_mm3": 32313.020275125655,
+        "volume_rel": 9.446141240447166e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "motor6": {
+        "bbox_error_mm": 7.105427357601002e-15,
+        "datum_error_mm": 1.3014195027270076e-11,
+        "angle_error_deg": 1.7640774132015678e-11,
+        "volume_mm3": 36216.9921521156,
+        "volume_rel": 9.407481769967379e-07,
+        "solids": 1,
+        "shells": 1
+      },
+      "finger": {
+        "bbox_error_mm": 1.000002924911314e-07,
+        "datum_error_mm": 3.3277235802574226e-12,
+        "angle_error_deg": 4.5187447488601816e-12,
+        "volume_mm3": 56623.9757931339,
+        "volume_rel": 1.6045512464485192e-06,
+        "solids": 1,
+        "shells": 1
+      },
+      "jaw": {
+        "bbox_error_mm": 4.501288231040235e-12,
+        "datum_error_mm": 2.221969296768098e-12,
+        "angle_error_deg": 1.612449426420871e-13,
+        "volume_mm3": 20692.648991168062,
+        "volume_rel": 8.729162880811724e-07,
+        "solids": 1,
+        "shells": 2
+      },
+      "board": {
+        "bbox_error_mm": 8.313350008393172e-12,
+        "datum_error_mm": 6.000014976057916e-11,
+        "angle_error_deg": 1.8635304000007286e-15,
+        "volume_mm3": 4698.466503376081,
+        "volume_rel": 1.6017879605696468e-06,
+        "solids": 125,
+        "shells": 137
+      },
+      "socket1": {
+        "bbox_error_mm": 9.769962616701378e-15,
+        "datum_error_mm": 6.085611936275059e-12,
+        "angle_error_deg": 1.8659265237288565e-15,
+        "volume_mm3": 234.86064836549062,
+        "volume_rel": 8.471064326758575e-15,
+        "solids": 3,
+        "shells": 3
+      },
+      "socket2": {
+        "bbox_error_mm": 9.769962616701378e-15,
+        "datum_error_mm": 1.3540247236864606e-12,
+        "angle_error_deg": 1.8679646349605274e-15,
+        "volume_mm3": 234.86064836549062,
+        "volume_rel": 8.471064326758575e-15,
+        "solids": 3,
+        "shells": 3
+      },
+      "nut_left": {
+        "bbox_error_mm": 6.972200594645983e-14,
+        "datum_error_mm": 1.0446092306601596e-11,
+        "angle_error_deg": 1.7640893535579596e-11,
+        "volume_mm3": 49.46090422797283,
+        "volume_rel": 3.123112954874675e-13,
+        "solids": 1,
+        "shells": 1
+      },
+      "nut_right": {
+        "bbox_error_mm": 6.084022174945858e-14,
+        "datum_error_mm": 9.248417943512565e-12,
+        "angle_error_deg": 1.7640893535579596e-11,
+        "volume_mm3": 49.46090422797224,
+        "volume_rel": 3.3242333843513977e-13,
+        "solids": 1,
+        "shells": 1
+      },
+      "plate_B": {
+        "bbox_error_mm": 1.4832579608992091e-13,
+        "datum_error_mm": 1.0210185742400076e-11,
+        "angle_error_deg": 1.762623059202051e-11,
+        "volume_mm3": 1755.363850337473,
+        "volume_rel": 5.958416580345149e-14,
+        "solids": 1,
+        "shells": 1
+      }
+    },
+    "wrist_pitch_mm": 8.100000000000001,
+    "wrist_bore_mm": 3.2,
+    "axis_mm": 9.999657308561054e-08,
+    "axis_deg": 0.0,
+    "plate": {
+      "bore_mm": 3.3,
+      "pitch_mm": 8.1,
+      "counterbore_mm": 5.4,
+      "depth_mm": 2.0,
+      "width_mm": 36.0
+    }
+  },
+  "coupon": {
+    "components": 1,
+    "solid_count": 1,
+    "bounds_mm": [
+      [
+        -9.0,
+        -5.5,
+        0.0
+      ],
+      [
+        9.0,
+        5.5,
+        4.0
+      ]
+    ],
+    "size_mm": [
+      18.0,
+      11.0,
+      4.0
+    ],
+    "parts": {
+      "coupon": {
+        "bbox_error_mm": 0.0,
+        "datum_error_mm": 0.0,
+        "angle_error_deg": 0.0,
+        "volume_mm3": 654.0497694351777,
+        "volume_rel": 1.0776831165046146e-14,
+        "solids": 1,
+        "shells": 1
+      }
+    },
+    "plate": {
+      "bore_mm": 3.3,
+      "pitch_mm": 8.1,
+      "counterbore_mm": 5.4,
+      "depth_mm": 2.0,
+      "width_mm": 18.0
+    }
+  }
+}

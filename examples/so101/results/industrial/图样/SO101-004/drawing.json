@@ -1,0 +1,673 @@
+{
+  "file": "SO101-004",
+  "edition": "I1",
+  "paper_mm": [
+    420,
+    297
+  ],
+  "projection": "FIRST",
+  "sheets": [
+    {
+      "title": "外形、安装孔与承压面    /    PROFILE AND FASTENER SEATS",
+      "scale": 5,
+      "front": "+Z",
+      "right": "+X",
+      "origin_mm": [
+        0,
+        0
+      ],
+      "labels": 155,
+      "label_collisions": [],
+      "conflicts": [],
+      "layers": {
+        "FRAME": 2,
+        "TEXT": 107,
+        "FINE": 22,
+        "HEAD": 21,
+        "DATUM": 84,
+        "RULE": 11,
+        "CENTER": 15,
+        "SYMBOL": 15,
+        "OBJECT": 129,
+        "HIDDEN": 9,
+        "LIMIT": 3,
+        "DIM": 100,
+        "SECTION": 37,
+        "CUT": 4,
+        "HATCH": 119,
+        "TRACE": 2
+      },
+      "sections": [
+        {
+          "key": "D-D",
+          "view": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "d": 0,
+          "rect": null,
+          "area": 101.07750000000001,
+          "scale": 5,
+          "origin": [
+            187.0,
+            198.0
+          ]
+        },
+        {
+          "key": "E",
+          "view": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "d": 0,
+          "rect": [
+            359,
+            49,
+            385,
+            76
+          ],
+          "area": 101.07750000000001,
+          "scale": 20,
+          "origin": [
+            201.0,
+            134.0
+          ]
+        },
+        {
+          "key": "F",
+          "view": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "d": 0,
+          "rect": [
+            291,
+            131,
+            377,
+            178
+          ],
+          "area": 101.07750000000001,
+          "scale": 10,
+          "origin": [
+            292.5,
+            174.0
+          ]
+        }
+      ],
+      "projections": [
+        {
+          "view": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "scale": 5,
+          "origin": [
+            187.0,
+            101.0
+          ],
+          "key": "004-f",
+          "rect": null,
+          "low": [
+            -25.0,
+            -8.5
+          ],
+          "high": [
+            9.0,
+            8.5
+          ]
+        },
+        {
+          "view": [
+            [
+              -0.0,
+              -0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "scale": 5,
+          "origin": [
+            41.0,
+            101.0
+          ],
+          "key": "004-s",
+          "rect": null,
+          "low": [
+            -4.0,
+            -8.5
+          ],
+          "high": [
+            0.0,
+            8.5
+          ]
+        },
+        {
+          "view": [
+            [
+              0.7071067811865475,
+              0.0,
+              -0.7071067811865475
+            ],
+            [
+              -0.4082482904638631,
+              0.8164965809277261,
+              -0.4082482904638631
+            ],
+            [
+              0.5773502691896258,
+              0.5773502691896258,
+              0.5773502691896258
+            ]
+          ],
+          "scale": 2.6353723281915986,
+          "origin": [
+            329.30878575441886,
+            75.87125632283092
+          ],
+          "key": "004-iso",
+          "rect": null,
+          "low": [
+            -20.258609280994587,
+            -9.155724760047969
+          ],
+          "high": [
+            6.3639610306789285,
+            16.64708089005986
+          ]
+        }
+      ],
+      "dimensions": [
+        {
+          "a": [
+            21.0,
+            60.25
+          ],
+          "b": [
+            41.0,
+            58.5
+          ],
+          "base": 46,
+          "scale": 5,
+          "vertical": false,
+          "nominal": 4.0,
+          "prefix": "",
+          "suffix": " ±0.05",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": "01",
+          "location": [
+            31.0,
+            42.35
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            62.0,
+            66.5
+          ],
+          "b": [
+            232.0,
+            81.5
+          ],
+          "base": 30,
+          "scale": 5,
+          "vertical": false,
+          "nominal": 34.0,
+          "prefix": "",
+          "suffix": " ±0.10",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            147.0,
+            27.1
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            107.0,
+            58.5
+          ],
+          "b": [
+            232.0,
+            81.5
+          ],
+          "base": 40,
+          "scale": 5,
+          "vertical": false,
+          "nominal": 25.0,
+          "prefix": "T1 ",
+          "suffix": " ±0.10",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            169.5,
+            37.1
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            127.0,
+            73.5
+          ],
+          "b": [
+            232.0,
+            81.5
+          ],
+          "base": 50,
+          "scale": 5,
+          "vertical": false,
+          "nominal": 21.0,
+          "prefix": "T2 ",
+          "suffix": " ±0.10",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            179.5,
+            47.1
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            70.0,
+            58.5
+          ],
+          "b": [
+            70.0,
+            143.5
+          ],
+          "base": 52,
+          "scale": 5,
+          "vertical": true,
+          "nominal": 17.0,
+          "prefix": "",
+          "suffix": " ±0.10",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            49.1,
+            101.0
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            224.0,
+            73.5
+          ],
+          "b": [
+            224.0,
+            128.5
+          ],
+          "base": 250,
+          "scale": 5,
+          "vertical": true,
+          "nominal": 11.0,
+          "prefix": "",
+          "suffix": " ±0.08",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            247.1,
+            101.0
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            207.25,
+            101.0
+          ],
+          "b": [
+            224.0,
+            128.5
+          ],
+          "base": 241,
+          "scale": 5,
+          "vertical": true,
+          "nominal": 5.5,
+          "prefix": "",
+          "suffix": "",
+          "dec": 2,
+          "lim": null,
+          "basic": true,
+          "key": null,
+          "location": [
+            237.35,
+            114.75
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            166.75,
+            101.0
+          ],
+          "b": [
+            207.25,
+            101.0
+          ],
+          "base": 144,
+          "scale": 5,
+          "vertical": false,
+          "nominal": 8.1,
+          "prefix": "",
+          "suffix": "",
+          "dec": 2,
+          "lim": null,
+          "basic": true,
+          "key": null,
+          "location": [
+            187.0,
+            140.35
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            207.25,
+            101.0
+          ],
+          "b": [
+            232.0,
+            120.5
+          ],
+          "base": 144,
+          "scale": 5,
+          "vertical": false,
+          "nominal": 4.95,
+          "prefix": "",
+          "suffix": "",
+          "dec": 2,
+          "lim": null,
+          "basic": true,
+          "key": null,
+          "location": [
+            219.625,
+            140.35
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            306.0,
+            134.0
+          ],
+          "b": [
+            360.0,
+            134.0
+          ],
+          "base": 123,
+          "scale": 10,
+          "vertical": false,
+          "nominal": 5.4,
+          "prefix": "(Ø",
+          "suffix": ")",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            333.0,
+            120.1
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            316.5,
+            174.0
+          ],
+          "b": [
+            349.5,
+            174.0
+          ],
+          "base": 186,
+          "scale": 10,
+          "vertical": false,
+          "nominal": 3.3,
+          "prefix": "(Ø",
+          "suffix": ")",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            333.0,
+            183.1
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            360.0,
+            134.0
+          ],
+          "b": [
+            360.0,
+            154.0
+          ],
+          "base": 391,
+          "scale": 10,
+          "vertical": true,
+          "nominal": 2.0,
+          "prefix": "",
+          "suffix": " ±0.05",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            388.1,
+            144.0
+          ],
+          "h": 3.66
+        },
+        {
+          "a": [
+            306.0,
+            154.0
+          ],
+          "b": [
+            316.5,
+            174.0
+          ],
+          "base": 279,
+          "scale": 10,
+          "vertical": true,
+          "nominal": 2.0,
+          "prefix": "(",
+          "suffix": ")",
+          "dec": 2,
+          "lim": null,
+          "basic": false,
+          "key": null,
+          "location": [
+            276.1,
+            164.0
+          ],
+          "h": 3.66
+        }
+      ],
+      "balloons": 0,
+      "balloon_conflicts": []
+    }
+  ],
+  "geometry": {
+    "total_bounds_mm": [
+      [
+        -25.0,
+        -8.5,
+        0.0
+      ],
+      [
+        9.0,
+        8.5,
+        4.000000000000149
+      ]
+    ],
+    "integrated_volume_mm3": 1619.6088503371273,
+    "mounting_bores": [
+      [
+        -4.05,
+        0.0,
+        3.3,
+        5.4,
+        2.0
+      ],
+      [
+        4.05,
+        0.0,
+        3.3,
+        5.4,
+        2.0
+      ]
+    ]
+  },
+  "linked": {
+    "reopened": true,
+    "edit_check_passed": true,
+    "version": "26.3.0",
+    "linked": 3,
+    "face_finder_messages": 0
+  },
+  "exchange": {
+    "version": "AC1032",
+    "dimensions": 13,
+    "entities": 610,
+    "acadsharp": "PASS",
+    "libredwg": "SUCCESS"
+  },
+  "files": {
+    "SO101-004-01.svg": "a66492599cc553fc2e18b385c8c0b3eea5f60340b91caa43ba7e1198382e557b",
+    "SO101-004.FCStd": "6724e340215ac45b8160cd52ab035de906572c31ff4ac5cc2a26009b73ae95c4",
+    "SO101-004.dwg": "ce0952054330b4b51101dcfa51ed07edfe55800e4ce7902fff4268abf9bf2301",
+    "SO101-004.dxf": "27b31dd49457e9d1249cd72a41709c46e1682a2f29cd79ba696bfa6e480993bb",
+    "SO101-004.pdf": "e907db112df760812829022ad493bfd4a7204f6b3010a97504020e61dba34265",
+    "SO101-004.step": "a0b6553380e4cd2a8f170022675c67dbc2be10fb44f9937bbe8d61579f17d035",
+    "dwg.json": "6c5d2fd4884816bb5565749a4a7d0ff0f4a6cee8800402a7b3efec5e394dfceb",
+    "freecad.json": "b6b9b2e06ed5daa69e435e342481521db95dd4c288f09136e354817747ab6974"
+  },
+  "plot": {
+    "svg_sha256": [
+      "a66492599cc553fc2e18b385c8c0b3eea5f60340b91caa43ba7e1198382e557b"
+    ],
+    "dwg_sha256": "ce0952054330b4b51101dcfa51ed07edfe55800e4ce7902fff4268abf9bf2301",
+    "dxf_sha256": "27b31dd49457e9d1249cd72a41709c46e1682a2f29cd79ba696bfa6e480993bb",
+    "dxf": [
+      {
+        "page": 1,
+        "svg_elements": 680,
+        "mapped": 680,
+        "cad": {
+          "LWPOLYLINE": 88,
+          "fill_lines": 0,
+          "TEXT": 155,
+          "LINE": 367,
+          "SOLID": 44,
+          "CIRCLE": 10,
+          "ARC": 16
+        },
+        "quadrilaterals": 19,
+        "max_point_error_mm": 0.0006961459190418622,
+        "max_chord_error_mm": 0.00840261496066752,
+        "dimension_blocks": 13
+      }
+    ],
+    "dwg": [
+      {
+        "page": 1,
+        "svg_elements": 680,
+        "mapped": 680,
+        "cad": {
+          "LWPOLYLINE": 88,
+          "fill_lines": 0,
+          "TEXT": 155,
+          "LINE": 367,
+          "SOLID": 44,
+          "CIRCLE": 10,
+          "ARC": 16
+        },
+        "quadrilaterals": 19,
+        "max_point_error_mm": 0.0006961459190418622,
+        "max_chord_error_mm": 0.008402614960663968,
+        "dimension_blocks": 13
+      }
+    ]
+  }
+}

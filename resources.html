@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>资源中心 · Mechanical Product Studio</title>
+<meta name="description" content="Mechanical Product Studio 是面向机械臂及配件的项目级 Codex Skill。了解选品、建模、拆装、出图与独立评审，体验 SO-101 并下载图册与模型。">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css"><script src="site/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img src="site/mark.svg" alt="" width="36" height="36">Mechanical Product Studio</a>
+<nav aria-label="主导航"><a href="index.html">技能原理</a><a href="studio.html">SO-101 专题</a><a aria-current="page" href="resources.html">资源中心</a></nav>
+<a class="git" href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a>
+</div></header>
+<main>
+<div class="wrap block sub">
+<div class="kicker">RESOURCES　 /　 资源中心</div><h1>从这里开始使用 Skill</h1>
+<div class="start">
+<ol><li><h3>获取项目</h3><p>从 <a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub 仓库 ↗</a> 克隆或下载项目，保留隐藏目录 <code>.agents/</code>。用 Codex 打开可信的项目根目录。</p></li>
+<li><h3>准备名录与工具</h3><p>提供 Excel、CSV、文字名录或已有 CAD。整理 PDF 时保留型号、版本和页码。使用 Python 3.12，按格式准备 FreeCAD、浏览器和 FFmpeg 等依赖。</p></li>
+<li><h3>发出样件请求</h3><p>将示例指令和资料一起交给 Codex，核对推荐表，选定总成和交付项。制作在本地进行。</p></li></ol>
+<div class="prompt"><div><span>CODEX　 /　 示例指令</span><button id="copy">复制指令</button></div>
+<code id="request">$mechanical-product-studio 请先读我提供的名录和模型，推荐值得做的机械臂及配件，列出该建模、做动画和出图的零件。<br><br>等我勾选交付项后，先做一套完整的功能总成，附独立评审记录。等我看过样件并明确批准后再制作整批。</code></div></div>
+<div class="refs"><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/tree/main/.agents/skills/mechanical-product-studio">Skill 源文件 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/run.md">环境与运行 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/production.md">制作要求 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/review.md">评审规则 ↗</a><a href="site/workflow.svg" download>五步流程图 SVG ↓</a></div>
+<p class="hint">内置 DWG 转换工具面向 Apple Silicon Mac，其他平台需要另行验证。复杂运动和精细工程图需要项目专门建模、编排与校核。</p></div>
+<section class="band" id="downloads"><div class="wrap block">
+
+<div class="kicker">SO-101　 /　 DOWNLOADS</div><h2>图集与模型</h2>
+<p>R1 全臂图册用于学习装配。核对固定爪、外挂板和末端装配时，请使用 I1 工业版。全部资料仅供数字评审，未完成实物验证。</p>
+<div class="shelf">
+<div><h3>图集与手册</h3>
+<a href="examples/so101/results/industrial/SO101-工业图册-I1.pdf">I1 末端工业图册<span>21 页 A3　PDF ↗</span></a>
+<a href="examples/so101/results/industrial/离线看图.html">五套工业图与单件模型<span>DWG / DXF / FCStd ↗</span></a>
+<a href="examples/so101/results/arm/SO101-工程图册.pdf">R1 全臂教学图册<span>96 页 A2　PDF ↗</span></a>
+<a href="examples/so101/results/arm/manual/装配与读图指南.pdf">装配与读图指南<span>40 页 A4　PDF ↗</span></a>
+<a href="examples/so101/results/arm/SO101-装拆与联动.mp4" download>装拆与联动短片<span>MP4 ↓</span></a>
+</div>
+<div><h3>模型下载 <small>ZIP</small></h3>
+<a href="examples/so101/results/models/leader.zip" download>主臂总装<span>STEP · 14 MB ↓</span></a>
+<a href="examples/so101/results/models/follower.zip" download>从臂总装<span>STEP · 14 MB ↓</span></a>
+<a href="examples/so101/results/models/trial.zip" download>A、B 试装板与试片<span>STEP · 66 KB ↓</span></a>
+<a href="examples/so101/results/models/fit.zip" download>从臂带板试装总成 A / B<span>STEP · 28 MB ↓</span></a>
+<a href="examples/so101/results/models/urdf.zip" download>四套运动描述与配套网格<span>URDF · 7.3 MB ↓</span></a>
+</div></div>
+
+<div class="next"><a href="studio.html">回到交互专题　→</a><a href="examples/so101/process/index.html">阅读图文攻略　→</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><b>Mechanical Product Studio</b><div><a href="examples/so101/process/index.html">制作攻略</a><a href="NOTICE.md">许可与来源</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></div></footer>
+</body></html>

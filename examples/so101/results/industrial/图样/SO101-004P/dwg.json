@@ -1,0 +1,1566 @@
+{
+  "status": "PASS",
+  "version": "AC1032",
+  "units": "mm",
+  "stage": "complete",
+  "software": {
+    "writer": "ACadSharp 3.8.67 + DIMATFIT fix",
+    "readers": [
+      "ACadSharp 3.8.67 + DIMATFIT fix",
+      "LibreDWG 0.15"
+    ],
+    "dxf": "ezdxf 1.4.5",
+    "autocad_tested": false
+  },
+  "input": {
+    "file": "SO101-004P.dxf",
+    "sha256": "4c045275bbd0bbf92bed0f9dc31972c31ea5daa50f62b566c5f463bf242395b2",
+    "bytes": 206916,
+    "audit": {
+      "errors": 0,
+      "fixes": 0
+    },
+    "extents_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        420.0,
+        297.0,
+        0.0
+      ]
+    ],
+    "model_extents_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        420.0,
+        297.0,
+        0.0
+      ]
+    ],
+    "layer_properties": {
+      "0": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": -3,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "Defpoints": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": -3,
+        "plot": 0,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "OBJECT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 40,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "SECTION": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 50,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "FINE": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 20,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "TANGENT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 15,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "HIDDEN": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 18,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "SO_HIDDEN"
+      },
+      "CENTER": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 18,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "SO_CENTER"
+      },
+      "DIM": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 20,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "CUT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 40,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "SO_CUT"
+      },
+      "HATCH": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 15,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "DATUM": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 30,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "FRAME": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 60,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "RULE": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 15,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "HEAD": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 35,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "TEXT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 25,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "AUX": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 20,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "TRACE": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 15,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "SO_TRACE"
+      },
+      "THREAD": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 18,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "LIMIT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 25,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "SYMBOL": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 30,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      }
+    },
+    "linetype_patterns": {
+      "BYBLOCK": [],
+      "BYLAYER": [],
+      "CONTINUOUS": [],
+      "CENTER": [
+        3.175,
+        -0.635,
+        0.635,
+        -0.635
+      ],
+      "CENTERX2": [
+        6.35,
+        -0.635,
+        1.27,
+        -0.635
+      ],
+      "CENTER2": [
+        1.587,
+        -0.318,
+        0.318,
+        -0.318
+      ],
+      "DASHED": [
+        1.27,
+        -0.254
+      ],
+      "DASHEDX2": [
+        2.54,
+        -0.508
+      ],
+      "DASHED2": [
+        0.635,
+        -0.127
+      ],
+      "PHANTOM": [
+        3.175,
+        -0.635,
+        0.635,
+        -0.635,
+        0.635,
+        -0.635
+      ],
+      "PHANTOMX2": [
+        6.35,
+        -0.635,
+        1.27,
+        -0.635,
+        1.27,
+        -0.635
+      ],
+      "PHANTOM2": [
+        1.587,
+        -0.318,
+        0.318,
+        -0.318,
+        0.318,
+        -0.318
+      ],
+      "DASHDOT": [
+        2.54,
+        -0.508,
+        0.0,
+        -0.508
+      ],
+      "DASHDOTX2": [
+        5.08,
+        -0.508,
+        0.0,
+        -0.508
+      ],
+      "DASHDOT2": [
+        1.27,
+        -0.254,
+        0.0,
+        -0.254
+      ],
+      "DOT": [
+        0.0,
+        -0.508
+      ],
+      "DOTX2": [
+        0.0,
+        -1.016
+      ],
+      "DOT2": [
+        0.0,
+        -0.254
+      ],
+      "DIVIDE": [
+        2.54,
+        -0.508,
+        0.0,
+        -0.508,
+        0.0,
+        -0.508
+      ],
+      "DIVIDEX2": [
+        5.08,
+        -0.508,
+        0.0,
+        -0.508,
+        0.0,
+        -0.508
+      ],
+      "DIVIDE2": [
+        1.27,
+        -0.254,
+        0.0,
+        -0.254,
+        0.0,
+        -0.254
+      ],
+      "SO_HIDDEN": [
+        2.3,
+        -1.1
+      ],
+      "SO_CENTER": [
+        8.0,
+        -1.1,
+        1.1,
+        -1.1
+      ],
+      "SO_CUT": [
+        9.0,
+        -1.8,
+        1.5,
+        -1.8
+      ],
+      "SO_TRACE": [
+        1.5,
+        -0.95
+      ]
+    },
+    "entity_count": 605,
+    "entity_counts": {
+      "LWPOLYLINE": 80,
+      "TEXT": 141,
+      "LINE": 327,
+      "SOLID": 18,
+      "CIRCLE": 10,
+      "ARC": 16,
+      "DIMENSION": 13
+    },
+    "layers": [
+      "0",
+      "AUX",
+      "CENTER",
+      "CUT",
+      "DATUM",
+      "DIM",
+      "Defpoints",
+      "FINE",
+      "FRAME",
+      "HATCH",
+      "HEAD",
+      "HIDDEN",
+      "LIMIT",
+      "OBJECT",
+      "RULE",
+      "SECTION",
+      "SYMBOL",
+      "TANGENT",
+      "TEXT",
+      "THREAD",
+      "TRACE"
+    ],
+    "layer_counts": {
+      "FRAME": 2,
+      "TEXT": 107,
+      "FINE": 22,
+      "HEAD": 21,
+      "DATUM": 84,
+      "RULE": 11,
+      "CENTER": 15,
+      "SYMBOL": 14,
+      "OBJECT": 125,
+      "HIDDEN": 9,
+      "SECTION": 37,
+      "CUT": 4,
+      "DIM": 32,
+      "LIMIT": 2,
+      "HATCH": 118,
+      "TRACE": 2
+    },
+    "text_count": 141,
+    "texts": [
+      "1",
+      "1",
+      "2",
+      "2",
+      "3",
+      "3",
+      "4",
+      "4",
+      "5",
+      "5",
+      "6",
+      "6",
+      "A",
+      "A",
+      "B",
+      "B",
+      "C",
+      "C",
+      "D",
+      "D",
+      "图纸号",
+      "DWG NO.",
+      "SO101-004P / 01",
+      "外形、安装孔与承压面    /    PROFILE AND FASTENER SEATS",
+      "版 REV",
+      "区 ZONE",
+      "变更内容   /   CHANGE",
+      "日期 DATE",
+      "I1",
+      "全图  ALL",
+      "孔组改版  /  TRIAL P",
+      "2026-12-20",
+      "SO–101",
+      "工业样图    /    工艺评审与首件准备",
+      "PROCESS REVIEW    /    NO PRODUCTION RELEASE",
+      "A3    /    mm",
+      "零件名称",
+      "ITEM",
+      "材料 · 工艺",
+      "MATERIAL",
+      "零件号",
+      "PART NO.",
+      "外挂试装板 A  ·  改进型",
+      "Adapter plate A  /  Variant P",
+      "6061-T6  /  CNC",
+      "SO101-004P",
+      "质量 g   MASS",
+      "4.32",
+      "比例   SCALE",
+      "5:1",
+      "页次   SHEET",
+      "01  /  01",
+      "版次 REV    I1",
+      "第一角   /   1st",
+      "关键特性  KEY     (   ) 参考  REF     禁止量图  DO NOT SCALE",
+      "未注线性与角度   GB/T 1804-2000 m",
+      "形位标注   GB/T 1182-2018",
+      "右视  RIGHT",
+      "C",
+      "B",
+      "0.05",
+      "A",
+      "0.05",
+      "A",
+      "B",
+      "D",
+      "D",
+      "8× R1.60 ±0.10",
+      "02",
+      "2× Ø3.50",
+      "+0.05",
+      "0",
+      "Ø0.03",
+      "A",
+      "B",
+      "C",
+      "2× 光孔   /   NO TAP",
+      "两段中面偏距 ≤0.05",
+      "PAD CENTRE OFFSET ≤0.05",
+      "D–D    5:1",
+      "A",
+      "0.05",
+      "01",
+      "0.08",
+      "A",
+      "Ra 6.3",
+      "Ra 3.2",
+      "E",
+      "F",
+      "03",
+      "2× Ø5.60",
+      "+0.05",
+      "0",
+      "Ø0.03",
+      "A",
+      "B",
+      "C",
+      "T1 / T2  圆角前理论交点  THEORETICAL CORNERS",
+      "B 仅取下颈直边  /  LOWER NECK ONLY",
+      "台阶底面见 F  /  SEAT DETAIL F",
+      "两孔同制",
+      "2 PLACES",
+      "平底沉孔",
+      "FLAT BOTTOM",
+      "轴测  ISO    NTS",
+      "0.35 ±0.05 × 45° ±1°",
+      "正面   +Z",
+      "E    20:1",
+      "仅上侧外缘",
+      "TOP OUTER EDGE",
+      "0.05",
+      "A",
+      "F   承压台阶  /  SEAT    10:1",
+      "首件检验   /   FIRST ARTICLE      20 °C    ·    去毛刺后检验  AFTER DEBURRING",
+      "特性 ID",
+      "检查项目  /  ITEM",
+      "判定值  mm   /   LIMITS",
+      "检验方法  /  METHOD",
+      "01",
+      "贴合面与厚度  Seat",
+      "A 平面度 0.05    t  3.95–4.05",
+      "三坐标扫面  /  CMM scan",
+      "02",
+      "2× 通孔  Through",
+      "Ø3.50–3.55     位置度 Ø0.03",
+      "针规、三坐标  /  Pins + CMM",
+      "03",
+      "2× 沉孔  Counterbore",
+      "Ø5.60–5.65     深 2.22–2.28",
+      "位置度 Ø0.03    台阶对 A 平行度 0.05",
+      "三坐标测两轴及底面  /  CMM",
+      "REF",
+      "双孔中心距  Pitch",
+      "(8.10)   两孔 FCF 控制  /  BY POSITION",
+      "影像复核  /  Optical cross-check",
+      "技术要求  /  TECHNICAL NOTES    ·    质量按 2.70 g/cm³ 估算",
+      "1. 两孔一次装夹。分别检查通孔及沉孔轴线。  MACHINE BOTH IN ONE SETUP.",
+      "2. 其余机加工面 Ra 6.3 μm。A 面裸铝，无凸刺、磕伤。  BARE / BURR FREE.",
+      "3. 不得在贴合面刻码。包装标图号、版次和批次。  LABEL BAG WITH LOT.",
+      "4. 改进样件，按 A04P 复核 J6 余隙与承压。 CHECK J6 AND BEARING AREA.",
+      "5. 非功能外缘直线度 0.15。方框为理论正确尺寸。  BOXED = BASIC."
+    ],
+    "dimension_count": 13,
+    "dimensions": [
+      {
+        "handle": "2F3",
+        "block": "*D1",
+        "style": "I1_5_2_366",
+        "text": "☆01 <> ±0.05",
+        "display": [
+          "01",
+          "4.00 ±0.05"
+        ],
+        "measured_mm": 20.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 4.0
+      },
+      {
+        "handle": "30A",
+        "block": "*D2",
+        "style": "I1_5_2_366",
+        "text": "<> ±0.10",
+        "display": [
+          "34.00 ±0.10"
+        ],
+        "measured_mm": 170.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 34.0
+      },
+      {
+        "handle": "31F",
+        "block": "*D3",
+        "style": "I1_5_2_366",
+        "text": "T1 <> ±0.10",
+        "display": [
+          "T1 25.00 ±0.10"
+        ],
+        "measured_mm": 125.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 25.0
+      },
+      {
+        "handle": "334",
+        "block": "*D4",
+        "style": "I1_5_2_366",
+        "text": "T2 <> ±0.10",
+        "display": [
+          "T2 21.00 ±0.10"
+        ],
+        "measured_mm": 105.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 21.0
+      },
+      {
+        "handle": "349",
+        "block": "*D5",
+        "style": "I1_5_2_366",
+        "text": "<> ±0.10",
+        "display": [
+          "17.00 ±0.10"
+        ],
+        "measured_mm": 85.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 17.0
+      },
+      {
+        "handle": "35E",
+        "block": "*D6",
+        "style": "I1_5_2_366",
+        "text": "<> ±0.08",
+        "display": [
+          "11.00 ±0.08"
+        ],
+        "measured_mm": 55.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 11.0
+      },
+      {
+        "handle": "373",
+        "block": "*D7",
+        "style": "I1_5_2_366",
+        "text": "<>",
+        "display": [
+          "5.50"
+        ],
+        "measured_mm": 27.5,
+        "dimlfac": 0.2,
+        "scaled_mm": 5.5
+      },
+      {
+        "handle": "389",
+        "block": "*D8",
+        "style": "I1_5_2_366",
+        "text": "<>",
+        "display": [
+          "8.10"
+        ],
+        "measured_mm": 40.5,
+        "dimlfac": 0.2,
+        "scaled_mm": 8.1
+      },
+      {
+        "handle": "39F",
+        "block": "*D9",
+        "style": "I1_5_2_366",
+        "text": "<>",
+        "display": [
+          "4.95"
+        ],
+        "measured_mm": 24.75,
+        "dimlfac": 0.2,
+        "scaled_mm": 4.95
+      },
+      {
+        "handle": "3B6",
+        "block": "*D10",
+        "style": "I1_10_2_366",
+        "text": "(Ø<>)",
+        "display": [
+          "(Ø5.60)"
+        ],
+        "measured_mm": 56.0,
+        "dimlfac": 0.1,
+        "scaled_mm": 5.6000000000000005
+      },
+      {
+        "handle": "3CB",
+        "block": "*D11",
+        "style": "I1_10_2_366",
+        "text": "(Ø<>)",
+        "display": [
+          "(Ø3.50)"
+        ],
+        "measured_mm": 35.0,
+        "dimlfac": 0.1,
+        "scaled_mm": 3.5
+      },
+      {
+        "handle": "3E0",
+        "block": "*D12",
+        "style": "I1_10_2_366",
+        "text": "<> ±0.03",
+        "display": [
+          "2.25 ±0.03"
+        ],
+        "measured_mm": 22.5,
+        "dimlfac": 0.1,
+        "scaled_mm": 2.25
+      },
+      {
+        "handle": "3F5",
+        "block": "*D13",
+        "style": "I1_10_2_366",
+        "text": "(<>)",
+        "display": [
+          "(1.75)"
+        ],
+        "measured_mm": 17.500000000000014,
+        "dimlfac": 0.1,
+        "scaled_mm": 1.7500000000000016
+      }
+    ],
+    "blocks": {
+      "*Paper_Space": 0,
+      "_ARCHTICK": 1,
+      "_CLOSEDFILLED": 1,
+      "_CLOSEDBLANK": 1,
+      "*D1": 8,
+      "*D2": 6,
+      "*D3": 6,
+      "*D4": 6,
+      "*D5": 6,
+      "*D6": 6,
+      "*D7": 7,
+      "*D8": 7,
+      "*D9": 7,
+      "*D10": 6,
+      "*D11": 6,
+      "*D12": 6,
+      "*D13": 6
+    },
+    "fonts": {
+      "Standard": "txt",
+      "OpenSans-Light": "OpenSans-Light.ttf",
+      "OpenSans-Light-Italic": "OpenSans-LightItalic.ttf",
+      "OpenSans": "OpenSans-Regular.ttf",
+      "OpenSans-Italic": "OpenSans-Italic.ttf",
+      "OpenSans-SemiBold": "OpenSans-SemiBold.ttf",
+      "OpenSans-SemiBoldItalic": "OpenSans-SemiBoldItalic.ttf",
+      "OpenSans-Bold": "OpenSans-Bold.ttf",
+      "OpenSans-BoldItalic": "OpenSans-BoldItalic.ttf",
+      "OpenSans-ExtraBold": "OpenSans-ExtraBold.ttf",
+      "OpenSans-ExtraBoldItalic": "OpenSans-ExtraBoldItalic.ttf",
+      "OpenSansCondensed-Bold": "OpenSansCondensed-Bold.ttf",
+      "OpenSansCondensed-Light": "OpenSansCondensed-Light.ttf",
+      "OpenSansCondensed-Italic": "OpenSansCondensed-LightItalic.ttf",
+      "LiberationSans": "LiberationSans-Regular.ttf",
+      "LiberationSans-Bold": "LiberationSans-Bold.ttf",
+      "LiberationSans-BoldItalic": "LiberationSans-BoldItalic.ttf",
+      "LiberationSans-Italic": "LiberationSans-Italic.ttf",
+      "LiberationSerif": "LiberationSerif-Regular.ttf",
+      "LiberationSerif-Bold": "LiberationSerif-Bold.ttf",
+      "LiberationSerif-BoldItalic": "LiberationSerif-BoldItalic.ttf",
+      "LiberationSerif-Italic": "LiberationSerif-Italic.ttf",
+      "LiberationMono": "LiberationMono-Regular.ttf",
+      "LiberationMono-Bold": "LiberationMono-Bold.ttf",
+      "LiberationMono-BoldItalic": "LiberationMono-BoldItalic.ttf",
+      "LiberationMono-Italic": "LiberationMono-Italic.ttf",
+      "SO101": "Arial Unicode.ttf"
+    }
+  },
+  "acadsharp_readback": {
+    "version": "AC1032",
+    "entity_counts": {
+      "LWPOLYLINE": 80,
+      "TEXT": 141,
+      "LINE": 327,
+      "SOLID": 18,
+      "CIRCLE": 10,
+      "ARC": 16,
+      "DIMENSION": 13
+    },
+    "layers": [
+      "0",
+      "AUX",
+      "CENTER",
+      "CUT",
+      "DATUM",
+      "DIM",
+      "Defpoints",
+      "FINE",
+      "FRAME",
+      "HATCH",
+      "HEAD",
+      "HIDDEN",
+      "LIMIT",
+      "OBJECT",
+      "RULE",
+      "SECTION",
+      "SYMBOL",
+      "TANGENT",
+      "TEXT",
+      "THREAD",
+      "TRACE"
+    ],
+    "dimension_count": 13,
+    "dimensions_mm": [
+      20,
+      170,
+      125,
+      105,
+      85,
+      55,
+      27.5,
+      40.5,
+      24.75,
+      56,
+      35,
+      22.5,
+      17.5
+    ],
+    "text_count": 141
+  },
+  "libredwg": "SUCCESS",
+  "dwg_dimension_styles": {
+    "I1_10_2_366": {
+      "DIMLFAC": 0.1,
+      "DIMDEC": 2,
+      "DIMZIN": 0,
+      "DIMATFIT": 1
+    },
+    "I1_5_2_366": {
+      "DIMLFAC": 0.2,
+      "DIMDEC": 2,
+      "DIMZIN": 0,
+      "DIMATFIT": 1
+    }
+  },
+  "output": {
+    "file": "SO101-004P.dwg",
+    "sha256": "5db4094320d2c801ba1e0b3c593eee53091f72bcde02ea01fce4ae2d0fafe6cc",
+    "bytes": 48768,
+    "audit": {
+      "errors": 0,
+      "fixes": 0
+    },
+    "extents_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        420.0,
+        297.0,
+        0.0
+      ]
+    ],
+    "model_extents_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        420.0,
+        297.0,
+        0.0
+      ]
+    ],
+    "layer_properties": {
+      "0": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": -3,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "Defpoints": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": -3,
+        "plot": 0,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "OBJECT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 40,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "SECTION": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 50,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "FINE": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 20,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "TANGENT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 15,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "HIDDEN": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 18,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "SO_HIDDEN"
+      },
+      "CENTER": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 18,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "SO_CENTER"
+      },
+      "DIM": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 20,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "CUT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 40,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "SO_CUT"
+      },
+      "HATCH": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 15,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "DATUM": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 30,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "FRAME": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 60,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "RULE": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 15,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "HEAD": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 35,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "TEXT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 25,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "AUX": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 20,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "TRACE": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 15,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "SO_TRACE"
+      },
+      "THREAD": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 18,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "LIMIT": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 25,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      },
+      "SYMBOL": {
+        "color": 7,
+        "true_color": null,
+        "lineweight": 30,
+        "plot": 1,
+        "flags": 0,
+        "linetype": "CONTINUOUS"
+      }
+    },
+    "linetype_patterns": {
+      "BYBLOCK": [],
+      "BYLAYER": [],
+      "CONTINUOUS": [],
+      "CENTER": [
+        3.175,
+        -0.635,
+        0.635,
+        -0.635
+      ],
+      "CENTERX2": [
+        6.35,
+        -0.635,
+        1.27,
+        -0.635
+      ],
+      "CENTER2": [
+        1.587,
+        -0.318,
+        0.318,
+        -0.318
+      ],
+      "DASHED": [
+        1.27,
+        -0.254
+      ],
+      "DASHEDX2": [
+        2.54,
+        -0.508
+      ],
+      "DASHED2": [
+        0.635,
+        -0.127
+      ],
+      "PHANTOM": [
+        3.175,
+        -0.635,
+        0.635,
+        -0.635,
+        0.635,
+        -0.635
+      ],
+      "PHANTOMX2": [
+        6.35,
+        -0.635,
+        1.27,
+        -0.635,
+        1.27,
+        -0.635
+      ],
+      "PHANTOM2": [
+        1.587,
+        -0.318,
+        0.318,
+        -0.318,
+        0.318,
+        -0.318
+      ],
+      "DASHDOT": [
+        2.54,
+        -0.508,
+        0.0,
+        -0.508
+      ],
+      "DASHDOTX2": [
+        5.08,
+        -0.508,
+        0.0,
+        -0.508
+      ],
+      "DASHDOT2": [
+        1.27,
+        -0.254,
+        0.0,
+        -0.254
+      ],
+      "DOT": [
+        0.0,
+        -0.508
+      ],
+      "DOTX2": [
+        0.0,
+        -1.016
+      ],
+      "DOT2": [
+        0.0,
+        -0.254
+      ],
+      "DIVIDE": [
+        2.54,
+        -0.508,
+        0.0,
+        -0.508,
+        0.0,
+        -0.508
+      ],
+      "DIVIDEX2": [
+        5.08,
+        -0.508,
+        0.0,
+        -0.508,
+        0.0,
+        -0.508
+      ],
+      "DIVIDE2": [
+        1.27,
+        -0.254,
+        0.0,
+        -0.254,
+        0.0,
+        -0.254
+      ],
+      "SO_HIDDEN": [
+        2.3,
+        -1.1
+      ],
+      "SO_CENTER": [
+        8.0,
+        -1.1,
+        1.1,
+        -1.1
+      ],
+      "SO_CUT": [
+        9.0,
+        -1.8,
+        1.5,
+        -1.8
+      ],
+      "SO_TRACE": [
+        1.5,
+        -0.95
+      ]
+    },
+    "entity_count": 605,
+    "entity_counts": {
+      "LWPOLYLINE": 80,
+      "TEXT": 141,
+      "LINE": 327,
+      "SOLID": 18,
+      "CIRCLE": 10,
+      "ARC": 16,
+      "DIMENSION": 13
+    },
+    "layers": [
+      "0",
+      "AUX",
+      "CENTER",
+      "CUT",
+      "DATUM",
+      "DIM",
+      "Defpoints",
+      "FINE",
+      "FRAME",
+      "HATCH",
+      "HEAD",
+      "HIDDEN",
+      "LIMIT",
+      "OBJECT",
+      "RULE",
+      "SECTION",
+      "SYMBOL",
+      "TANGENT",
+      "TEXT",
+      "THREAD",
+      "TRACE"
+    ],
+    "layer_counts": {
+      "FRAME": 2,
+      "TEXT": 107,
+      "FINE": 22,
+      "HEAD": 21,
+      "DATUM": 84,
+      "RULE": 11,
+      "CENTER": 15,
+      "SYMBOL": 14,
+      "OBJECT": 125,
+      "HIDDEN": 9,
+      "SECTION": 37,
+      "CUT": 4,
+      "DIM": 32,
+      "LIMIT": 2,
+      "HATCH": 118,
+      "TRACE": 2
+    },
+    "text_count": 141,
+    "texts": [
+      "1",
+      "1",
+      "2",
+      "2",
+      "3",
+      "3",
+      "4",
+      "4",
+      "5",
+      "5",
+      "6",
+      "6",
+      "A",
+      "A",
+      "B",
+      "B",
+      "C",
+      "C",
+      "D",
+      "D",
+      "图纸号",
+      "DWG NO.",
+      "SO101-004P / 01",
+      "外形、安装孔与承压面    /    PROFILE AND FASTENER SEATS",
+      "版 REV",
+      "区 ZONE",
+      "变更内容   /   CHANGE",
+      "日期 DATE",
+      "I1",
+      "全图  ALL",
+      "孔组改版  /  TRIAL P",
+      "2026-12-20",
+      "SO–101",
+      "工业样图    /    工艺评审与首件准备",
+      "PROCESS REVIEW    /    NO PRODUCTION RELEASE",
+      "A3    /    mm",
+      "零件名称",
+      "ITEM",
+      "材料 · 工艺",
+      "MATERIAL",
+      "零件号",
+      "PART NO.",
+      "外挂试装板 A  ·  改进型",
+      "Adapter plate A  /  Variant P",
+      "6061-T6  /  CNC",
+      "SO101-004P",
+      "质量 g   MASS",
+      "4.32",
+      "比例   SCALE",
+      "5:1",
+      "页次   SHEET",
+      "01  /  01",
+      "版次 REV    I1",
+      "第一角   /   1st",
+      "关键特性  KEY     (   ) 参考  REF     禁止量图  DO NOT SCALE",
+      "未注线性与角度   GB/T 1804-2000 m",
+      "形位标注   GB/T 1182-2018",
+      "右视  RIGHT",
+      "C",
+      "B",
+      "0.05",
+      "A",
+      "0.05",
+      "A",
+      "B",
+      "D",
+      "D",
+      "8× R1.60 ±0.10",
+      "02",
+      "2× Ø3.50",
+      "+0.05",
+      "0",
+      "Ø0.03",
+      "A",
+      "B",
+      "C",
+      "2× 光孔   /   NO TAP",
+      "两段中面偏距 ≤0.05",
+      "PAD CENTRE OFFSET ≤0.05",
+      "D–D    5:1",
+      "A",
+      "0.05",
+      "01",
+      "0.08",
+      "A",
+      "Ra 6.3",
+      "Ra 3.2",
+      "E",
+      "F",
+      "03",
+      "2× Ø5.60",
+      "+0.05",
+      "0",
+      "Ø0.03",
+      "A",
+      "B",
+      "C",
+      "T1 / T2  圆角前理论交点  THEORETICAL CORNERS",
+      "B 仅取下颈直边  /  LOWER NECK ONLY",
+      "台阶底面见 F  /  SEAT DETAIL F",
+      "两孔同制",
+      "2 PLACES",
+      "平底沉孔",
+      "FLAT BOTTOM",
+      "轴测  ISO    NTS",
+      "0.35 ±0.05 × 45° ±1°",
+      "正面   +Z",
+      "E    20:1",
+      "仅上侧外缘",
+      "TOP OUTER EDGE",
+      "0.05",
+      "A",
+      "F   承压台阶  /  SEAT    10:1",
+      "首件检验   /   FIRST ARTICLE      20 °C    ·    去毛刺后检验  AFTER DEBURRING",
+      "特性 ID",
+      "检查项目  /  ITEM",
+      "判定值  mm   /   LIMITS",
+      "检验方法  /  METHOD",
+      "01",
+      "贴合面与厚度  Seat",
+      "A 平面度 0.05    t  3.95–4.05",
+      "三坐标扫面  /  CMM scan",
+      "02",
+      "2× 通孔  Through",
+      "Ø3.50–3.55     位置度 Ø0.03",
+      "针规、三坐标  /  Pins + CMM",
+      "03",
+      "2× 沉孔  Counterbore",
+      "Ø5.60–5.65     深 2.22–2.28",
+      "位置度 Ø0.03    台阶对 A 平行度 0.05",
+      "三坐标测两轴及底面  /  CMM",
+      "REF",
+      "双孔中心距  Pitch",
+      "(8.10)   两孔 FCF 控制  /  BY POSITION",
+      "影像复核  /  Optical cross-check",
+      "技术要求  /  TECHNICAL NOTES    ·    质量按 2.70 g/cm³ 估算",
+      "1. 两孔一次装夹。分别检查通孔及沉孔轴线。  MACHINE BOTH IN ONE SETUP.",
+      "2. 其余机加工面 Ra 6.3 μm。A 面裸铝，无凸刺、磕伤。  BARE / BURR FREE.",
+      "3. 不得在贴合面刻码。包装标图号、版次和批次。  LABEL BAG WITH LOT.",
+      "4. 改进样件，按 A04P 复核 J6 余隙与承压。 CHECK J6 AND BEARING AREA.",
+      "5. 非功能外缘直线度 0.15。方框为理论正确尺寸。  BOXED = BASIC."
+    ],
+    "dimension_count": 13,
+    "dimensions": [
+      {
+        "handle": "2F3",
+        "block": "*D1",
+        "style": "I1_5_2_366",
+        "text": "☆01 <> ±0.05",
+        "display": [
+          "01",
+          "4.00 ±0.05"
+        ],
+        "measured_mm": 20.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 4.0
+      },
+      {
+        "handle": "30A",
+        "block": "*D2",
+        "style": "I1_5_2_366",
+        "text": "<> ±0.10",
+        "display": [
+          "34.00 ±0.10"
+        ],
+        "measured_mm": 170.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 34.0
+      },
+      {
+        "handle": "31F",
+        "block": "*D3",
+        "style": "I1_5_2_366",
+        "text": "T1 <> ±0.10",
+        "display": [
+          "T1 25.00 ±0.10"
+        ],
+        "measured_mm": 125.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 25.0
+      },
+      {
+        "handle": "334",
+        "block": "*D4",
+        "style": "I1_5_2_366",
+        "text": "T2 <> ±0.10",
+        "display": [
+          "T2 21.00 ±0.10"
+        ],
+        "measured_mm": 105.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 21.0
+      },
+      {
+        "handle": "349",
+        "block": "*D5",
+        "style": "I1_5_2_366",
+        "text": "<> ±0.10",
+        "display": [
+          "17.00 ±0.10"
+        ],
+        "measured_mm": 85.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 17.0
+      },
+      {
+        "handle": "35E",
+        "block": "*D6",
+        "style": "I1_5_2_366",
+        "text": "<> ±0.08",
+        "display": [
+          "11.00 ±0.08"
+        ],
+        "measured_mm": 55.0,
+        "dimlfac": 0.2,
+        "scaled_mm": 11.0
+      },
+      {
+        "handle": "373",
+        "block": "*D7",
+        "style": "I1_5_2_366",
+        "text": "<>",
+        "display": [
+          "5.50"
+        ],
+        "measured_mm": 27.5,
+        "dimlfac": 0.2,
+        "scaled_mm": 5.5
+      },
+      {
+        "handle": "389",
+        "block": "*D8",
+        "style": "I1_5_2_366",
+        "text": "<>",
+        "display": [
+          "8.10"
+        ],
+        "measured_mm": 40.5,
+        "dimlfac": 0.2,
+        "scaled_mm": 8.1
+      },
+      {
+        "handle": "39F",
+        "block": "*D9",
+        "style": "I1_5_2_366",
+        "text": "<>",
+        "display": [
+          "4.95"
+        ],
+        "measured_mm": 24.75,
+        "dimlfac": 0.2,
+        "scaled_mm": 4.95
+      },
+      {
+        "handle": "3B6",
+        "block": "*D10",
+        "style": "I1_10_2_366",
+        "text": "(Ø<>)",
+        "display": [
+          "(Ø5.60)"
+        ],
+        "measured_mm": 56.0,
+        "dimlfac": 0.1,
+        "scaled_mm": 5.6000000000000005
+      },
+      {
+        "handle": "3CB",
+        "block": "*D11",
+        "style": "I1_10_2_366",
+        "text": "(Ø<>)",
+        "display": [
+          "(Ø3.50)"
+        ],
+        "measured_mm": 35.0,
+        "dimlfac": 0.1,
+        "scaled_mm": 3.5
+      },
+      {
+        "handle": "3E0",
+        "block": "*D12",
+        "style": "I1_10_2_366",
+        "text": "<> ±0.03",
+        "display": [
+          "2.25 ±0.03"
+        ],
+        "measured_mm": 22.5,
+        "dimlfac": 0.1,
+        "scaled_mm": 2.25
+      },
+      {
+        "handle": "3F5",
+        "block": "*D13",
+        "style": "I1_10_2_366",
+        "text": "(<>)",
+        "display": [
+          "(1.75)"
+        ],
+        "measured_mm": 17.500000000000014,
+        "dimlfac": 0.1,
+        "scaled_mm": 1.7500000000000016
+      }
+    ],
+    "blocks": {
+      "*Paper_Space": 0,
+      "_ARCHTICK": 1,
+      "_CLOSEDFILLED": 1,
+      "_CLOSEDBLANK": 1,
+      "*D1": 8,
+      "*D2": 6,
+      "*D3": 6,
+      "*D4": 6,
+      "*D5": 6,
+      "*D6": 6,
+      "*D7": 7,
+      "*D8": 7,
+      "*D9": 7,
+      "*D10": 6,
+      "*D11": 6,
+      "*D12": 6,
+      "*D13": 6
+    },
+    "fonts": {
+      "Standard": "txt",
+      "OpenSans-Light": "OpenSans-Light.ttf",
+      "OpenSans-Light-Italic": "OpenSans-LightItalic.ttf",
+      "OpenSans": "OpenSans-Regular.ttf",
+      "OpenSans-Italic": "OpenSans-Italic.ttf",
+      "OpenSans-SemiBold": "OpenSans-SemiBold.ttf",
+      "OpenSans-SemiBoldItalic": "OpenSans-SemiBoldItalic.ttf",
+      "OpenSans-Bold": "OpenSans-Bold.ttf",
+      "OpenSans-BoldItalic": "OpenSans-BoldItalic.ttf",
+      "OpenSans-ExtraBold": "OpenSans-ExtraBold.ttf",
+      "OpenSans-ExtraBoldItalic": "OpenSans-ExtraBoldItalic.ttf",
+      "OpenSansCondensed-Bold": "OpenSansCondensed-Bold.ttf",
+      "OpenSansCondensed-Light": "OpenSansCondensed-Light.ttf",
+      "OpenSansCondensed-Italic": "OpenSansCondensed-LightItalic.ttf",
+      "LiberationSans": "LiberationSans-Regular.ttf",
+      "LiberationSans-Bold": "LiberationSans-Bold.ttf",
+      "LiberationSans-BoldItalic": "LiberationSans-BoldItalic.ttf",
+      "LiberationSans-Italic": "LiberationSans-Italic.ttf",
+      "LiberationSerif": "LiberationSerif-Regular.ttf",
+      "LiberationSerif-Bold": "LiberationSerif-Bold.ttf",
+      "LiberationSerif-BoldItalic": "LiberationSerif-BoldItalic.ttf",
+      "LiberationSerif-Italic": "LiberationSerif-Italic.ttf",
+      "LiberationMono": "LiberationMono-Regular.ttf",
+      "LiberationMono-Bold": "LiberationMono-Bold.ttf",
+      "LiberationMono-BoldItalic": "LiberationMono-BoldItalic.ttf",
+      "LiberationMono-Italic": "LiberationMono-Italic.ttf",
+      "SO101": "Arial Unicode.ttf"
+    }
+  },
+  "verification": {
+    "entities_checked": 691,
+    "numbers_checked": 16898,
+    "max_abs_delta": 5.684341886080802e-14,
+    "absolute_tolerance": 1e-08
+  }
+}

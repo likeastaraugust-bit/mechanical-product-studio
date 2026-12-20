@@ -1,0 +1,4 @@
+interface:
+  display_name: "机械臂拆装与工程图工作室"
+  short_description: "从机械臂及配件名录推荐样件，制作交互拆装动画与可编辑工程图"
+  default_prompt: "使用 $mechanical-product-studio 从我的机械臂名录推荐产品和零件，让我勾选交付项，先做一个功能总成样件供评审。"
