@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "offsets_at_start_mm": {
+    "I1": [
+      0,
+      21,
+      0
+    ],
+    "I1p": [
+      30,
+      21,
+      0
+    ],
+    "I2": [
+      0,
+      42,
+      0
+    ],
+    "I2p": [
+      30,
+      42,
+      0
+    ],
+    "I3": [
+      0,
+      63,
+      0
+    ],
+    "I3p": [
+      30,
+      63,
+      0
+    ],
+    "P": [
+      0,
+      0,
+      0
+    ]
+  },
+  "zero_angle_end": true,
+  "steps": [
+    {
+      "step": 1,
+      "moving": [
+        "I1",
+        "I1p",
+        "I2",
+        "I2p",
+        "I3",
+        "I3p"
+      ],
+      "shift_mm": [
+        0,
+        -21,
+        0
+      ],
+      "samples": 141,
+      "closest_pair_and_station": [
+        "P",
+        "I1",
+        61
+      ],
+      "min_sampled_separation_or_lower_bound_mm": 0.3,
+      "estimated_path_lower_bound_mm": 0.225,
+      "contacts_or_intersections": []
+    },
+    {
+      "step": 2,
+      "moving": [
+        "I1p"
+      ],
+      "shift_mm": [
+        -30,
+        0,
+        0
+      ],
+      "samples": 201,
+      "closest_pair_and_station": [
+        "P",
+        "I1p",
+        189
+      ],
+      "min_sampled_separation_or_lower_bound_mm": 0.1,
+      "estimated_path_lower_bound_mm": 0.025,
+      "contacts_or_intersections": []
+    },
+    {
+      "step": 3,
+      "moving": [
+        "I2",
+        "I2p",
+        "I3",
+        "I3p"
+      ],
+      "shift_mm": [
+        0,
+        -21,
+        0
+      ],
+      "samples": 141,
+      "closest_pair_and_station": [
+        "I1",
+        "I1p",
+        0
+      ],
+      "min_sampled_separation_or_lower_bound_mm": 0.1,
+      "estimated_path_lower_bound_mm": 0.025,
+      "contacts_or_intersections": []
+    },
+    {
+      "step": 4,
+      "moving": [
+        "I2p"
+      ],
+      "shift_mm": [
+        -30,
+        0,
+        0
+      ],
+      "samples": 201,
+      "closest_pair_and_station": [
+        "I1",
+        "I2p",
+        189
+      ],
+      "min_sampled_separation_or_lower_bound_mm": 0.1,
+      "estimated_path_lower_bound_mm": 0.025,
+      "contacts_or_intersections": []
+    },
+    {
+      "step": 5,
+      "moving": [
+        "I3",
+        "I3p"
+      ],
+      "shift_mm": [
+        0,
+        -21,
+        0
+      ],
+      "samples": 141,
+      "closest_pair_and_station": [
+        "I1",
+        "I1p",
+        0
+      ],
+      "min_sampled_separation_or_lower_bound_mm": 0.1,
+      "estimated_path_lower_bound_mm": 0.025,
+      "contacts_or_intersections": []
+    },
+    {
+      "step": 6,
+      "moving": [
+        "I3p"
+      ],
+      "shift_mm": [
+        -30,
+        0,
+        0
+      ],
+      "samples": 201,
+      "closest_pair_and_station": [
+        "I2",
+        "I3p",
+        198
+      ],
+      "min_sampled_separation_or_lower_bound_mm": 0.1,
+      "estimated_path_lower_bound_mm": 0.025,
+      "contacts_or_intersections": []
+    }
+  ],
+  "station_pitch_mm": 0.15,
+  "samples_with_shared_endpoints": 1026,
+  "distinct_stations_in_order": 1021,
+  "pairs_per_station": 21,
+  "distinct_pair_offsets": 7541,
+  "occ_distance_queries": 1067,
+  "method": "All pairs, relative translation cache, conservative AABB separation if >0.5 mm, OCC B-rep distance otherwise. Check common volume at zero distance. Subtract half station pitch from sampled minimum to bound gaps for straight translations.",
+  "limits": "Isolated P, I1..3, I1p..3p, nominal STEP only. Excludes other fingers, drive, tools, handling, tolerances, pin retention and access in a complete hand. Lower bounds are numerical estimates, not certified metrology."
+}

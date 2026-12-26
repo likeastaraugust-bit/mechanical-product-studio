@@ -1,0 +1,124 @@
+{
+  "reviewer": "dh_skill_review",
+  "maker": "主任务制作方",
+  "scope": "skill-creator 独立试用及样件的三个专项检查。无批次 snapshot，不对全套文件、生产或实机给出放行。",
+  "skill": "dexterous-hand-studio",
+  "validation": "quick_validate.py 通过。按 references/hand.md 在全新临时目录执行 hand.py 和 check_hand.py 12，均正常退出。",
+  "test_case": "只改 sample/right.json 的 I 近节轴距，39 mm 增至 41 mm。其余设计参数和姿态不变。未改原件或上传。",
+  "variant": {
+    "step": "CadQuery 读回两版总装均为 包含 33 个实体的有效总装。I1 的直径 3.2 mm 圆柱孔轴在 Y=0 和 Y=41 mm，原件为 0 和 39 mm。无名指 R1 仍用 F39，I1 对应新增 F41。两版整手 Y 向外形均为 182 mm。",
+    "unique_parts": 16,
+    "samples": 49,
+    "pairs_per_pose": 528,
+    "urdf_transforms": "matched",
+    "threshold_mm3": 0.0001,
+    "overlaps": [],
+    "pose_end_gap_mm": {
+      "zero": 136.2181,
+      "open": 121.7314,
+      "curl": 18.0864,
+      "pinch": 1.4621,
+      "point": 108.3952
+    },
+    "baseline_pinch_gap_mm": 1.0891,
+    "coverage": "零位 1 点及四条零位至目标姿态路径各 12 点，未排除连续运动中的干涉。试用时零位 fraction 字段为 1/12，但角度均为零。",
+    "web": {
+      "errors": [],
+      "bodyWidth": 900,
+      "atlas": false,
+      "links": 16
+    },
+    "held": "变体仅有 STEP 零件入口，全部可解析。图册已隐藏。需用新配置生成 PDF、DXF、所选 DWG 和图册，按 16 个图号复查链接，不能沿用原目录 15 套。"
+  },
+  "original_sha256": {
+    "index.html": "3f7b0b04a0a50e8ddbec0a86d925e32dee9b72ec777bbcffc0eb81d3bb86dfd1",
+    "demo.mp4": "82a080ea4852d565d19aad9d1838cd679c755effa9496da14ffdf077918f5b26",
+    "hand.urdf": "2446d3057fbb65345ff07b3fc31f58e094320d8c9a7f9da5c10c1c242d516cae"
+  },
+  "blockers": [],
+  "scores": {
+    "index.html": 96,
+    "demo.mp4": 95,
+    "hand.urdf": 96
+  },
+  "evidence": {
+    "index.html": {
+      "playwright_offline": {
+        "1280": {
+          "errors": [],
+          "bodyWidth": 1280,
+          "atlas": true,
+          "links": 60,
+          "canvas_clicked": "P",
+          "full": "8 / 8　·　33 件",
+          "exploded": "爆炸分解",
+          "prev": "7 / 8　·　32 件",
+          "next": "8 / 8　·　33 件",
+          "buildPause": "1 / 8　·　6 件",
+          "pinch": "拇食对指",
+          "paused": "33",
+          "reset": [
+            "自然张开",
+            "100",
+            "I1"
+          ],
+          "pdf": [
+            "F39.pdf",
+            "application/pdf"
+          ],
+          "dwg": "F39.dwg",
+          "dxf": "F39.dxf",
+          "step": [
+            "F39.step",
+            "text/plain"
+          ]
+        },
+        "390": {
+          "errors": [],
+          "bodyWidth": 390,
+          "atlas": true,
+          "links": 60,
+          "canvas_clicked": "P",
+          "full": "8 / 8　·　33 件",
+          "exploded": "爆炸分解",
+          "prev": "7 / 8　·　32 件",
+          "next": "8 / 8　·　33 件",
+          "buildPause": "1 / 8　·　6 件",
+          "pinch": "拇食对指",
+          "paused": "33",
+          "reset": [
+            "自然张开",
+            "100",
+            "I1"
+          ]
+        }
+      },
+      "atlas": "点击后加载 atlas.pdf，application/pdf。逐项选择 33 个实例，核对 132 个链接，60 个不同目标全存在。桌面和手机均可点选掌架、组装、暂停、前退、播放、复位、切换对指。",
+      "limitations": [
+        "Chrome 离线 file:// 模式虽有 download 属性仍直接显示 STEP 文本。可另存链接或从 parts 获取。手机端在浏览器模拟视口检查，未在物理手机安装运行。"
+      ],
+      "retest": "首轮 390×844 爆炸终点拇指超出画面，默认与掌面视角最右投影 X 分别为 1.101 和 1.124。制作者调整后复验，默认、掌面、轴测最右投影 X 分别为 0.877、0.895、0.807，全部入框。文件摘要与评分均对应复验版本。"
+    },
+    "demo.mp4": {
+      "decode": "FFmpeg -xerror 全部 390 帧通过。H.264，1280×840，15 fps，26 秒。",
+      "frames": [
+        0,
+        81,
+        120,
+        180,
+        195,
+        240,
+        300,
+        360,
+        389
+      ],
+      "observations": "掌架、全装、爆炸、张开、对指、握拳、指向及回零依次可辨，未发现截断。为屏幕演示，装销路径不代表实际装入。"
+    },
+    "hand.urdf": {
+      "readback": "ElementTree 独立解析原件和变体，检查根节点 P、33 个唯一 link、16 个转动和 16 个固定关节，无环且全部到达根部。与 BOM 和 kinematics.json 逐一核对父子、网格名、XYZ、RPY。全部 66 处网格引用比例 0.001，STL 文件大小与三角面计数一致。轴为局部 +X，范围 0 至 π/2。",
+      "limitations": "仅运动学，未做机器人中间件加载或动力学验证。无惯性参数，力矩及速度限值为零占位。"
+    }
+  },
+  "verdict": "PASS",
+  "note": "专项范围未发现阻断性失效。离线 STEP 的浏览器打开方式与 CAD 导入不同。"
+}

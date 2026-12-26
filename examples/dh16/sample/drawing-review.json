@@ -1,0 +1,1358 @@
+{
+  "reviewer": "Codex / dh_drawing_review",
+  "maker": "Codex / root",
+  "scope": "DH16 原创右手运动学数字样件，15 套接口参考图、零件 STEP、BOM。只评数字接口。",
+  "verdict": "PASS",
+  "blockers": [],
+  "held": [],
+  "scores": {
+    "BOM.csv": 97,
+    "parts/A33.step": 97,
+    "drawings/A33.pdf": 96,
+    "drawings/A33.dxf": 96,
+    "drawings/A33.dwg": 95,
+    "parts/AX.step": 97,
+    "drawings/AX.pdf": 96,
+    "drawings/AX.dxf": 96,
+    "drawings/AX.dwg": 95,
+    "parts/B23.step": 97,
+    "drawings/B23.pdf": 96,
+    "drawings/B23.dxf": 96,
+    "drawings/B23.dwg": 95,
+    "parts/D22.step": 97,
+    "drawings/D22.pdf": 96,
+    "drawings/D22.dxf": 96,
+    "drawings/D22.dwg": 95,
+    "parts/D23.step": 97,
+    "drawings/D23.pdf": 96,
+    "drawings/D23.dxf": 96,
+    "drawings/D23.dwg": 95,
+    "parts/D24.step": 97,
+    "drawings/D24.pdf": 96,
+    "drawings/D24.dxf": 96,
+    "drawings/D24.dwg": 95,
+    "parts/D25.step": 97,
+    "drawings/D25.pdf": 96,
+    "drawings/D25.dxf": 96,
+    "drawings/D25.dwg": 95,
+    "parts/F22.step": 97,
+    "drawings/F22.pdf": 96,
+    "drawings/F22.dxf": 96,
+    "drawings/F22.dwg": 95,
+    "parts/F25.step": 97,
+    "drawings/F25.pdf": 96,
+    "drawings/F25.dxf": 96,
+    "drawings/F25.dwg": 95,
+    "parts/F26.step": 97,
+    "drawings/F26.pdf": 96,
+    "drawings/F26.dxf": 96,
+    "drawings/F26.dwg": 95,
+    "parts/F29.step": 97,
+    "drawings/F29.pdf": 96,
+    "drawings/F29.dxf": 96,
+    "drawings/F29.dwg": 95,
+    "parts/F31.step": 97,
+    "drawings/F31.pdf": 96,
+    "drawings/F31.dxf": 96,
+    "drawings/F31.dwg": 95,
+    "parts/F39.step": 97,
+    "drawings/F39.pdf": 96,
+    "drawings/F39.dxf": 96,
+    "drawings/F39.dwg": 95,
+    "parts/F42.step": 97,
+    "drawings/F42.pdf": 96,
+    "drawings/F42.dxf": 96,
+    "drawings/F42.dwg": 95,
+    "parts/P00.step": 97,
+    "drawings/P00.pdf": 93,
+    "drawings/P00.dxf": 93,
+    "drawings/P00.dwg": 92,
+    "atlas.pdf": 93
+  },
+  "score_order": [
+    "几何",
+    "接口",
+    "定义",
+    "可读",
+    "读回",
+    "来源"
+  ],
+  "subscores": {
+    "BOM.csv": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "parts/A33.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/A33.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/A33.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/A33.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/AX.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/AX.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/AX.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/AX.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/B23.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/B23.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/B23.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/B23.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/D22.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D22.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D22.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D22.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/D23.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D23.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D23.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D23.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/D24.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D24.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D24.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D24.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/D25.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D25.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D25.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/D25.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/F22.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F22.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F22.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F22.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/F25.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F25.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F25.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F25.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/F26.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F26.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F26.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F26.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/F29.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F29.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F29.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F29.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/F31.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F31.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F31.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F31.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/F39.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F39.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F39.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F39.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/F42.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F42.pdf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F42.dxf": [
+      24,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/F42.dwg": [
+      24,
+      25,
+      14,
+      14,
+      9,
+      9
+    ],
+    "parts/P00.step": [
+      25,
+      25,
+      14,
+      14,
+      10,
+      9
+    ],
+    "drawings/P00.pdf": [
+      24,
+      25,
+      14,
+      11,
+      10,
+      9
+    ],
+    "drawings/P00.dxf": [
+      24,
+      25,
+      14,
+      11,
+      10,
+      9
+    ],
+    "drawings/P00.dwg": [
+      24,
+      25,
+      14,
+      11,
+      9,
+      9
+    ],
+    "atlas.pdf": [
+      24,
+      25,
+      14,
+      11,
+      10,
+      9
+    ]
+  },
+  "sha256": {
+    "BOM.csv": "71360139d93ea447ef7ab50bd6d2d2e5636d574d218fc9bcb5772ca5a12d2c7e",
+    "atlas.pdf": "844fe55f9b342c8e3217c26ff28bb388b43ac0d2f3150ce3a889137e64a64622",
+    "parts/A33.step": "79ae08ecd7b8abef48e9e168e3f7fea6fdd23aab3e75d6aef14313509338915c",
+    "drawings/A33.pdf": "855d82ddbd790a0cd2ae7ea51e1b84d39c3c6dad51e68a8499011de59201aad5",
+    "drawings/A33.dxf": "90d2b32f3875f8fc6e6c7a326e8de25a2e4cff26d4130014c048403303179437",
+    "drawings/A33.dwg": "0fd379f7c92347f16fa9a99fcf811873d8e3c2c00e1e96e12664defba6bea319",
+    "parts/AX.step": "d0a1c3876ad90c05c4b2172fd0d6a754ab5c47a0d3e39e32b6b2317f6dc5da08",
+    "drawings/AX.pdf": "3e9b6f7d722ef03f2330f2522644ae9493ae8832c0bb22333ef1325a99607562",
+    "drawings/AX.dxf": "4256b1bba099de5b7dffe3a2a816a4d7765e0e236bbd74784c73eba77ef0d587",
+    "drawings/AX.dwg": "6e9ac2f862ad1e36ef7dbfaa82965b0a74b37b4c134951c9709a007436e3cce3",
+    "parts/B23.step": "49657ccd2b3dea91bdec0e53f1d9e22e2049a5455b82cad709f0d87b079969b1",
+    "drawings/B23.pdf": "adf89cbdc33d8698228b99751cf68d38a40ab8227944cf79e24b8996f83d80e2",
+    "drawings/B23.dxf": "d133863e26d9d37ccf01d85829d3811ebcfc71c08a14a3085e054585ce4729fc",
+    "drawings/B23.dwg": "2ffee3ae8eae81bd97a48a17767043e7a6de00cac50b73a591995f9fb56473e5",
+    "parts/D22.step": "9eaa45362dad37fcffc7dae1a192aabcc402cd364c721835911ae26564c31b58",
+    "drawings/D22.pdf": "c9411911c337d4c4ec995485abb76e89cae11911c078f21f3b804cb30000a17c",
+    "drawings/D22.dxf": "a659c24f10a5af4becf98b15d86061983fdba3fbee109084daca075c15ae1e86",
+    "drawings/D22.dwg": "c94ad3be542dd846b457e98615802215943828cf1f458f62919062b9977c0abf",
+    "parts/D23.step": "138d494b9dd1ea82366869fe6407c54a81542d83d3a0721d36e9db125d9b1417",
+    "drawings/D23.pdf": "0536f5e79963d28dbef93e0fad55de341d53a4309611a28d0f5d03c15652ba23",
+    "drawings/D23.dxf": "eed4d2d836b56e2ba29976f5bbe3fa5e1a379ba690b37087eb2c0219ed393a90",
+    "drawings/D23.dwg": "2b8687969fec7edd3eb2db7e7c1ab06178c7b649211adbf88cc16aeed18d694d",
+    "parts/D24.step": "4a1d7b463ea25f4c7f34611f8b3117dc36d87613d3ce05429d4dabfef2cb620f",
+    "drawings/D24.pdf": "bd37facd7dd034189d95fe35ee1753493e37927bc67077ba4ff49e5a0ff516f0",
+    "drawings/D24.dxf": "19243d7527d59d8d03b03bd836847f6a4a0c114d905decad5584f086a5069bb4",
+    "drawings/D24.dwg": "4bea60638f1bc0f6bf2d5e8819251c1d4d5ab3c3ac7001fc2764aecad6eb10ca",
+    "parts/D25.step": "4e0d84e2b6479e04a701a4a30e94f3c5c0702e804c6babba80ca45c64180cd7e",
+    "drawings/D25.pdf": "904d4df786dfd5df9164270bb41e5f18aa4eebef33c17d127b599945993e7afe",
+    "drawings/D25.dxf": "349e3bfeee8c4c7d35ab85a9ec92aea82985c1fc28ad1781b12bd53589cf7d2b",
+    "drawings/D25.dwg": "6ca70e4204f497c4bb24b43667a28062b07fa1a20105c2dd2d23aaf5f16ea9f1",
+    "parts/F22.step": "b113cada28fb6ceea39300a2857da6bb1fb120e47d811397d7af0031349b020b",
+    "drawings/F22.pdf": "a72438cda5973eeeaf65292a0329db8e5d7fab284c06ce5956b797a1ebfc0864",
+    "drawings/F22.dxf": "06de70765dc10507780188272e5d4d2d0d705b616cc2910aec50b4a4b4fbf3a6",
+    "drawings/F22.dwg": "2cd61847edc075ebb486c03f1f2582e292fb859b00d20b3478f62202ad7b4c54",
+    "parts/F25.step": "6b75d5870f417230be62ca11868e56b4e432459e7f92fd3b3d228e56d31bd918",
+    "drawings/F25.pdf": "c9194b548bdbd0e5b71fd04ed60f381bc0017f889bb48e0ae52a8f3d62b6199a",
+    "drawings/F25.dxf": "c9cf026780d35cf14354f9d6fdc341c734615bdc3070b7bdf7847dc71a5c73e6",
+    "drawings/F25.dwg": "232c80273154e41058421e90fc38d648c648a1022d46fa34757707a42ec0dd71",
+    "parts/F26.step": "d946e3c8eb92001a197e330788e3fbeef08b605f634684a459c7dba3433318f5",
+    "drawings/F26.pdf": "e4120a0f3fcba3192c162560edde11bf670a4e0bb4866e1d9e423f997a26b2c1",
+    "drawings/F26.dxf": "6b29b58744d7ea13fef7c66deb00f82a6d9cbcc2c380b55a2cab3d3f8dc774aa",
+    "drawings/F26.dwg": "6475eb13eeb8b0d3ae180060963032af508ef3f5ab63bb05ab63f716641c259f",
+    "parts/F29.step": "5de42c78d3368c0f4406a4729fa4285c195d5240e1dbea17d1998837251cbeec",
+    "drawings/F29.pdf": "344a10e51d4bacc5c4d474e0e9c0f85f1d68eb1b9dfbc13527163ef494042bb6",
+    "drawings/F29.dxf": "98e0f4546779b82404d92bea7666a70269ec6603915410f4fbaf8c31add54526",
+    "drawings/F29.dwg": "3dcca11296fe0601471eadc5c37e885d205f921a79e74380b63cc36eaa97043d",
+    "parts/F31.step": "d7c35f3cdeaed2de6729ffad7e64f0e504575c4de06a7d6e5e745ae95f86c03e",
+    "drawings/F31.pdf": "2db1527d29aa27ba6884db35309af5dbfd1ecc1738d3788b58b9a1d7eb4d2241",
+    "drawings/F31.dxf": "24d907653338a145153e171b4d0b58a44e6bf2e0a9614e357802a17c6a2ccf2c",
+    "drawings/F31.dwg": "2f5e8cc779c81a30d301cb2963d046e665a3608351372e1ac8a9800cf7280de1",
+    "parts/F39.step": "b014acba6728adfb4c9856192980ba7d944543aa1d270818e11db07289478716",
+    "drawings/F39.pdf": "644fd19e7529276e6032c758299ac160695a6a5b376acdab9966d4f44b4675c1",
+    "drawings/F39.dxf": "0ebc595b6ef75b8314d45761f42d31f1aa1a6df65867252c2604b68729b18e38",
+    "drawings/F39.dwg": "b03dcd532fe0a5f02ef847783fdd30eff7a143c980b00ff25812985bb6becf4b",
+    "parts/F42.step": "3ed1640493e5132f218fa40903ab9b0c3ecbb29e1bf01d9e504c33e1c03e3418",
+    "drawings/F42.pdf": "810c4b62d91d21dbef2bcd0d0043c68223b874a67ac43851f16646cdfc86f342",
+    "drawings/F42.dxf": "8002d57abb04c54dbd57272e913fb512b8ca153a0bbb9eea4969cd93c7a0e501",
+    "drawings/F42.dwg": "276a2d90d50a7d49dfb4b28a314bb8024246a5d19a2dd55e5f126c95e5cc5e2b",
+    "parts/P00.step": "87c6a5aafe09c18503f54a1ef3ce4510437f4ba05684602d9866b0592973d2a4",
+    "drawings/P00.pdf": "fe5620aa858250908d2af88b6ac64e24c7a05d4e968510887929af7a9f10bd35",
+    "drawings/P00.dxf": "e60db89f948540455a1b9cae4c45cc189c5689d3eface17c313b39a6a7ec06b5",
+    "drawings/P00.dwg": "fe500007b616762ed9126f8f4aa0ec4ce25b3a433b901af1e03dea3a3ca9d2d6"
+  },
+  "version_note": "本次独立核验直接记录 sample/output 下 62 个文件的 SHA-256。未提供工作流 snapshot.json 及 checks.json，不据此作整机封存认定。",
+  "earlier_round": {
+    "verdict": "REWORK",
+    "atlas_sha256": "be6876530ce664d229d56d47c353c3c8223482ffe7867e3b11b8954f209d3d54",
+    "issues": [
+      "02 视图标注 -X，原稿实际从 +X 看。P00 右侧拇指耳叉为可见边，D 系舌片被指垫挡住。",
+      "第 13、14 页左 A 被界线穿过。第 15 页 18.00 两端贴线。"
+    ]
+  },
+  "evidence": [
+    "读取 sample/right.json、hand.py 的掌架及指节定义。小指 31/22/22，无名指和食指 39/26/24，中指 42/29/25，拇指 33/23/25/23，与 BOM 对应。BOM 33 个唯一实例，1 掌架、16 指节、16 AX 销，逐行与 kinematics.json 的实例、图号、名称、上级比对；候选 PA12 和 304，未确认采购。",
+    "用 CadQuery / OpenCascade 重新导入 15 份 STEP，均单一有效实体。依 STEP 的 YZX 重排指节坐标，其余直取 XYZ。独立提取圆柱面位置、直径、两端坐标，核对面积为完整圆柱侧面，共 45 段。附表 bores 为图纸轴、直径、U、V、轴向起末，单位 mm。",
+    "用 ezdxf 审计 15 张 DXF，无错误。用 LibreDWG 0.15 dwgread 解析 15 张 DWG，均 AC1032，逐线核对图层和端点至图面 0.00001 mm，核对 TEXT、线性尺寸和 MEASURE 的 DIMLFAC。主视实体轮廓宽高与 STEP 偏差小于 0.018 mm，逐个 Z 孔按理论圆心取投影轮廓点核对半径。DWG 未在 AutoCAD 实机测试。",
+    "Poppler 逐页查看全图与原尺寸主视、左视局部，另放大查看掌架。pypdf 对比单图与图册各页解压内容流一致。复验 -X 近侧舌片在 D22 至 D25 由虚变实，F 系可见中部舌宽 7.4，P00 右侧叉边归入 HIDDEN，F39/F42 字母已移离上界线，18.00 已外移。",
+    "P00 长宽高 107×92×18，Y=10 剖面见 4 个直径 4.40 贯穿孔，X 为 ±14、±28，外孔距 56。其余十段销孔为五对。A33、B23 孔轴正交；F 系平行轴距同图号；D 系指端离轴 22 至 25。AX 直径 3 长 16.6。名义直径间隙 0.2，按建议偏差为 0.13 至 0.27。均未实测，轴向防脱未纳入。",
+    "扣分依据：图线由短线段拟合，局部虚线密集，P00 缩至 0.5:1 后短虚线近似实线，左 A 字脚贴下界线，未遮挡数值。建议配合孔表和 STEP 查看。零件几何和材料定义为候选，单件版本溯源需配合外部文件名及 BOM，BOM 未给同号汇总。图册取最低页。"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "part": "A33",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        45.0,
+        16.0,
+        15.6
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Y",
+          3.2,
+          33.0,
+          0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Y",
+          3.2,
+          33.0,
+          -0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        45.0,
+        16.0,
+        15.6
+      ],
+      "DIMLFAC": 0.5,
+      "lines": 1766,
+      "notes": 29,
+      "volume_mm3": 5557.777,
+      "score": 96
+    },
+    {
+      "page": 2,
+      "part": "AX",
+      "qty": 16,
+      "bbox_drawing_mm": [
+        16.6,
+        3.0,
+        3.0
+      ],
+      "bores": [],
+      "dimensions": [
+        16.6,
+        3.0,
+        3.0
+      ],
+      "DIMLFAC": 0.2,
+      "lines": 272,
+      "notes": 23,
+      "volume_mm3": 117.338,
+      "score": 96
+    },
+    {
+      "page": 3,
+      "part": "B23",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        35.0,
+        16.0,
+        15.6
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Y",
+          3.2,
+          23.0,
+          -0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Y",
+          3.2,
+          23.0,
+          0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        35.0,
+        16.0,
+        15.6
+      ],
+      "DIMLFAC": 0.4,
+      "lines": 1761,
+      "notes": 29,
+      "volume_mm3": 3705.092,
+      "score": 96
+    },
+    {
+      "page": 4,
+      "part": "D22",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        28.0,
+        13.0,
+        15.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ]
+      ],
+      "dimensions": [
+        28.0,
+        13.0,
+        15.0
+      ],
+      "DIMLFAC": 0.4,
+      "lines": 942,
+      "notes": 26,
+      "volume_mm3": 3624.214,
+      "score": 96
+    },
+    {
+      "page": 5,
+      "part": "D23",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        29.0,
+        13.0,
+        15.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ]
+      ],
+      "dimensions": [
+        29.0,
+        13.0,
+        15.0
+      ],
+      "DIMLFAC": 0.4,
+      "lines": 942,
+      "notes": 26,
+      "volume_mm3": 3811.489,
+      "score": 96
+    },
+    {
+      "page": 6,
+      "part": "D24",
+      "qty": 2,
+      "bbox_drawing_mm": [
+        30.0,
+        13.0,
+        15.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ]
+      ],
+      "dimensions": [
+        30.0,
+        13.0,
+        15.0
+      ],
+      "DIMLFAC": 0.4,
+      "lines": 943,
+      "notes": 26,
+      "volume_mm3": 3998.763,
+      "score": 96
+    },
+    {
+      "page": 7,
+      "part": "D25",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        31.0,
+        13.0,
+        15.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ]
+      ],
+      "dimensions": [
+        31.0,
+        13.0,
+        15.0
+      ],
+      "DIMLFAC": 0.4,
+      "lines": 943,
+      "notes": 26,
+      "volume_mm3": 4186.037,
+      "score": 96
+    },
+    {
+      "page": 8,
+      "part": "F22",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        34.0,
+        12.0,
+        16.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Z",
+          3.2,
+          22.0,
+          0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Z",
+          3.2,
+          22.0,
+          0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        34.0,
+        12.0,
+        22.0,
+        16.0
+      ],
+      "DIMLFAC": 0.4,
+      "lines": 1790,
+      "notes": 29,
+      "volume_mm3": 3421.731,
+      "score": 96
+    },
+    {
+      "page": 9,
+      "part": "F25",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        37.0,
+        12.0,
+        16.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Z",
+          3.2,
+          25.0,
+          0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Z",
+          3.2,
+          25.0,
+          0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        37.0,
+        12.0,
+        25.0,
+        16.0
+      ],
+      "DIMLFAC": 0.4,
+      "lines": 1790,
+      "notes": 29,
+      "volume_mm3": 3977.537,
+      "score": 96
+    },
+    {
+      "page": 10,
+      "part": "F26",
+      "qty": 2,
+      "bbox_drawing_mm": [
+        38.0,
+        12.0,
+        16.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Z",
+          3.2,
+          26.0,
+          0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Z",
+          3.2,
+          26.0,
+          0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        38.0,
+        12.0,
+        26.0,
+        16.0
+      ],
+      "DIMLFAC": 0.4,
+      "lines": 1792,
+      "notes": 29,
+      "volume_mm3": 4162.805,
+      "score": 96
+    },
+    {
+      "page": 11,
+      "part": "F29",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        41.0,
+        12.0,
+        16.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Z",
+          3.2,
+          29.0,
+          0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Z",
+          3.2,
+          29.0,
+          0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        41.0,
+        12.0,
+        29.0,
+        16.0
+      ],
+      "DIMLFAC": 0.5,
+      "lines": 1792,
+      "notes": 29,
+      "volume_mm3": 4718.611,
+      "score": 96
+    },
+    {
+      "page": 12,
+      "part": "F31",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        43.0,
+        12.0,
+        16.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Z",
+          3.2,
+          31.0,
+          0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Z",
+          3.2,
+          31.0,
+          0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        43.0,
+        12.0,
+        31.0,
+        16.0
+      ],
+      "DIMLFAC": 0.5,
+      "lines": 1793,
+      "notes": 29,
+      "volume_mm3": 5089.148,
+      "score": 96
+    },
+    {
+      "page": 13,
+      "part": "F39",
+      "qty": 2,
+      "bbox_drawing_mm": [
+        51.0,
+        12.0,
+        16.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Z",
+          3.2,
+          39.0,
+          0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Z",
+          3.2,
+          39.0,
+          0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        51.0,
+        12.0,
+        39.0,
+        16.0
+      ],
+      "DIMLFAC": 0.66666666666667,
+      "lines": 1798,
+      "notes": 29,
+      "volume_mm3": 6571.297,
+      "score": 96
+    },
+    {
+      "page": 14,
+      "part": "F42",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        54.0,
+        12.0,
+        16.0
+      ],
+      "bores": [
+        [
+          "Z",
+          3.2,
+          0.0,
+          0.0,
+          -3.7,
+          3.7
+        ],
+        [
+          "Z",
+          3.2,
+          42.0,
+          0.0,
+          4.0,
+          8.0
+        ],
+        [
+          "Z",
+          3.2,
+          42.0,
+          0.0,
+          -8.0,
+          -4.0
+        ]
+      ],
+      "dimensions": [
+        54.0,
+        12.0,
+        42.0,
+        16.0
+      ],
+      "DIMLFAC": 0.66666666666667,
+      "lines": 1798,
+      "notes": 29,
+      "volume_mm3": 7127.103,
+      "score": 96
+    },
+    {
+      "page": 15,
+      "part": "P00",
+      "qty": 1,
+      "bbox_drawing_mm": [
+        107.0,
+        92.0,
+        18.0
+      ],
+      "bores": [
+        [
+          "X",
+          3.2,
+          86.0,
+          0.0,
+          37.0,
+          41.0
+        ],
+        [
+          "X",
+          3.2,
+          86.0,
+          0.0,
+          25.0,
+          29.0
+        ],
+        [
+          "Y",
+          3.2,
+          56.0,
+          0.0,
+          49.0,
+          53.0
+        ],
+        [
+          "Y",
+          3.2,
+          56.0,
+          0.0,
+          37.0,
+          41.0
+        ],
+        [
+          "X",
+          3.2,
+          86.0,
+          0.0,
+          15.0,
+          19.0
+        ],
+        [
+          "X",
+          3.2,
+          86.0,
+          0.0,
+          3.0,
+          7.0
+        ],
+        [
+          "X",
+          3.2,
+          86.0,
+          0.0,
+          -7.0,
+          -3.0
+        ],
+        [
+          "X",
+          3.2,
+          86.0,
+          0.0,
+          -19.0,
+          -15.0
+        ],
+        [
+          "X",
+          3.2,
+          86.0,
+          0.0,
+          -29.0,
+          -25.0
+        ],
+        [
+          "X",
+          3.2,
+          86.0,
+          0.0,
+          -41.0,
+          -37.0
+        ],
+        [
+          "Z",
+          4.4,
+          28.0,
+          10.0,
+          -9.0,
+          9.0
+        ],
+        [
+          "Z",
+          4.4,
+          14.0,
+          10.0,
+          -9.0,
+          9.0
+        ],
+        [
+          "Z",
+          4.4,
+          -14.0,
+          10.0,
+          -9.0,
+          9.0
+        ],
+        [
+          "Z",
+          4.4,
+          -28.0,
+          10.0,
+          -9.0,
+          9.0
+        ]
+      ],
+      "dimensions": [
+        107.0,
+        92.0,
+        56.0,
+        18.0
+      ],
+      "DIMLFAC": 2.0,
+      "lines": 7021,
+      "notes": 40,
+      "volume_mm3": 105173.073,
+      "score": 93
+    }
+  ]
+}

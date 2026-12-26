@@ -1,0 +1,679 @@
+{
+  "parts": [
+    {
+      "id": "P",
+      "name": "掌架",
+      "key": "P00",
+      "parent": "",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": -1,
+      "step": 0,
+      "color": "#234761"
+    },
+    {
+      "id": "L1",
+      "name": "小指1 段",
+      "key": "F31",
+      "parent": "P",
+      "offset": [
+        -33,
+        86,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 0,
+      "step": 1,
+      "color": "#c6d5df"
+    },
+    {
+      "id": "L1p",
+      "name": "小指1 销",
+      "key": "AX",
+      "parent": "L1",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 0,
+      "step": 2,
+      "color": "#ed9035"
+    },
+    {
+      "id": "L2",
+      "name": "小指2 段",
+      "key": "F22",
+      "parent": "L1",
+      "offset": [
+        0,
+        31,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 0,
+      "step": 3,
+      "color": "#98b7ce"
+    },
+    {
+      "id": "L2p",
+      "name": "小指2 销",
+      "key": "AX",
+      "parent": "L2",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 0,
+      "step": 4,
+      "color": "#ed9035"
+    },
+    {
+      "id": "L3",
+      "name": "小指3 段",
+      "key": "D22",
+      "parent": "L2",
+      "offset": [
+        0,
+        22,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 0,
+      "step": 5,
+      "color": "#008780"
+    },
+    {
+      "id": "L3p",
+      "name": "小指3 销",
+      "key": "AX",
+      "parent": "L3",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 0,
+      "step": 6,
+      "color": "#ed9035"
+    },
+    {
+      "id": "R1",
+      "name": "无名指1 段",
+      "key": "F39",
+      "parent": "P",
+      "offset": [
+        -11,
+        86,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 1,
+      "step": 1,
+      "color": "#c6d5df"
+    },
+    {
+      "id": "R1p",
+      "name": "无名指1 销",
+      "key": "AX",
+      "parent": "R1",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 1,
+      "step": 2,
+      "color": "#ed9035"
+    },
+    {
+      "id": "R2",
+      "name": "无名指2 段",
+      "key": "F26",
+      "parent": "R1",
+      "offset": [
+        0,
+        39,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 1,
+      "step": 3,
+      "color": "#98b7ce"
+    },
+    {
+      "id": "R2p",
+      "name": "无名指2 销",
+      "key": "AX",
+      "parent": "R2",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 1,
+      "step": 4,
+      "color": "#ed9035"
+    },
+    {
+      "id": "R3",
+      "name": "无名指3 段",
+      "key": "D24",
+      "parent": "R2",
+      "offset": [
+        0,
+        26,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 1,
+      "step": 5,
+      "color": "#008780"
+    },
+    {
+      "id": "R3p",
+      "name": "无名指3 销",
+      "key": "AX",
+      "parent": "R3",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 1,
+      "step": 6,
+      "color": "#ed9035"
+    },
+    {
+      "id": "M1",
+      "name": "中指1 段",
+      "key": "F42",
+      "parent": "P",
+      "offset": [
+        11,
+        86,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 2,
+      "step": 1,
+      "color": "#c6d5df"
+    },
+    {
+      "id": "M1p",
+      "name": "中指1 销",
+      "key": "AX",
+      "parent": "M1",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 2,
+      "step": 2,
+      "color": "#ed9035"
+    },
+    {
+      "id": "M2",
+      "name": "中指2 段",
+      "key": "F29",
+      "parent": "M1",
+      "offset": [
+        0,
+        42,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 2,
+      "step": 3,
+      "color": "#98b7ce"
+    },
+    {
+      "id": "M2p",
+      "name": "中指2 销",
+      "key": "AX",
+      "parent": "M2",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 2,
+      "step": 4,
+      "color": "#ed9035"
+    },
+    {
+      "id": "M3",
+      "name": "中指3 段",
+      "key": "D25",
+      "parent": "M2",
+      "offset": [
+        0,
+        29,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 2,
+      "step": 5,
+      "color": "#008780"
+    },
+    {
+      "id": "M3p",
+      "name": "中指3 销",
+      "key": "AX",
+      "parent": "M3",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 2,
+      "step": 6,
+      "color": "#ed9035"
+    },
+    {
+      "id": "I1",
+      "name": "食指1 段",
+      "key": "F39",
+      "parent": "P",
+      "offset": [
+        33,
+        86,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 3,
+      "step": 1,
+      "color": "#c6d5df"
+    },
+    {
+      "id": "I1p",
+      "name": "食指1 销",
+      "key": "AX",
+      "parent": "I1",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 3,
+      "step": 2,
+      "color": "#ed9035"
+    },
+    {
+      "id": "I2",
+      "name": "食指2 段",
+      "key": "F26",
+      "parent": "I1",
+      "offset": [
+        0,
+        39,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 3,
+      "step": 3,
+      "color": "#98b7ce"
+    },
+    {
+      "id": "I2p",
+      "name": "食指2 销",
+      "key": "AX",
+      "parent": "I2",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 3,
+      "step": 4,
+      "color": "#ed9035"
+    },
+    {
+      "id": "I3",
+      "name": "食指3 段",
+      "key": "D24",
+      "parent": "I2",
+      "offset": [
+        0,
+        26,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 3,
+      "step": 5,
+      "color": "#008780"
+    },
+    {
+      "id": "I3p",
+      "name": "食指3 销",
+      "key": "AX",
+      "parent": "I3",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 3,
+      "step": 6,
+      "color": "#ed9035"
+    },
+    {
+      "id": "T1",
+      "name": "拇指1 段",
+      "key": "A33",
+      "parent": "P",
+      "offset": [
+        56,
+        45,
+        0
+      ],
+      "twist": 0,
+      "rz": -90,
+      "limit": 90,
+      "group": 4,
+      "step": 1,
+      "color": "#c6d5df"
+    },
+    {
+      "id": "T1p",
+      "name": "拇指1 销",
+      "key": "AX",
+      "parent": "T1",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 4,
+      "step": 2,
+      "color": "#ed9035"
+    },
+    {
+      "id": "T2",
+      "name": "拇指2 段",
+      "key": "B23",
+      "parent": "T1",
+      "offset": [
+        0,
+        33,
+        0
+      ],
+      "twist": -90,
+      "rz": 0,
+      "limit": 90,
+      "group": 4,
+      "step": 3,
+      "color": "#98b7ce"
+    },
+    {
+      "id": "T2p",
+      "name": "拇指2 销",
+      "key": "AX",
+      "parent": "T2",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 4,
+      "step": 4,
+      "color": "#ed9035"
+    },
+    {
+      "id": "T3",
+      "name": "拇指3 段",
+      "key": "F25",
+      "parent": "T2",
+      "offset": [
+        0,
+        23,
+        0
+      ],
+      "twist": 90,
+      "rz": 0,
+      "limit": 90,
+      "group": 4,
+      "step": 5,
+      "color": "#107f87"
+    },
+    {
+      "id": "T3p",
+      "name": "拇指3 销",
+      "key": "AX",
+      "parent": "T3",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 4,
+      "step": 6,
+      "color": "#ed9035"
+    },
+    {
+      "id": "T4",
+      "name": "拇指4 段",
+      "key": "D23",
+      "parent": "T3",
+      "offset": [
+        0,
+        25,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 90,
+      "group": 4,
+      "step": 7,
+      "color": "#008780"
+    },
+    {
+      "id": "T4p",
+      "name": "拇指4 销",
+      "key": "AX",
+      "parent": "T4",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "twist": 0,
+      "rz": 0,
+      "limit": 0,
+      "group": 4,
+      "step": 8,
+      "color": "#ed9035"
+    }
+  ],
+  "poses": {
+    "open": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        28,
+        20,
+        5,
+        5
+      ]
+    ],
+    "curl": [
+      [
+        72,
+        84,
+        50
+      ],
+      [
+        72,
+        84,
+        50
+      ],
+      [
+        72,
+        84,
+        50
+      ],
+      [
+        72,
+        84,
+        50
+      ],
+      [
+        78,
+        28,
+        35,
+        30
+      ]
+    ],
+    "pinch": [
+      [
+        12,
+        20,
+        8
+      ],
+      [
+        15,
+        22,
+        10
+      ],
+      [
+        24,
+        32,
+        12
+      ],
+      [
+        44.1,
+        64.8,
+        36
+      ],
+      [
+        75.6,
+        46.8,
+        40.5,
+        36
+      ]
+    ],
+    "point": [
+      [
+        72,
+        84,
+        50
+      ],
+      [
+        72,
+        84,
+        50
+      ],
+      [
+        72,
+        84,
+        50
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        70,
+        25,
+        25,
+        22
+      ]
+    ]
+  }
+}

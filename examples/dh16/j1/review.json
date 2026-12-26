@@ -1,0 +1,162 @@
+{
+  "reviewer": "独立工程审阅 j1_review",
+  "maker": "DH16 J1 制作组",
+  "scope": "仅限表内文件的原创数字样件。URDF 限于关节链及资源引用，未审核网页和影片。非实物检测或制造许可。",
+  "verdict": "PASS",
+  "blockers": [],
+  "digest": "d0603428e7a67b7d24d65765e7c7680c576acb1244d422f41d888a4538766ca0",
+  "sha256": {
+    "DH16-J1.step": "fbee2390bd4938d3dc0905ca43e42ffca94668401e5af14fb85bdfa5669b91df",
+    "J1-module.step": "899085963d11338337379e2142accae6edc3ea93c99296a2cec436d97159030b",
+    "J1-interface.pdf": "5224d840a3be0e50f4fcb66afed6641b1dd1b37f56378524b5a9b8a9469bd49a",
+    "J1-interface.dxf": "7f02636a1fe6eb544ffec837476d9765fa8a59fbe445b9db1a260546e8ba4437",
+    "BOM.csv": "744c10d78727ecdf0469ef1513ea6ab7ba7205d341d3507de6b1795d7355ca77",
+    "J1-robot.zip": "27d58d2d468fd6e27b83e37f1c4b1604ca3f2efa4d34a19f9531d994858d65bc",
+    "parts.json": "feb398894513e2151c49e45aed3a188f63a986194405a6dc99925872271c40d1",
+    "parameters.json": "dfbb267740aff962f81fecdbaf9d3fe46f941089e3541c0a205eca22b35c3d96",
+    "cad-check.json": "18f19d5f82a8c84bcfb025752e40d8218050efdc5abac0ca69c71d18c9fcdc42",
+    "stack-check.json": "bec954cc27a5e1a56ece12f0ccb7eeb67e4ac361e0675b25574c431e61f9f05b",
+    "mount-check.json": "dcdb72ef843a77e1744f4cd01531af6e5af0f7769345bbf09b62a956707c36db",
+    "gear-check.json": "cb3fc106c122aa3977c4c47f62c5ea9160887321e86eebb52eb8b494bb85153b",
+    "ref/kinematics.json": "236a39370111cb5d96c5cfd7c711bc6ca7809f2f2c138a8281e939126749e7ee",
+    "ref/P00.step": "87c6a5aafe09c18503f54a1ef3ce4510437f4ba05684602d9866b0592973d2a4",
+    "ref/F39.step": "b014acba6728adfb4c9856192980ba7d944543aa1d270818e11db07289478716"
+  },
+  "scores": {
+    "DH16-J1.step": 97,
+    "J1-module.step": 97,
+    "J1-interface.pdf": 97,
+    "J1-interface.dxf": 96,
+    "BOM.csv": 96,
+    "J1-robot.zip": 95
+  },
+  "score_order": [
+    "几何",
+    "装配",
+    "工程定义及用途",
+    "可读性",
+    "读回",
+    "追溯"
+  ],
+  "subscores": {
+    "DH16-J1.step": [
+      25,
+      25,
+      13,
+      14,
+      10,
+      10
+    ],
+    "J1-module.step": [
+      25,
+      25,
+      13,
+      14,
+      10,
+      10
+    ],
+    "J1-interface.pdf": [
+      25,
+      25,
+      13,
+      14,
+      10,
+      10
+    ],
+    "J1-interface.dxf": [
+      25,
+      25,
+      13,
+      13,
+      10,
+      10
+    ],
+    "BOM.csv": [
+      25,
+      25,
+      12,
+      14,
+      10,
+      10
+    ],
+    "J1-robot.zip": [
+      24,
+      25,
+      12,
+      14,
+      10,
+      10
+    ]
+  },
+  "evidence": [
+    "P00 原模型两侧支耳孔 X 区间 25–29 和 37–41，中点 (33,86,0)。F39 远端孔与 IF3 同轴，同为 Y=39，I2p 销在该轴。改装坐标以此掌指轴为原点，轴向 +X。",
+    "CadQuery 独立导入 51 / 92 个有效实体，逐项比对 PRODUCT、BOM、parts.json 及模组质心和体积。复算 4186 对，335 对求交，均未见超过 10⁻⁶ mm³ 的实体干涉。",
+    "初版 SEAT 与 FLANGE 在 X=7.65 共面。修订后分离 0.12 mm。K/U 各 3 个 Ø1.35 杆穿过耳板 Ø1.6×2.5，伸入 Ø1.4×1.2 盲孔 1.05，孔底余量 0.15。Z1/Z2 的 Ø2.18 销分别贯穿合轴 Ø2.2 孔。",
+    "Poppler 查看 A3 第 1 页全页和局部剖面，pypdf 抽取中文和图号。第三角端视方向、坐标、孔深及放大剖面清晰。轴向只表示包络，锁头简化。DXF AC1032 毫米，ezdxf 审计无错误，尺寸因子 1，孔中心与 STEP 一致。局部剖面改文字说明。未用 AutoCAD 验证。",
+    "端面轮廓每外齿六段、每内齿四段，18/18/54 齿，三行星销同轴。URDF 92 链接 91 关节，轴输入 4a，行星相对架 −3a，绝对 −2a。归档完整，视觉模型未定义动力学。BOM 仅为实例清单，材料与规格未定。"
+  ],
+  "gap_mm": {
+    "PM1/STATOR": 0.3,
+    "PM1/W1": 0.85,
+    "W1/STATOR": 0.06,
+    "W1/W2": 0.77551933,
+    "HUB/STATOR": 1.07,
+    "J1/J1I": 0.03,
+    "J2/J2I": 0.03,
+    "MAG/ENC": 0.22,
+    "SHELL/FLANGE": 0.24,
+    "SHELL/IF3": 0.38,
+    "BRGO/BRGI": 0.04,
+    "FLANGE/U1": 0.025,
+    "CAP/K1": 0.025,
+    "PL1/PIN1": 0.02,
+    "IF3/P3": 3.35410197,
+    "FIXEAR/P3": 0.1,
+    "Z1/P3": 0.00999998,
+    "Z1/FIXEAR": 0.01,
+    "SEAT/FLANGE": 0.12
+  },
+  "IF3_to_P3_and_SHELL_mm": {
+    "0": [
+      3.354102,
+      0.38
+    ],
+    "17.5": [
+      3.354102,
+      0.38
+    ],
+    "37.5": [
+      3.354102,
+      0.38
+    ],
+    "62.5": [
+      3.354102,
+      0.38
+    ],
+    "75": [
+      3.354102,
+      0.38
+    ]
+  },
+  "dxf_dimensions_mm": [
+    12.0,
+    18.0,
+    12.0,
+    15.0,
+    2.5,
+    2.5,
+    19.0,
+    24.0,
+    18.0
+  ],
+  "dxf_entities": {
+    "TEXT": 65,
+    "CIRCLE": 16,
+    "LINE": 73,
+    "DIMENSION": 9
+  },
+  "limitations": [
+    "装手报告按 5° 抽样至 75°，其余手指静止。独立抽检 5 姿态，未覆盖任意组合运动或连续拆装轨迹。齿面报告限名义无载齿形。",
+    "须另定轴承、锁件螺纹与防松、横销止退、定位配合、线束、材料、加工公差和机械限位。待实测回差、承载力矩、温升与寿命。"
+  ]
+}

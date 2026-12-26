@@ -1,0 +1,51 @@
+{
+  "source": "catalog.csv",
+  "sha256": "6ac6fa1fe73285e8bd517cc2244c63386e10de21e132ff4aba9532609097c8ba",
+  "products": [
+    {
+      "id": "P001",
+      "name": "五指右手",
+      "model": "DH16",
+      "origin": "2",
+      "raw": {
+        "name": "五指右手",
+        "model": "DH16"
+      },
+      "scores": [
+        4,
+        5,
+        5
+      ],
+      "reason": "掌架、正交拇指和四根长指共享一套参数，适合改轴距并复查对指间距。",
+      "sources": [
+        "right.json",
+        "hand.py",
+        "原创建模 R1"
+      ],
+      "gaps": "销轴防脱、驱动和装入工艺未验证",
+      "effort": "33 件实例 · 15 种零件 · 16 个转轴",
+      "units": [
+        {
+          "id": "right",
+          "name": "右手完整数字样件",
+          "parts": "掌架、16 段指节与 16 根销轴。单独跟踪拇指和食指末端。",
+          "recommend": true,
+          "pilot": true
+        }
+      ]
+    }
+  ],
+  "formats": [
+    "interactive",
+    "autoplay",
+    "mp4",
+    "step",
+    "fcstd",
+    "dxf",
+    "dwg",
+    "pdf",
+    "lesson",
+    "bom",
+    "report"
+  ]
+}

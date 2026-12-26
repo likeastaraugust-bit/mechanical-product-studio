@@ -1,0 +1,190 @@
+[
+  {
+    "id": "A33",
+    "linear_dimensions_mm": [
+      45.00000000000001,
+      16.000000000000014,
+      15.599999999999994
+    ],
+    "cylinders": 3,
+    "scale": 2,
+    "sheet": "reference only",
+    "AC1032_readback": 1798
+  },
+  {
+    "id": "AX",
+    "linear_dimensions_mm": [
+      16.6,
+      3.0,
+      3.0
+    ],
+    "cylinders": 0,
+    "scale": 5,
+    "sheet": "reference only",
+    "AC1032_readback": 298
+  },
+  {
+    "id": "B23",
+    "linear_dimensions_mm": [
+      35.000000000000014,
+      16.00000000000001,
+      15.6
+    ],
+    "cylinders": 3,
+    "scale": 2.5,
+    "sheet": "reference only",
+    "AC1032_readback": 1793
+  },
+  {
+    "id": "D22",
+    "linear_dimensions_mm": [
+      28.0,
+      13.0,
+      15.0
+    ],
+    "cylinders": 1,
+    "scale": 2.5,
+    "sheet": "reference only",
+    "AC1032_readback": 971
+  },
+  {
+    "id": "D23",
+    "linear_dimensions_mm": [
+      29.0,
+      13.0,
+      15.0
+    ],
+    "cylinders": 1,
+    "scale": 2.5,
+    "sheet": "reference only",
+    "AC1032_readback": 971
+  },
+  {
+    "id": "D24",
+    "linear_dimensions_mm": [
+      30.000000000000007,
+      13.0,
+      15.0
+    ],
+    "cylinders": 1,
+    "scale": 2.5,
+    "sheet": "reference only",
+    "AC1032_readback": 972
+  },
+  {
+    "id": "D25",
+    "linear_dimensions_mm": [
+      31.000000000000007,
+      13.0,
+      15.0
+    ],
+    "cylinders": 1,
+    "scale": 2.5,
+    "sheet": "reference only",
+    "AC1032_readback": 972
+  },
+  {
+    "id": "F22",
+    "linear_dimensions_mm": [
+      34.0,
+      12.00000000000001,
+      22.0,
+      16.0
+    ],
+    "cylinders": 3,
+    "scale": 2.5,
+    "sheet": "reference only",
+    "AC1032_readback": 1823
+  },
+  {
+    "id": "F25",
+    "linear_dimensions_mm": [
+      37.0,
+      12.00000000000001,
+      25.0,
+      16.0
+    ],
+    "cylinders": 3,
+    "scale": 2.5,
+    "sheet": "reference only",
+    "AC1032_readback": 1823
+  },
+  {
+    "id": "F26",
+    "linear_dimensions_mm": [
+      38.0,
+      12.00000000000001,
+      26.0,
+      16.0
+    ],
+    "cylinders": 3,
+    "scale": 2.5,
+    "sheet": "reference only",
+    "AC1032_readback": 1825
+  },
+  {
+    "id": "F29",
+    "linear_dimensions_mm": [
+      41.00000000000001,
+      12.000000000000014,
+      29.0,
+      16.0
+    ],
+    "cylinders": 3,
+    "scale": 2,
+    "sheet": "reference only",
+    "AC1032_readback": 1825
+  },
+  {
+    "id": "F31",
+    "linear_dimensions_mm": [
+      43.00000000000001,
+      12.000000000000014,
+      31.0,
+      16.0
+    ],
+    "cylinders": 3,
+    "scale": 2,
+    "sheet": "reference only",
+    "AC1032_readback": 1826
+  },
+  {
+    "id": "F39",
+    "linear_dimensions_mm": [
+      51.00000000000001,
+      12.0,
+      39.0,
+      16.0
+    ],
+    "cylinders": 3,
+    "scale": 1.5,
+    "sheet": "reference only",
+    "AC1032_readback": 1831
+  },
+  {
+    "id": "F42",
+    "linear_dimensions_mm": [
+      54.00000000000001,
+      12.00000000000002,
+      42.0,
+      16.0
+    ],
+    "cylinders": 3,
+    "scale": 1.5,
+    "sheet": "reference only",
+    "AC1032_readback": 1831
+  },
+  {
+    "id": "P00",
+    "linear_dimensions_mm": [
+      107.0,
+      92.0,
+      56.0,
+      18.0
+    ],
+    "cylinders": 14,
+    "scale": 0.5,
+    "sheet": "reference only",
+    "AC1032_readback": 7065
+  }
+]

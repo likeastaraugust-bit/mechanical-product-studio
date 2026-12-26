@@ -1,50 +1,81 @@
 <!doctype html>
-<html lang="zh-Hans">
-<head>
+<html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>资源中心 · Mechanical Product Studio</title>
-<meta name="description" content="Mechanical Product Studio 是面向机械臂及配件的项目级 Codex Skill。了解选品、建模、拆装、出图与独立评审，体验 SO-101 并下载图册与模型。">
-<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css"><script src="site/app.js" defer></script>
-</head>
-<body>
-<header><div class="wrap nav">
-<a class="brand" href="index.html"><img src="site/mark.svg" alt="" width="36" height="36">Mechanical Product Studio</a>
-<nav aria-label="主导航"><a href="index.html">技能原理</a><a href="studio.html">SO-101 专题</a><a aria-current="page" href="resources.html">资源中心</a></nav>
-<a class="git" href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a>
-</div></header>
+<meta name="description" content="机器人设计工作流与项目级 Codex 技能。浏览机械臂和灵巧手的三维拆装、关节驱动、模型、图纸与核验记录。">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css">
+<script src="site/catalog.js" defer></script><script src="site/app.js" defer></script></head>
+<body >
+<header><div class="wrap nav"><a class="brand" href="index.html"><img src="site/mark.svg" alt="" width="36" height="36">Mechanical Product Studio</a>
+<nav aria-label="主导航"><a href="index.html">首页</a><a href="workflows.html">工作流</a><a href="gallery.html">案例库</a><a href="resources.html" aria-current="page">资源中心</a></nav><a class="git" href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></header>
 <main>
-<div class="wrap block sub">
-<div class="kicker">RESOURCES　 /　 资源中心</div><h1>从这里开始使用 Skill</h1>
+<section class="wrap sub"><div class="kicker">RESOURCES　 /　 资源中心</div>
+<div class="head"><h1>在项目中使用技能</h1><a class="link" href="#downloads">直接下载案例资料　↓</a></div>
+<p class="lead">从 <a class="link" href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub 仓库 ↗</a> 获取项目，保留隐藏目录 <code>.agents/</code>，用 Codex 打开项目根目录。准备好产品名录、版本信息、CAD 或手册，选择对应指令。</p>
 <div class="start">
-<ol><li><h3>获取项目</h3><p>从 <a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub 仓库 ↗</a> 克隆或下载项目，保留隐藏目录 <code>.agents/</code>。用 Codex 打开可信的项目根目录。</p></li>
-<li><h3>准备名录与工具</h3><p>提供 Excel、CSV、文字名录或已有 CAD。整理 PDF 时保留型号、版本和页码。使用 Python 3.12，按格式准备 FreeCAD、浏览器和 FFmpeg 等依赖。</p></li>
-<li><h3>发出样件请求</h3><p>将示例指令和资料一起交给 Codex，核对推荐表，选定总成和交付项。制作在本地进行。</p></li></ol>
-<div class="prompt"><div><span>CODEX　 /　 示例指令</span><button id="copy">复制指令</button></div>
-<code id="request">$mechanical-product-studio 请先读我提供的名录和模型，推荐值得做的机械臂及配件，列出该建模、做动画和出图的零件。<br><br>等我勾选交付项后，先做一套完整的功能总成，附独立评审记录。等我看过样件并明确批准后再制作整批。</code></div></div>
-<div class="refs"><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/tree/main/.agents/skills/mechanical-product-studio">Skill 源文件 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/run.md">环境与运行 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/production.md">制作要求 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/review.md">评审规则 ↗</a><a href="site/workflow.svg" download>五步流程图 SVG ↓</a></div>
-<p class="hint">内置 DWG 转换工具面向 Apple Silicon Mac，其他平台需要另行验证。复杂运动和精细工程图需要项目专门建模、编排与校核。</p></div>
+<div class="prompt" id="use-arm"><div><span>机械臂与配件</span><button class="copy-btn">复制指令</button></div>
+<code>&#36;mechanical-product-studio 读取名录和模型，推荐机械臂及配件，列出值得建模、演示和出图的零件。优先核对末端安装面、孔距及紧固件。<br><br>等我勾选交付项后，先做一套完整的功能总成，附独立评审记录。等我看过样件并明确批准后再制作整批。</code>
+<div class="prompt-links"><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/tree/main/.agents/skills/mechanical-product-studio">GitHub 源码 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/run.md">环境与运行 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/review.md">评审规则 ↗</a></div></div>
+<div class="prompt" id="use-hand"><div><span>灵巧手与关节模组</span><button class="copy-btn">复制指令</button></div>
+<code>&#36;dexterous-hand-studio 读取手型、关节和电机资料，推荐一套整手或单指样件，区分驱动通道与运动轴，列出固定端、输出端和待测项。<br><br>等我勾选交付项后，先做一套完整的功能总成，附独立评审记录。等我看过样件并明确批准后再制作整批。</code>
+<div class="prompt-links"><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/tree/main/.agents/skills/dexterous-hand-studio">GitHub 源码 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/dexterous-hand-studio/references/run.md">环境与运行 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/dexterous-hand-studio/references/review.md">评审规则 ↗</a></div></div></div>
+<p class="hint">按交付格式准备 Python 3.12、FreeCAD、浏览器、FFmpeg 等工具。内置 DWG 转换工具面向 Apple Silicon Mac，其他平台需另行验证。</p></section>
 <section class="band" id="downloads"><div class="wrap block">
+<div class="kicker">DOWNLOADS　 /　 资料索引</div><h2>模型、图集与核验记录</h2>
+<p>按样件与版本取用。所有案例用于数字评审，尚未经过实物验证和生产放行。</p>
+<div class="refs"><a href="#so101">SO-101 主从臂 ↓</a><a href="#dh16">DH16 五指灵巧手 ↓</a><a href="#j1">J1 同轴关节模组 ↓</a></div>
 
-<div class="kicker">SO-101　 /　 DOWNLOADS</div><h2>图集与模型</h2>
-<p>R1 全臂图册用于学习装配。核对固定爪、外挂板和末端装配时，请使用 I1 工业版。全部资料仅供数字评审，未完成实物验证。</p>
-<div class="shelf">
-<div><h3>图集与手册</h3>
-<a href="examples/so101/results/industrial/SO101-工业图册-I1.pdf">I1 末端工业图册<span>21 页 A3　PDF ↗</span></a>
+<section class="download" id="so101"><div class="kicker">SO-101  /  R1 + I1</div>
+<div class="head"><h2>SO-101 主从臂</h2><a class="link" href="studio.html">打开工作台　→</a></div>
+<p class="lead">全臂 R1 用于教学。固定爪、外挂板和末端装配请参阅 I1 工业图，保留原版与改进版的差异。</p>
+<div class="refs"><a href="examples/so101/process/index.html">两颗螺母与主从臂装配 ↗</a></div><div class="shelf"><div><h3>图集与手册</h3><a href="examples/so101/results/industrial/SO101-工业图册-I1.pdf">I1 末端工业图册<span>21 页 A3　PDF ↗</span></a>
 <a href="examples/so101/results/industrial/离线看图.html">五套工业图与单件模型<span>DWG / DXF / FCStd ↗</span></a>
 <a href="examples/so101/results/arm/SO101-工程图册.pdf">R1 全臂教学图册<span>96 页 A2　PDF ↗</span></a>
 <a href="examples/so101/results/arm/manual/装配与读图指南.pdf">装配与读图指南<span>40 页 A4　PDF ↗</span></a>
 <a href="examples/so101/results/arm/SO101-装拆与联动.mp4" download>装拆与联动短片<span>MP4 ↓</span></a>
-</div>
-<div><h3>模型下载 <small>ZIP</small></h3>
-<a href="examples/so101/results/models/leader.zip" download>主臂总装<span>STEP · 14 MB ↓</span></a>
+</div><div><h3>模型与运动描述</h3><a href="examples/so101/results/models/leader.zip" download>主臂总装<span>STEP · 14 MB ↓</span></a>
 <a href="examples/so101/results/models/follower.zip" download>从臂总装<span>STEP · 14 MB ↓</span></a>
 <a href="examples/so101/results/models/trial.zip" download>A、B 试装板与试片<span>STEP · 66 KB ↓</span></a>
 <a href="examples/so101/results/models/fit.zip" download>从臂带板试装总成 A / B<span>STEP · 28 MB ↓</span></a>
 <a href="examples/so101/results/models/urdf.zip" download>四套运动描述与配套网格<span>URDF · 7.3 MB ↓</span></a>
-</div></div>
-
-<div class="next"><a href="studio.html">回到交互专题　→</a><a href="examples/so101/process/index.html">阅读图文攻略　→</a></div>
-</div></section>
-</main>
-<footer><div class="wrap"><b>Mechanical Product Studio</b><div><a href="examples/so101/process/index.html">制作攻略</a><a href="NOTICE.md">许可与来源</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></div></footer>
+</div></div><div class="next"><a href="workflows.html?line=arm">查看工作流 →</a><a href="#downloads">返回资料索引 ↑</a></div></section>
+<section class="download" id="dh16"><div class="kicker">DH16  /  R2 + R1</div>
+<div class="head"><h2>DH16 五指灵巧手</h2><a class="link" href="hand.html">打开工作台　→</a></div>
+<p class="lead">R2 演示六路驱动和示意腱绳。候选机组按目录外形建模，轴端承载、线束和带载抓握仍待实测。R1 保留无驱动的结构基线。</p>
+<div class="refs"><a href="examples/dh16/sample/guide.html">食指加长，指尖为什么离得更远了？ ↗</a><a href="examples/dh16/v2/guide.html">六路驱动的选型与载荷路径 ↗</a></div><div class="shelf"><div><h3>R2 · 六路驱动</h3><a href="examples/dh16/v2/DH16-R2.step" download>整手总装<span>STEP</span></a>
+<a href="examples/dh16/v2/drive.pdf">驱动图册<span>PDF</span></a>
+<a href="examples/dh16/v2/interfaces.dxf" download>接口图<span>DXF</span></a>
+<a href="examples/dh16/v2/BOM.csv" download>机组与零件清单<span>CSV</span></a>
+<a href="examples/dh16/v2/robot.zip" download>运动描述与网格<span>URDF · ZIP</span></a>
+<a href="examples/dh16/v2/demo.mp4" download>驱动演示<span>MP4</span></a>
+<a href="examples/dh16/v2/pose-check.json">姿态检查<span>JSON</span></a>
+<a href="examples/dh16/v2/audit.json">综合核验<span>JSON</span></a>
+</div><div><h3>R1 · 五指结构</h3><a href="examples/dh16/sample/cad.zip" download>完整 CAD 包<span>ZIP</span></a>
+<a href="examples/dh16/sample/output/hand.step" download>基础总装<span>STEP</span></a>
+<a href="examples/dh16/sample/output/hand.FCStd" download>可编辑源文件<span>FreeCAD</span></a>
+<a href="examples/dh16/sample/output/atlas.pdf">零件图册<span>PDF</span></a>
+<a href="examples/dh16/sample/robot.zip" download>运动描述与网格<span>URDF · ZIP</span></a>
+<a href="examples/dh16/sample/output/demo.mp4" download>五指演示<span>MP4</span></a>
+<a href="examples/dh16/sample/right.json">建模参数<span>JSON</span></a>
+<a href="examples/dh16/sample/drawing-review.json">图册复核<span>JSON</span></a>
+</div></div><div class="next"><a href="workflows.html?line=hand">查看工作流 →</a><a href="#downloads">返回资料索引 ↑</a></div></section>
+<section class="download" id="j1"><div class="kicker">DH16  /  J1</div>
+<div class="head"><h2>J1 同轴关节模组</h2><a class="link" href="joint.html">打开工作台　→</a></div>
+<p class="lead">J1 是独立的原创改装样件，只驱动食指掌指关节。采用单级行星减速，名义减速比 4∶1。其余手指用作位置参照。</p>
+<div class="refs"><a href="examples/dh16/j1/guide.html">从电机转子到指根输出 ↗</a></div><div class="shelf"><div><h3>模组与整手</h3><a href="examples/dh16/j1/J1-module.step" download>模组总成<span>STEP</span></a>
+<a href="examples/dh16/j1/DH16-J1.step" download>装入整手<span>STEP</span></a>
+<a href="examples/dh16/j1/J1-interface.pdf">安装接口图<span>PDF</span></a>
+<a href="examples/dh16/j1/J1-interface.dxf" download>编辑接口图<span>DXF</span></a>
+<a href="examples/dh16/j1/BOM.csv" download>实例清单<span>CSV</span></a>
+<a href="examples/dh16/j1/J1-robot.zip" download>运动描述与网格<span>URDF · ZIP</span></a>
+<a href="examples/dh16/j1/J1.mp4" download>模组演示<span>MP4</span></a>
+</div><div><h3>参数与验证</h3><a href="examples/dh16/j1/parameters.json">样件参数<span>JSON</span></a>
+<a href="examples/dh16/j1/parameters-example.json">替换参数示例<span>JSON</span></a>
+<a href="examples/dh16/j1/cad-check.json">CAD 读回<span>JSON</span></a>
+<a href="examples/dh16/j1/mount-check.json">安装路径<span>JSON</span></a>
+<a href="examples/dh16/j1/stack-check.json">轴向尺寸链<span>JSON</span></a>
+<a href="examples/dh16/j1/gear-check.json">齿轮相位<span>JSON</span></a>
+<a href="examples/dh16/j1/robot-check.json">运动描述<span>JSON</span></a>
+</div></div><div class="next"><a href="workflows.html?line=hand">查看工作流 →</a><a href="#downloads">返回资料索引 ↑</a></div></section></div></section></main>
+<footer><div class="wrap"><b>Mechanical Product Studio</b><div><a href="workflows.html">技能目录</a><a href="NOTICE.md">许可与来源</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></div></footer>
 </body></html>

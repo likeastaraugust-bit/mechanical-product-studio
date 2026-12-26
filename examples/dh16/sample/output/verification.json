@@ -1,0 +1,302 @@
+{
+  "instances": 33,
+  "unique_parts": 15,
+  "urdf_transforms": "matched",
+  "pairs_per_pose": 528,
+  "samples": [
+    {
+      "pose": "zero",
+      "fraction": 0,
+      "index_thumb_gap_mm": 134.782,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.08333333333333333,
+      "index_thumb_gap_mm": 133.812,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.16666666666666666,
+      "index_thumb_gap_mm": 132.7983,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.25,
+      "index_thumb_gap_mm": 131.7411,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.3333333333333333,
+      "index_thumb_gap_mm": 130.6406,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.4166666666666667,
+      "index_thumb_gap_mm": 129.4972,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.5,
+      "index_thumb_gap_mm": 128.3112,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.5833333333333334,
+      "index_thumb_gap_mm": 127.0835,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.6666666666666666,
+      "index_thumb_gap_mm": 125.8148,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.75,
+      "index_thumb_gap_mm": 124.5059,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.8333333333333334,
+      "index_thumb_gap_mm": 123.158,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.9166666666666666,
+      "index_thumb_gap_mm": 121.7723,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 1.0,
+      "index_thumb_gap_mm": 120.35,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.08333333333333333,
+      "index_thumb_gap_mm": 132.3231,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.16666666666666666,
+      "index_thumb_gap_mm": 127.6472,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.25,
+      "index_thumb_gap_mm": 120.8805,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.3333333333333333,
+      "index_thumb_gap_mm": 112.2241,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.4166666666666667,
+      "index_thumb_gap_mm": 100.5358,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.5,
+      "index_thumb_gap_mm": 84.4742,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.5833333333333334,
+      "index_thumb_gap_mm": 67.2985,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.6666666666666666,
+      "index_thumb_gap_mm": 51.5871,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.75,
+      "index_thumb_gap_mm": 37.7313,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.8333333333333334,
+      "index_thumb_gap_mm": 28.6589,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.9166666666666666,
+      "index_thumb_gap_mm": 24.1631,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 1.0,
+      "index_thumb_gap_mm": 19.665,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.08333333333333333,
+      "index_thumb_gap_mm": 131.7856,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.16666666666666666,
+      "index_thumb_gap_mm": 127.2557,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.25,
+      "index_thumb_gap_mm": 121.2537,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.3333333333333333,
+      "index_thumb_gap_mm": 113.8765,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.4166666666666667,
+      "index_thumb_gap_mm": 105.2528,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.5,
+      "index_thumb_gap_mm": 92.413,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.5833333333333334,
+      "index_thumb_gap_mm": 76.5744,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.6666666666666666,
+      "index_thumb_gap_mm": 59.289,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.75,
+      "index_thumb_gap_mm": 42.4425,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.8333333333333334,
+      "index_thumb_gap_mm": 26.6306,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.9166666666666666,
+      "index_thumb_gap_mm": 12.6468,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 1.0,
+      "index_thumb_gap_mm": 1.0891,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.08333333333333333,
+      "index_thumb_gap_mm": 133.4885,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.16666666666666666,
+      "index_thumb_gap_mm": 131.9795,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.25,
+      "index_thumb_gap_mm": 130.2596,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.3333333333333333,
+      "index_thumb_gap_mm": 128.3377,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.4166666666666667,
+      "index_thumb_gap_mm": 126.2267,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.5,
+      "index_thumb_gap_mm": 123.9428,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.5833333333333334,
+      "index_thumb_gap_mm": 121.505,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.6666666666666666,
+      "index_thumb_gap_mm": 118.9344,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.75,
+      "index_thumb_gap_mm": 116.2544,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.8333333333333334,
+      "index_thumb_gap_mm": 113.4895,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.9166666666666666,
+      "index_thumb_gap_mm": 110.569,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 1.0,
+      "index_thumb_gap_mm": 106.995,
+      "overlaps_mm3": []
+    }
+  ]
+}

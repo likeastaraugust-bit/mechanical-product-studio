@@ -1,0 +1,96 @@
+{
+  "scope": "Readback of DH16-R2 STEP, BOM, robot.zip, poses and review drawings. No project generator imports.",
+  "instances": 99,
+  "stl_files": 81,
+  "joints": {
+    "revolute": 16,
+    "fixed": 70,
+    "continuous": 12
+  },
+  "zero_pose_step_vs_stl": {
+    "bounds_component_mm": {
+      "maximum": 0.0050354,
+      "link": "V1E",
+      "limit": 0.04
+    },
+    "centroid_norm_mm": {
+      "maximum": 0.0008255,
+      "link": "VLid",
+      "limit": 0.02
+    },
+    "relative_volume": {
+      "maximum": 0.0014102,
+      "link": "VLock3",
+      "limit": 0.005
+    }
+  },
+  "channel_envelope_mm": [
+    51,
+    10,
+    10
+  ],
+  "spindle_bushing_radial_gap_mm": 0.01,
+  "pin_to_child_radial_gap_mm": 0.1,
+  "mimic": {
+    "reference_links": [
+      "L1",
+      "R1",
+      "M1",
+      "I1",
+      "T1",
+      "T2"
+    ],
+    "followers": 22,
+    "endpoints": 6,
+    "max_angle_error_rad": 0.0,
+    "coupled_limit_check": true
+  },
+  "endpoint_recheck_from_urdf_and_step": {
+    "open": {
+      "index_thumb_mm": 118.90335
+    },
+    "curl": {
+      "index_thumb_mm": 6.01621
+    },
+    "point": {
+      "index_thumb_mm": 82.52988
+    },
+    "pinch": {
+      "index_thumb_mm": 1.08912
+    },
+    "pen": {
+      "index_thumb_mm": 9.84688,
+      "prop_mm": {
+        "L3": 58.66019,
+        "R3": 56.30185,
+        "M3": 49.5238,
+        "I3": 0.40172,
+        "T4": 0.44529
+      }
+    },
+    "cup": {
+      "index_thumb_mm": 12.71619,
+      "prop_mm": {
+        "L3": 0.59978,
+        "R3": 0.59959,
+        "M3": 0.60025,
+        "I3": 0.59959,
+        "T4": 0.60399
+      }
+    }
+  },
+  "a3_pages": 3,
+  "dxf_r2018_dimensions_mm": [
+    6.0,
+    10.0,
+    10.6,
+    11.5,
+    18.25,
+    48.0,
+    51.0,
+    72.0,
+    86.0
+  ],
+  "limitations": "Geometric readback. Mesh metrics compare bounds, centroid and signed volume, not pointwise identity. Endpoints only. Kinematic URDF omits dynamics and tendon solver. No proof of fit to vendor hardware, motion under load, retention, temperature or manufacture.",
+  "passed": true
+}

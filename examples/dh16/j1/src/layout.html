@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>J1 · 食指同轴关节实验台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b151e;color:#ebf2f6;--a:#84e4d8;--b:#f5ba77;--m:#a9bfce;--l:#283c4b;font:15px/1.6 system-ui,'PingFang SC',sans-serif}button,select,a{font:inherit;color:inherit;cursor:pointer;border:1px solid #365062;background:#1a2b39;text-decoration:none;border-radius:7px;padding:7px 12px;font-size:14px;white-space:nowrap}button:hover,a:hover{border-color:var(--a)}button[aria-pressed=true],.primary{color:#082627;background:var(--a);border-color:var(--a);font-weight:650}button:focus-visible,a:focus-visible{outline:2px solid var(--b)}
+header,nav,.row,.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.row{justify-content:space-between}header{padding:15px 26px;min-height:74px;border-bottom:1px solid var(--l)}header b{font-weight:600;font-size:18px;letter-spacing:.2px}header i{font:bold 19px Menlo,monospace;padding-right:9px;color:var(--a)}
+small,output,.mono{font:12px/1.6 Menlo,monospace;letter-spacing:.6px;color:var(--m)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 338px}
+#stage{position:sticky;top:0;isolation:isolate;min-height:590px;height:calc(100dvh - 75px);overflow:hidden;background:radial-gradient(ellipse at 52% 45%,#34495d,#1b3041 62%,#10202f)}
+#stage:fullscreen{height:100vh}#view,#anno{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none}#anno{pointer-events:none}
+#heading{position:absolute;left:3.4%;top:4%;pointer-events:none}h1,h2,p{margin:0}h1{font-size:clamp(23px,2vw,34px);font-weight:580;letter-spacing:1px}#score{color:var(--a)}.tools{position:absolute;right:3%;top:4%;justify-content:end}.tools button{background:#142637dd;font-size:13px}.tools button[aria-pressed=true]{background:var(--a);color:#10352f}#heading{padding:5px 11px;background:linear-gradient(90deg,#12283abe,transparent);border-radius:6px;text-shadow:0 1px 4px #0c1f2e}.bar{position:absolute;left:3%;right:3%;bottom:3%;border:1px solid #47627784;border-radius:10px;background:#0c1b27ed;padding:13px 17px}input{width:100%;accent-color:var(--a);margin:10px 0 1px;cursor:pointer}output{font-size:14px;color:var(--b)}.bar button,.bar select{padding:5px 13px}.bar p{font-size:12px;margin-top:4px}aside{border-left:1px solid var(--l);padding:20px}section+section{border-top:1px solid var(--l);margin-top:16px;padding-top:16px}
+h2{font-size:16px;letter-spacing:.5px;margin-bottom:8px}p{font-size:13px;color:var(--m);line-height:1.75}b{font-weight:550}#guide{margin-bottom:12px;color:#d4e0e8;font-size:14px}.kpi{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.kpi div{background:#152733;border:1px solid var(--l);border-radius:8px;padding:10px 13px}.kpi b{font:23px/1.45 Menlo,monospace;color:var(--a);display:block}.kpi div:first-child b{color:var(--b)}
+#parts{width:100%;max-width:100%;margin-bottom:8px}.matrix{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:9px 0}.matrix a{text-align:center;font-size:13px;padding:7px 2px}
+#stub{position:absolute;inset:26% 14%;background:#203343;z-index:3;padding:30px}#stub a{display:inline-block;margin-top:12px}
+#mini{display:block;width:100%;height:119px}#pick{color:var(--b);margin-top:5px;min-height:21px}
+#scope{display:block;line-height:1.7;margin-top:10px}
+@media(max-width:1110px){header{padding:12px}.tools{top:auto;bottom:145px;right:3%}.tools button{padding:5px 9px}.bar{padding:10px 11px}.bar button,.bar select{padding:5px 9px}}
+@media(max-width:920px){main{display:block}#stage{position:relative;min-height:440px;height:66svh}aside{padding:16px;border-left:none}header{gap:8px}header b{font-size:16px}header a{font-size:12px;padding:5px 9px}header nav{order:3;width:100%;gap:5px}header nav button{font-size:13px;padding:6px 3px;flex-grow:1}.tools{bottom:108px;gap:4px}.tools button{font-size:11px;padding:5px}#heading{top:3%}h1{font-size:20px}#hint{display:none}.bar{bottom:10px}.bar nav{gap:4px}.bar .row{gap:3px}.bar button,.bar select{font-size:12px;padding:5px 7px}output{font-size:12px}#score{font-size:11px}#mini{height:115px}}
+@media(max-width:460px){.bar output{width:100%;font-size:11px;line-height:1.2}.bar input{margin-top:4px}#stage{height:62svh}.tools{bottom:109px}}
+#stage{container-type:inline-size}
+#pick:empty{display:none}
+#stage[data-hand] #heading{top:2%;left:2%}
+#stage[data-hand] #hint{display:none}
+#stage:not([data-hand]) #handViews{display:none}
+#handViews{position:absolute;inset:73px 0 130px;display:grid;grid-template-columns:54% 43%;align-items:center;pointer-events:none}
+#handArea{height:100%}
+#cutaway{width:100%;max-width:680px;justify-self:center;pointer-events:auto;background:transparent;display:grid;grid-template-columns:minmax(0,1fr);gap:4px;white-space:normal;border:1px solid #6d92a9a8;border-radius:13px;box-shadow:0 15px 42px #0b192747,inset 0 0 55px #0b19274d;padding:12px 0}
+#cutaway:hover,#cutaway:focus-visible{border-color:var(--a)}
+#cutaway .row{padding:0 5%;gap:5px}
+#cutaway b{font-size:16px;letter-spacing:.04em}
+#cutaway .open{color:var(--a);font-size:13px}
+#cutaway small{font-variant-numeric:tabular-nums;font-size:13px;letter-spacing:0}
+#cutaway small:first-child{color:var(--b)}
+#cutaway small:last-child{color:var(--a)}
+#motorArea{width:100%;aspect-ratio:1.65;max-height:max(145px,calc(100dvh - 400px));min-width:0}
+@media(max-width:1110px){#handViews{bottom:165px}#stage[data-hand] .tools{bottom:122px}}
+@media(max-width:920px){#handViews{inset:64px 0 145px}#stage[data-hand] .tools{bottom:109px}#stage[data-hand]{min-height:480px}#motorArea{max-height:max(145px,calc(66svh - 289px))}}
+@container(max-width:740px){
+ #cutaway{padding:8px 0;gap:2px}#cutaway b{font-size:14px}#cutaway small,#cutaway .open{font-size:11px}
+ #cutaway .row{padding:0 4%}#cutaway .expand{display:none}
+}
+@container(max-width:550px){
+ #cutaway b{font-size:13px}#cutaway .angles{display:grid;text-align:left;gap:0}
+ #cutaway small{display:flex;gap:6px;justify-content:space-between}#cutaway .angles{grid-template-columns:minmax(0,1fr)}
+ #cutaway .split{display:none}#stage[data-hand] #pick{font-size:11px}
+}
+</style><body><header><b><i>J1</i> 食指同轴关节</b>
+<nav id="modes"><button>剖视</button><button>齿轮</button><button>分解</button><button>整手屈伸</button><button>装手</button></nav>
+<a href="J1-interface.pdf" target="_blank">接口图 ↗</a></header>
+<main><div id="stage"><canvas id="view" aria-label="同轴模组三维演示"></canvas><svg id="anno"></svg>
+<div id="handViews">
+ <div id="handArea"></div>
+ <button id="cutaway" aria-label="放大同步电机剖面">
+  <span class="row"><b>电机剖面<span class="split"> · 同步</span></b><span class="open"><span class="expand">放大 </span>↗</span></span>
+  <span id="motorArea"></span>
+  <span class="row angles"><small>转子 <span id="motorIn"></span></small><small>指根 <span id="motorOut"></span></small></span>
+ </button>
+</div>
+<div id="heading"><small id="score"></small><h1 id="headingText"></h1><small id="hint">拖动旋转　·　滚轮缩放　·　点选实体</small><div id="pick"></div></div>
+<div class="tools"><button id="cap">合壳</button><button id="auto">轴测</button><button id="end">轴向</button><button id="face">正视</button><button id="labels">标注</button><button id="full">全屏</button></div>
+<div class="bar"><div class="row"><nav><button class="primary" id="play">播放</button><button id="reverse">倒放</button><button id="prev">上一步</button><button id="next">下一步</button><select id="rate" aria-label="播放倍率"><option>0.25×</option><option>0.5×</option><option selected>1×</option><option>2×</option></select></nav><output id="position"></output></div><input id="time" aria-label="动作位置" type="range" min="0" max="1000" value="0"></div>
+<div id="stub" hidden>此视图需要 WebGL 2。可直接观看演示片。<br><a href="J1.mp4">打开视频</a></div></div>
+<aside><section><h2 id="lesson"></h2><p id="guide"></p>
+<div class="kpi"><div><small>转子 · 输入</small><b id="input"></b></div><div><small>指根 · 输出</small><b id="output"></b></div></div>
+<svg id="mini" viewBox="0 0 300 125" aria-label="食指同步侧视图">
+<path d="M12 108H104V84H23Q12 84 12 95Z" stroke="#5b7587" fill="#314c60"/>
+<path d="M104 96H217 M147 96A43 43 0 0 0 115 54" fill="none" stroke="#547084" stroke-dasharray="4,4"/>
+<g transform="translate(104 96) scale(1.03 -1.03)"><g id="finger"><path d="M0 0H39H65H84" fill="none" stroke="#add3dd" stroke-width="9" stroke-linecap="round"/><path d="M70 0H84" stroke="#379288" stroke-width="9" stroke-linecap="round"/><g fill="#112d3c" stroke="#c2d9e2"><circle cx="39" r="4"/><circle cx="65" r="4"/></g></g></g>
+<circle cx="104" cy="96" r="13" fill="#112733" stroke="#7edfd0" stroke-width="2"/><circle cx="104" cy="96" r="6" fill="#edaa53"/>
+<text x="11" y="23" fill="#acc8d6" font-size="12" id="miniText">食指侧视</text></svg>
+<p id="tip"></p></section>
+<section><h2>零件定位</h2><select id="parts" aria-label="零件"></select><p id="detail"></p></section>
+<section><h2>设计资料</h2><div class="matrix">
+<a href="J1-module.step" download>模组 STEP</a><a href="DH16-J1.step" download>装手 STEP</a><a href="J1-interface.dxf" download>接口 DXF</a><a href="J1-robot.zip" download>运动学 URDF</a><a href="BOM.csv" download>分件清单</a><a href="J1.mp4" target="_blank">高清短片 ↗</a></div>
+<p>原创设计样件 · 局部改装</p><small id="scope">仅食指根部主动。其余关节锁定，电子件和轴承为示意。实际扭矩、散热及装配公差待验证。</small></section></aside></main>
+<script>/*THREE*/</script><script>const data=/*PAYLOAD*/;
+/*ENGINE*/
+</script></body></html>

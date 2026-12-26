@@ -1,0 +1,8 @@
+{
+  "name":"J1",
+  "envelope":{"diameter":18.0,"length":19.0,"output_face_diameter":15.0},
+  "interfaces":{"pcd":12.0,"socket_diameter":1.4,"socket_depth":1.2,"ear_bore":1.6,"pin_diameter":1.35,"engagement":1.05},
+  "motion":{"bend_deg":75,"cycle_s":6.6},
+  "motor":{"poles":8,"slots":9,"rotor_radius":4.35,"stator_inner_radius":4.65},
+  "gearing":{"sun":18,"planet":18,"ring":54,"module":0.25,"count":3}
+}

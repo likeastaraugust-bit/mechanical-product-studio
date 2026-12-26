@@ -1,0 +1,153 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DH16 · 灵巧手装配台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f5;color:#173149;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+header{background:#fff;padding:14px 3%;border-bottom:1px solid #d1dfe5}header b{font-size:19px;letter-spacing:-.5px}
+em{font-style:normal;color:#00796f}button,select,a{font:inherit;cursor:pointer;color:inherit;border:1px solid #cfdee4;background:white;border-radius:7px;padding:7px 13px;text-decoration:none;font-weight:550}
+button:hover,a:hover,select:hover{border-color:#06877c}button[aria-pressed=true],.solid{background:#006f68;color:white;border-color:#006f68}
+main{display:grid;grid-template-columns:minmax(0,1fr) 354px;min-height:calc(100dvh - 70px)}
+#stage{position:relative;background:radial-gradient(ellipse at 46% 40%,#fff,#edf4f6 68%,#dde8eb);overflow:hidden;min-height:590px}
+canvas{position:absolute;inset:0;touch-action:none}
+aside{background:white;padding:22px;border-left:1px solid #d4e1e7}
+section+section{border-top:1px solid #dbe4e6;margin-top:18px;padding-top:18px}
+small,.tag{color:#587083;font:12px/1.6 Menlo,monospace;letter-spacing:.7px}
+h1,h2,p{margin:0}h1{font-size:26px;line-height:1.3;margin:6px 0 15px}h2{font-size:16px;margin-bottom:8px}
+p{color:#557082;font-size:14px;margin:9px 0}nav{justify-content:start;gap:6px}
+nav button{font-size:14px;flex:1;padding-inline:3px;white-space:nowrap}
+input{accent-color:#007c70;width:100%;margin:12px 0}#s{width:100%;margin-bottom:8px}
+#meters{display:flex;gap:8px;margin:12px 0}#meters div{flex:1;background:#edf5f5;text-align:center;padding:7px 0;font:13px Menlo,monospace;color:#176a69}
+#title,footer,.views{position:absolute;z-index:1}#title{left:4%;top:4%;pointer-events:none}#title strong{font-size:22px;display:block}footer{bottom:18px;left:4%;right:4%}.views{top:4%;right:3%;display:grid;gap:6px}.views button,footer button{font-size:13px;padding:7px 10px}#tip{max-width:70%;background:#ffffffdd;padding:4px 8px;border-radius:5px}
+a{color:#007269;font-size:14px}#files a{flex:1;text-align:center;padding:6px 4px}
+@media(max-width:780px){main{display:block}#stage{height:58dvh;min-height:390px}header b{font-size:16px}header small{display:none}aside{padding:16px}#title strong{font-size:16px}footer{bottom:8px}#tip{font-size:11px}.views button{font-size:12px;padding:5px}#title small{font-size:10px}}
+</style>
+<header><b><em>DH</em> / 16　灵巧手装配台</b><small>DEXTEROUS HAND STUDIO　 /　 RIGHT · R1</small><a id="atlas" href="atlas.pdf">工程图册 ↗</a></header>
+<main><div id="stage"><div id="title"><small>01　/　KINEMATICS</small><strong id="label">自然张开</strong></div>
+<div class="views"><button id="front">掌面</button><button id="iso">轴测</button><button id="side">侧面</button></div>
+<canvas></canvas><footer><span id="tip">拖动旋转 · 滚轮缩放 · 点选零件</span><button id="reset">复位 ↺</button></footer></div>
+<aside><section><div class="tag">05 DIGITS　·　16 JOINTS</div><h1>右手运动与拆装</h1>
+<nav id="poses"><button>张开</button><button>握拳</button><button>对指</button><button>指向</button></nav>
+<div class="row"><label for="amount">动作幅度</label><em id="percent"></em></div><input id="amount" type="range" min="0" max="100" value="100">
+<div class="row"><button id="play" class="solid">播放动作</button><button id="spread">爆炸分解</button><button id="build">逐步组装</button></div></section>
+<section><div class="row"><h2>分层装配</h2><small id="count"></small></div>
+<div class="row"><button id="prev">上一步</button><button id="next">下一步</button><button id="all">看总装</button></div>
+<p id="instruction"></p></section>
+<section><h2>零件与图号</h2><select id="s" aria-label="零件清单"></select><div class="row" id="files"></div><div id="meters"></div>
+<p id="desc"></p></section>
+<section><small>数字样件 · 运动学示意</small><p>分解位移只表达层级。销轴防脱、驱动、布线和实物行程待设计。尺寸与姿态为原创设计值。</p></section></aside></main>
+<script>/*LIB*/</script>
+<script>
+const data=/*DATA*/, $=s=>document.querySelector(s),C=CAD, scene=new C.Scene(), cam=new C.OrthographicCamera(-1,1,1,-1,.1,3000)
+const canvas=$('canvas'),stage=$('#stage'),renderer=new C.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true})
+renderer.setPixelRatio(Math.min(2,devicePixelRatio))
+const orbit=new C.OrbitControls(cam,canvas)
+orbit.minZoom=.45;orbit.maxZoom=6
+scene.add(new C.HemisphereLight(0xffffff,0xc2cede,2.05))
+for(const [x,y,z,p] of [[2,3,4,2.1],[-3,1,-3,2.4],[1,-2,0,.7]]){
+ const l=new C.DirectionalLight(0xffffff,p);l.position.set(x,y,z);scene.add(l)
+}
+const meshes={},geo={},rads=Math.PI/180,poseKeys=['open','curl','pinch','point'],titles=['自然张开','四指屈曲','拇食对指','食指指向']
+for(const [k,g] of Object.entries(data.mesh)){
+ const raw=C.unzlibSync(Uint8Array.from(atob(g.mesh),x=>x.charCodeAt(0))).slice()
+ const h=geo[k]=new C.BufferGeometry()
+ h.setAttribute('position',new C.BufferAttribute(new Float32Array(raw.buffer,0,g.n),3))
+ h.setIndex(new C.BufferAttribute(new Uint32Array(raw.buffer,4*g.n),1));h.computeVertexNormals()
+}
+for(const r of data.parts){
+ const m=meshes[r.id]=new C.Mesh(geo[r.key],new C.MeshStandardMaterial({color:r.color,metalness:.22,roughness:.47}))
+ m.name=r.id;m.matrixAutoUpdate=false;scene.add(m)
+ const line=new C.LineSegments(new C.EdgesGeometry(geo[r.key],32),new C.LineBasicMaterial({color:0x18344b,transparent:true,opacity:.48}));m.add(line)
+ $('#s').add(new Option(r.id+'　'+r.name+'　 /　'+r.key,r.id))
+}
+let pose=0,value=1,spread=0,step=8,selected='I1',anim=null,mode='motion'
+function resize(){
+ const w=stage.clientWidth,h=stage.clientHeight,k=Math.max((245+spread*105)/h,(282+spread*145)/w)/2
+ cam.left=-k*w;cam.right=k*w;cam.top=k*h;cam.bottom=-k*h;cam.updateProjectionMatrix();renderer.setSize(w,h)
+}
+function camera(x,y,z){
+ cam.zoom=1;orbit.target.set(29,91,18);cam.position.copy(orbit.target).add(new C.Vector3(x,y,z).normalize().multiplyScalar(500));orbit.update();resize()
+}
+camera( .36,.23,1)
+new ResizeObserver(resize).observe(stage)
+const instructions=['以 P00 掌架为基准。腕部四孔朝下，拇指座在右侧。','将五根近端指节的舌片置于掌架叉耳之间，先对齐各孔。','沿五处根部孔轴线穿入 AX 销。相邻孔的装销空间需另行验证。','装第二节，注意拇指 A33 的两端轴线互相垂直。','对正第二组销孔并装销，检查叉口间隙。','装四个长指末节和拇指第三节，核对各指长度。','连接第三组铰链，确认末节能绕销转动。','把 D23 舌片插入拇指 F25 叉口。','装最后一根销。检查全部 16 处转轴与指尖间距。']
+const fileTypes=[] // formats
+function select(id){
+ selected=id;$('#s').value=id
+ const r=data.parts.find(t=>t.id===id)
+ $('#files').innerHTML=fileTypes.map(e=>'<a '+(e==='pdf'?'':'download ')+'href="'+(e==='step'?'parts':'drawings')+'/'+r.key+'.'+e+'">'+e.toUpperCase()+'</a>').join('')
+ $('#desc').textContent=r.id==='P'?'掌架连接五个指根与腕部试验孔。':(r.key==='AX'?'销轴与 '+r.parent+' 同轴，按固定件显示。':'上级 '+r.parent+' · '+r.key+'。上方数值为该指各关节转角。')
+ for(const m of Object.values(meshes))m.material.emissive.setHex(m.name===id?0x613412:0)
+}
+function paint(){
+ $('#title small').textContent=mode==='motion'?'01　/　KINEMATICS':mode==='build'?'02　/　ASSEMBLY':'03　/　EXPLODED'
+ const angles=data.poses[poseKeys[pose]],M=C.Matrix4
+ for(const r of data.parts){
+  const m=meshes[r.id],a=r.limit?angles[r.group][(r.step-1)/2]*value:0
+  m.matrix.makeTranslation(...r.offset).multiply(new M().makeRotationZ(r.rz*rads)).multiply(new M().makeRotationY(r.twist*rads)).multiply(new M().makeRotationX(a*rads))
+  if(r.parent)m.matrix.premultiply(meshes[r.parent].matrix)
+  m.visible=r.step<=step
+  m.matrixWorldNeedsUpdate=true
+ }
+ for(const r of data.parts){
+  if(!r.parent)continue
+  const m=meshes[r.id],t=r.group===4,j=Math.ceil(r.step/2),pin=r.key==='AX'
+  m.matrix.elements[12]+=spread*(t?15*j:(r.group-1.5)*11)
+  m.matrix.elements[13]+=spread*(t?0:16*j)
+  m.matrix.elements[14]+=spread*(pin?37:0)
+ }
+ const f=data.parts.find(r=>r.id===selected).group
+ const out=f<0?[]:angles[f].map(q=>(q*value).toFixed(1)+'°')
+ if($('#meters').dataset.s!==out.join()){
+   $('#meters').dataset.s=out.join();$('#meters').innerHTML=out.map(x=>'<div>'+x+'</div>').join('')
+ }
+ $('#amount').value=Math.round(value*100);$('#percent').textContent=$('#amount').value+'%'
+ $('#label').textContent=mode==='motion'?titles[pose]:mode==='spread'?'爆炸分解':'分层装配 · '+step
+ $('#count').textContent=step+' / 8　·　'+data.parts.filter(r=>r.step<=step).length+' 件'
+ $('#instruction').textContent=mode==='motion'?'选择逐步组装，从掌架开始观察指节和销轴的连接顺序。':mode==='spread'?'橙色销轴沿显示深度偏移，便于逐个辨认。实际穿销沿局部孔轴线。':instructions[step]
+ document.querySelectorAll('#poses button').forEach((b,i)=>b.setAttribute('aria-pressed',mode==='motion'&&pose===i))
+ resize();renderer.render(scene,cam)
+}
+function stop(){anim=null;$('#play').textContent='播放动作';$('#build').textContent='逐步组装'}
+function motion(i,v){mode='motion';step=8;spread=0;pose=i;value=v}
+function assembly(n){
+ mode='build';value=spread=0;step=n
+ if(!meshes[selected]||data.parts.find(r=>r.id===selected).step>step||step===0)select('P')
+}
+function frame(t){
+ if(anim){
+   const z=(t-anim.start)/anim.duration
+   if(anim.type==='loop')motion(pose,(1-Math.cos(z*2*Math.PI))/2)
+   if(anim.type==='build'){const n=Math.min(8,Math.floor(z*9));assembly(n);select(data.parts.find(r=>r.step===n).id);if(z>=1)stop()}
+   else if(anim&&anim.type==='split'){spread=Math.min(1,z);if(z>=1)stop()}
+   else if(anim&&anim.type==='switch'){
+     if(z<.5)motion(anim.old,anim.v*(1-2*z));else motion(anim.next,Math.min(1,2*z-1))
+     if(z>=1)stop()
+   }
+   paint()
+ }
+ requestAnimationFrame(frame)
+}
+orbit.addEventListener('change',()=>renderer.render(scene,cam))
+document.querySelectorAll('#poses button').forEach((b,i)=>b.onclick=()=>{stop();anim={type:'switch',old:pose,next:i,v:value,start:performance.now(),duration:850}})
+$('#amount').oninput=e=>{stop();motion(pose,+e.target.value/100);paint()}
+$('#play').onclick=()=>{if(anim?.type==='loop'){stop();return}stop();anim={type:'loop',start:performance.now(),duration:4000};$('#play').textContent='暂停动作'}
+$('#spread').onclick=()=>{stop();mode='spread';value=0;step=8;anim={type:'split',start:performance.now(),duration:700}}
+$('#build').onclick=()=>{if(anim?.type==='build'){stop();return}stop();anim={type:'build',start:performance.now(),duration:10800};$('#build').textContent='暂停组装'}
+function jump(n){stop();assembly(n);select(data.parts.find(r=>r.step===n).id);paint()}
+$('#prev').onclick=()=>jump(Math.max(0,step-1));$('#next').onclick=()=>jump(Math.min(8,step+1))
+$('#all').onclick=()=>{stop();motion(0,0);paint()}
+$('#front').onclick=()=>camera(0,0,1);$('#side').onclick=()=>camera(1,0,.01);$('#iso').onclick=()=>camera(.65,.35,1)
+$('#reset').onclick=()=>{stop();motion(0,1);camera(.36,.23,1);select('I1');paint()}
+$('#s').onchange=e=>{stop();select(e.target.value);if(!meshes[selected].visible)assembly(8);paint()}
+let down
+canvas.onpointerdown=e=>down=[e.clientX,e.clientY]
+canvas.onpointerup=e=>{
+ if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return
+ const ray=new C.Raycaster(),b=canvas.getBoundingClientRect()
+ ray.setFromCamera({x:2*(e.clientX-b.left)/b.width-1,y:1-2*(e.clientY-b.top)/b.height},cam)
+ const picked=ray.intersectObjects(Object.values(meshes).filter(m=>m.visible),false)[0]
+ if(picked){select(picked.object.name);paint()}
+}
+select(selected);paint();requestAnimationFrame(frame)
+</script></html>

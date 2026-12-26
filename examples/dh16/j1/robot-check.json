@@ -1,0 +1,745 @@
+{
+  "scope": "米制可视网格和运动链。逐件比较解包后的 STL 与 CAD 三角化顶点，各姿态由 URDF 层级变换和独立解析公式交叉校验。误差不表示机械公差。未测试外部模拟器。",
+  "root": "P3",
+  "links": 92,
+  "joints": 91,
+  "independent_joints": [
+    "J_IF3"
+  ],
+  "axis": [
+    1,
+    0,
+    0
+  ],
+  "range_rad": [
+    0.0,
+    1.3089969389957472
+  ],
+  "mesh_units": "m",
+  "joint_counts": {
+    "revolute": 5,
+    "fixed": 86
+  },
+  "mimic": {
+    "J_SHAFT": 4.0,
+    "J_PL1": -3.0,
+    "J_PL2": -3.0,
+    "J_PL3": -3.0
+  },
+  "triangles": 290216,
+  "max_volume_abs_relative_error": 0.0005384271,
+  "max_pose_error_mm": 5.6663e-06,
+  "zero_error_mm": 5.6663e-06,
+  "samples_deg_max_vertex_error_mm": [
+    [
+      0.0,
+      5.6663e-06
+    ],
+    [
+      5.0,
+      5.6663e-06
+    ],
+    [
+      10.0,
+      5.6663e-06
+    ],
+    [
+      15.0,
+      5.6663e-06
+    ],
+    [
+      20.0,
+      5.6663e-06
+    ],
+    [
+      25.0,
+      5.6663e-06
+    ],
+    [
+      30.0,
+      5.6663e-06
+    ],
+    [
+      35.0,
+      5.6663e-06
+    ],
+    [
+      40.0,
+      5.6663e-06
+    ],
+    [
+      45.0,
+      5.6663e-06
+    ],
+    [
+      50.0,
+      5.6663e-06
+    ],
+    [
+      55.0,
+      5.6663e-06
+    ],
+    [
+      60.0,
+      5.6663e-06
+    ],
+    [
+      65.0,
+      5.6663e-06
+    ],
+    [
+      70.0,
+      5.6663e-06
+    ],
+    [
+      75.0,
+      5.6663e-06
+    ]
+  ],
+  "per_link": {
+    "P3": {
+      "triangles": 21328,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 3.61903e-05,
+      "zero_error_mm": 5.371e-06,
+      "max_pose_error_mm": 5.371e-06
+    },
+    "IF3": {
+      "triangles": 11708,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 6.104e-05,
+      "zero_error_mm": 2.2774e-06,
+      "max_pose_error_mm": 2.2774e-06
+    },
+    "SHAFT": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.000414323,
+      "zero_error_mm": 6.829e-07,
+      "max_pose_error_mm": 6.829e-07
+    },
+    "CAP": {
+      "triangles": 2012,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004148845,
+      "zero_error_mm": 8.987e-07,
+      "max_pose_error_mm": 8.987e-07
+    },
+    "SHELL": {
+      "triangles": 6636,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004192603,
+      "zero_error_mm": 1.0191e-06,
+      "max_pose_error_mm": 1.0191e-06
+    },
+    "PCB": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004129713,
+      "zero_error_mm": 9.118e-07,
+      "max_pose_error_mm": 9.118e-07
+    },
+    "ENC": {
+      "triangles": 12,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 8.968e-07,
+      "zero_error_mm": 2.11e-07,
+      "max_pose_error_mm": 2.11e-07
+    },
+    "IC1": {
+      "triangles": 12,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 4.232e-07,
+      "zero_error_mm": 2.564e-07,
+      "max_pose_error_mm": 2.564e-07
+    },
+    "IC2": {
+      "triangles": 12,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 4.43e-08,
+      "zero_error_mm": 7.608e-07,
+      "max_pose_error_mm": 7.608e-07
+    },
+    "IC3": {
+      "triangles": 12,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 4.43e-08,
+      "zero_error_mm": 7.608e-07,
+      "max_pose_error_mm": 7.608e-07
+    },
+    "IC4": {
+      "triangles": 12,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 4.232e-07,
+      "zero_error_mm": 2.564e-07,
+      "max_pose_error_mm": 2.564e-07
+    },
+    "IC5": {
+      "triangles": 12,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 4.43e-08,
+      "zero_error_mm": 7.608e-07,
+      "max_pose_error_mm": 7.608e-07
+    },
+    "IC6": {
+      "triangles": 12,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 4.43e-08,
+      "zero_error_mm": 7.608e-07,
+      "max_pose_error_mm": 7.608e-07
+    },
+    "MAG": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004152693,
+      "zero_error_mm": 5.822e-07,
+      "max_pose_error_mm": 5.822e-07
+    },
+    "END1": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004141371,
+      "zero_error_mm": 8.695e-07,
+      "max_pose_error_mm": 8.695e-07
+    },
+    "J1": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004140468,
+      "zero_error_mm": 6.736e-07,
+      "max_pose_error_mm": 6.736e-07
+    },
+    "J1I": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004142311,
+      "zero_error_mm": 6.665e-07,
+      "max_pose_error_mm": 6.665e-07
+    },
+    "END2": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144037,
+      "zero_error_mm": 8.55e-07,
+      "max_pose_error_mm": 8.55e-07
+    },
+    "J2": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004143134,
+      "zero_error_mm": 6.549e-07,
+      "max_pose_error_mm": 6.549e-07
+    },
+    "J2I": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144978,
+      "zero_error_mm": 6.475e-07,
+      "max_pose_error_mm": 6.475e-07
+    },
+    "W1": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 9.3828e-06,
+      "zero_error_mm": 7.513e-07,
+      "max_pose_error_mm": 7.513e-07
+    },
+    "W2": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 9.234e-06,
+      "zero_error_mm": 1.0431e-06,
+      "max_pose_error_mm": 1.0431e-06
+    },
+    "W3": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 9.4614e-06,
+      "zero_error_mm": 9.544e-07,
+      "max_pose_error_mm": 9.544e-07
+    },
+    "W4": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 8.6721e-06,
+      "zero_error_mm": 8.776e-07,
+      "max_pose_error_mm": 8.776e-07
+    },
+    "W5": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 9.3627e-06,
+      "zero_error_mm": 9.231e-07,
+      "max_pose_error_mm": 9.231e-07
+    },
+    "W6": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 9.3627e-06,
+      "zero_error_mm": 9.231e-07,
+      "max_pose_error_mm": 9.231e-07
+    },
+    "W7": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 8.67e-06,
+      "zero_error_mm": 8.776e-07,
+      "max_pose_error_mm": 8.776e-07
+    },
+    "W8": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 9.4643e-06,
+      "zero_error_mm": 9.544e-07,
+      "max_pose_error_mm": 9.544e-07
+    },
+    "W9": {
+      "triangles": 544,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 9.2332e-06,
+      "zero_error_mm": 1.0431e-06,
+      "max_pose_error_mm": 1.0431e-06
+    },
+    "STATOR": {
+      "triangles": 2064,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003586979,
+      "zero_error_mm": 8.618e-07,
+      "max_pose_error_mm": 8.618e-07
+    },
+    "HUB": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004143636,
+      "zero_error_mm": 6.877e-07,
+      "max_pose_error_mm": 6.877e-07
+    },
+    "PM1": {
+      "triangles": 124,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003865622,
+      "zero_error_mm": 7.148e-07,
+      "max_pose_error_mm": 7.148e-07
+    },
+    "PM2": {
+      "triangles": 124,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003865615,
+      "zero_error_mm": 6.222e-07,
+      "max_pose_error_mm": 6.222e-07
+    },
+    "PM3": {
+      "triangles": 124,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003865622,
+      "zero_error_mm": 7.148e-07,
+      "max_pose_error_mm": 7.148e-07
+    },
+    "PM4": {
+      "triangles": 124,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003865615,
+      "zero_error_mm": 6.222e-07,
+      "max_pose_error_mm": 6.222e-07
+    },
+    "PM5": {
+      "triangles": 124,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003865622,
+      "zero_error_mm": 7.148e-07,
+      "max_pose_error_mm": 7.148e-07
+    },
+    "PM6": {
+      "triangles": 124,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003865615,
+      "zero_error_mm": 6.222e-07,
+      "max_pose_error_mm": 6.222e-07
+    },
+    "PM7": {
+      "triangles": 124,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003865622,
+      "zero_error_mm": 7.148e-07,
+      "max_pose_error_mm": 7.148e-07
+    },
+    "PM8": {
+      "triangles": 124,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0003865615,
+      "zero_error_mm": 6.222e-07,
+      "max_pose_error_mm": 6.222e-07
+    },
+    "RING": {
+      "triangles": 8140,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0005343697,
+      "zero_error_mm": 1.0718e-06,
+      "max_pose_error_mm": 1.0718e-06
+    },
+    "SUN": {
+      "triangles": 13684,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0005384271,
+      "zero_error_mm": 8.186e-07,
+      "max_pose_error_mm": 8.186e-07
+    },
+    "PL1": {
+      "triangles": 13746,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0005243216,
+      "zero_error_mm": 8.186e-07,
+      "max_pose_error_mm": 8.186e-07
+    },
+    "PL2": {
+      "triangles": 13596,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0005253311,
+      "zero_error_mm": 8.685e-07,
+      "max_pose_error_mm": 8.685e-07
+    },
+    "PL3": {
+      "triangles": 13646,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0005267541,
+      "zero_error_mm": 8.552e-07,
+      "max_pose_error_mm": 8.552e-07
+    },
+    "PIN1": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.000414232,
+      "zero_error_mm": 7.48e-07,
+      "max_pose_error_mm": 7.48e-07
+    },
+    "PIN2": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144119,
+      "zero_error_mm": 7.036e-07,
+      "max_pose_error_mm": 7.036e-07
+    },
+    "PIN3": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144119,
+      "zero_error_mm": 7.036e-07,
+      "max_pose_error_mm": 7.036e-07
+    },
+    "CARRIER": {
+      "triangles": 3548,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004145026,
+      "zero_error_mm": 7.683e-07,
+      "max_pose_error_mm": 7.683e-07
+    },
+    "BOSS": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004143759,
+      "zero_error_mm": 6.86e-07,
+      "max_pose_error_mm": 6.86e-07
+    },
+    "SEAT": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144072,
+      "zero_error_mm": 8.793e-07,
+      "max_pose_error_mm": 8.793e-07
+    },
+    "BRGO": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144788,
+      "zero_error_mm": 7.36e-07,
+      "max_pose_error_mm": 7.36e-07
+    },
+    "BRGI": {
+      "triangles": 1008,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.00041453,
+      "zero_error_mm": 8.195e-07,
+      "max_pose_error_mm": 8.195e-07
+    },
+    "FLANGE": {
+      "triangles": 4028,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004145475,
+      "zero_error_mm": 8.685e-07,
+      "max_pose_error_mm": 8.685e-07
+    },
+    "FIXEAR": {
+      "triangles": 2820,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 5.81508e-05,
+      "zero_error_mm": 1.5688e-06,
+      "max_pose_error_mm": 1.5688e-06
+    },
+    "K1": {
+      "triangles": 1028,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.000430993,
+      "zero_error_mm": 8.754e-07,
+      "max_pose_error_mm": 8.754e-07
+    },
+    "K2": {
+      "triangles": 1028,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004311312,
+      "zero_error_mm": 8.647e-07,
+      "max_pose_error_mm": 8.647e-07
+    },
+    "K3": {
+      "triangles": 1028,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004311312,
+      "zero_error_mm": 8.647e-07,
+      "max_pose_error_mm": 8.647e-07
+    },
+    "U1": {
+      "triangles": 1028,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.000430993,
+      "zero_error_mm": 8.754e-07,
+      "max_pose_error_mm": 8.754e-07
+    },
+    "U2": {
+      "triangles": 1028,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004311312,
+      "zero_error_mm": 8.647e-07,
+      "max_pose_error_mm": 8.647e-07
+    },
+    "U3": {
+      "triangles": 1028,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004311312,
+      "zero_error_mm": 8.647e-07,
+      "max_pose_error_mm": 8.647e-07
+    },
+    "Z1": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144502,
+      "zero_error_mm": 1.3924e-06,
+      "max_pose_error_mm": 1.3924e-06
+    },
+    "Z2": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004147296,
+      "zero_error_mm": 1.4093e-06,
+      "max_pose_error_mm": 1.4093e-06
+    },
+    "L1": {
+      "triangles": 7816,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 7.60688e-05,
+      "zero_error_mm": 4.1106e-06,
+      "max_pose_error_mm": 4.1106e-06
+    },
+    "L1p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144935,
+      "zero_error_mm": 1.5267e-06,
+      "max_pose_error_mm": 1.5267e-06
+    },
+    "L2": {
+      "triangles": 7816,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0001055798,
+      "zero_error_mm": 4.465e-06,
+      "max_pose_error_mm": 4.465e-06
+    },
+    "L2p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144693,
+      "zero_error_mm": 2.6373e-06,
+      "max_pose_error_mm": 2.6373e-06
+    },
+    "L3": {
+      "triangles": 10384,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0001651663,
+      "zero_error_mm": 5.6663e-06,
+      "max_pose_error_mm": 5.6663e-06
+    },
+    "L3p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004143717,
+      "zero_error_mm": 2.5396e-06,
+      "max_pose_error_mm": 2.5396e-06
+    },
+    "R1": {
+      "triangles": 7816,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 6.23558e-05,
+      "zero_error_mm": 2.7284e-06,
+      "max_pose_error_mm": 2.7284e-06
+    },
+    "R1p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144935,
+      "zero_error_mm": 1.4167e-06,
+      "max_pose_error_mm": 1.4167e-06
+    },
+    "R2": {
+      "triangles": 7816,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 8.95908e-05,
+      "zero_error_mm": 4.2746e-06,
+      "max_pose_error_mm": 4.2746e-06
+    },
+    "R2p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004143471,
+      "zero_error_mm": 2.4677e-06,
+      "max_pose_error_mm": 2.4677e-06
+    },
+    "R3": {
+      "triangles": 10384,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0001555467,
+      "zero_error_mm": 4.6986e-06,
+      "max_pose_error_mm": 4.6986e-06
+    },
+    "R3p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004145915,
+      "zero_error_mm": 4.2321e-06,
+      "max_pose_error_mm": 4.2321e-06
+    },
+    "M1": {
+      "triangles": 7816,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 5.88111e-05,
+      "zero_error_mm": 2.3146e-06,
+      "max_pose_error_mm": 2.3146e-06
+    },
+    "M1p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004143253,
+      "zero_error_mm": 8.856e-07,
+      "max_pose_error_mm": 8.856e-07
+    },
+    "M2": {
+      "triangles": 7816,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 8.09391e-05,
+      "zero_error_mm": 4.1169e-06,
+      "max_pose_error_mm": 4.1169e-06
+    },
+    "M2p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004142034,
+      "zero_error_mm": 2.2699e-06,
+      "max_pose_error_mm": 2.2699e-06
+    },
+    "M3": {
+      "triangles": 10384,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.000151341,
+      "zero_error_mm": 4.1636e-06,
+      "max_pose_error_mm": 4.1636e-06
+    },
+    "M3p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144857,
+      "zero_error_mm": 4.1707e-06,
+      "max_pose_error_mm": 4.1707e-06
+    },
+    "I2": {
+      "triangles": 7816,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 8.95926e-05,
+      "zero_error_mm": 4.0019e-06,
+      "max_pose_error_mm": 4.0019e-06
+    },
+    "I2p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004142349,
+      "zero_error_mm": 2.1019e-06,
+      "max_pose_error_mm": 2.1019e-06
+    },
+    "I3": {
+      "triangles": 10384,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0001555201,
+      "zero_error_mm": 4.1472e-06,
+      "max_pose_error_mm": 4.1472e-06
+    },
+    "I3p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004144794,
+      "zero_error_mm": 4.0298e-06,
+      "max_pose_error_mm": 4.0298e-06
+    },
+    "T1": {
+      "triangles": 12296,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 7.38835e-05,
+      "zero_error_mm": 3.153e-06,
+      "max_pose_error_mm": 3.153e-06
+    },
+    "T1p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.000414393,
+      "zero_error_mm": 1.9973e-06,
+      "max_pose_error_mm": 1.9973e-06
+    },
+    "T2": {
+      "triangles": 12296,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0001030221,
+      "zero_error_mm": 4.7117e-06,
+      "max_pose_error_mm": 4.7117e-06
+    },
+    "T2p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004142614,
+      "zero_error_mm": 3.0889e-06,
+      "max_pose_error_mm": 3.0889e-06
+    },
+    "T3": {
+      "triangles": 7816,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 9.30028e-05,
+      "zero_error_mm": 4.8524e-06,
+      "max_pose_error_mm": 4.8524e-06
+    },
+    "T3p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004143833,
+      "zero_error_mm": 4.3949e-06,
+      "max_pose_error_mm": 4.3949e-06
+    },
+    "T4": {
+      "triangles": 10384,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0001602597,
+      "zero_error_mm": 4.6856e-06,
+      "max_pose_error_mm": 4.6856e-06
+    },
+    "T4p": {
+      "triangles": 500,
+      "watertight_oriented": true,
+      "volume_abs_relative_error": 0.0004145841,
+      "zero_error_mm": 4.6229e-06,
+      "max_pose_error_mm": 4.6229e-06
+    }
+  }
+}

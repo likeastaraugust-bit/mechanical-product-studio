@@ -1,0 +1,627 @@
+{
+  "passed": true,
+  "hand_instances": 33,
+  "drive_instances": 66,
+  "channel_order": [
+    "L",
+    "R",
+    "M",
+    "I",
+    "T1",
+    "T2–4"
+  ],
+  "amplitudes": {
+    "open": [
+      0.17,
+      0.14,
+      0.105,
+      0.08,
+      33,
+      0.36
+    ],
+    "curl": [
+      1.32,
+      1.31,
+      1.3,
+      1.29,
+      89,
+      0.87
+    ],
+    "point": [
+      1.3,
+      1.3,
+      1.3,
+      0,
+      88,
+      1.04
+    ],
+    "pinch": [
+      0.25,
+      0.36,
+      0.49,
+      1.0,
+      75.6,
+      1.0
+    ],
+    "pen": [
+      0.3,
+      0.4,
+      0.5,
+      0.935,
+      83,
+      0.81475
+    ],
+    "cup": [
+      0.78362,
+      0.90953,
+      0.96927,
+      0.90953,
+      80,
+      0.805
+    ]
+  },
+  "long_ratio_deg": [
+    44.1,
+    64.8,
+    36.0
+  ],
+  "thumb_flex_ratio_deg": [
+    46.8,
+    40.5,
+    36.0
+  ],
+  "moment_arm_mm": 4.5,
+  "spool_radius_mm": 4.0,
+  "method": "Reference STEP solids + stationary drive B-reps. AABB rejection, OCC common volume, relative-transform cache. OCC closest distances to fixed solid cylinder envelopes.",
+  "scope": "Zero to open, open to each other target. Uniform angle fractions including endpoints. Reverse follows the same path. Props present only on their own open-to-target segments.",
+  "limits": "Discrete nominal samples only. Excludes drive internal pairs, palm-to-drive fit (drive-check.json), spool motion, tendons, loads, tolerances, assembly paths and continuous collision guarantees. Fixed coupling and constant moment arm are targets, not a solved transmission. Gaps do not establish grip or stability.",
+  "intervals_per_segment": 12,
+  "samples_checked": 78,
+  "pairs_per_sample": 2640,
+  "unique_intersections": 2198,
+  "common_volume_threshold_mm3": 0.0001,
+  "near_target_checks": {
+    "pinch": true,
+    "cup": true,
+    "pen": true
+  },
+  "target_definition": "Positive gaps: pinch I3–T4 below 1.5 mm, pen I3 and T4 below 1 mm, cup all five tips below 1 mm. Visualization targets only.",
+  "endpoints": {
+    "open": {
+      "index_thumb_mm": 118.90335,
+      "ideal_stroke_mm_from_zero": [
+        1.9347,
+        1.5933,
+        1.1949,
+        0.9104,
+        2.5918,
+        3.4862
+      ]
+    },
+    "curl": {
+      "index_thumb_mm": 6.01621,
+      "ideal_stroke_mm_from_zero": [
+        15.0222,
+        14.9083,
+        14.7945,
+        14.6807,
+        6.99,
+        8.425
+      ]
+    },
+    "point": {
+      "index_thumb_mm": 82.52988,
+      "ideal_stroke_mm_from_zero": [
+        14.7945,
+        14.7945,
+        14.7945,
+        0.0,
+        6.9115,
+        10.0713
+      ]
+    },
+    "pinch": {
+      "index_thumb_mm": 1.08912,
+      "ideal_stroke_mm_from_zero": [
+        2.8451,
+        4.097,
+        5.5764,
+        11.3804,
+        5.9376,
+        9.684
+      ],
+      "closest_points_mm": {
+        "I3": [
+          37.793964,
+          87.90913,
+          68.302137
+        ],
+        "T4": [
+          37.900684,
+          87.022356,
+          68.925372
+        ]
+      }
+    },
+    "pen": {
+      "index_thumb_mm": 9.84688,
+      "ideal_stroke_mm_from_zero": [
+        3.4141,
+        4.5522,
+        5.6902,
+        10.6407,
+        6.5188,
+        7.89
+      ],
+      "tip_to_prop_mm": {
+        "L3": 58.66019,
+        "R3": 56.30185,
+        "M3": 49.5238,
+        "I3": 0.40172,
+        "T4": 0.44529
+      }
+    },
+    "cup": {
+      "index_thumb_mm": 12.71619,
+      "ideal_stroke_mm_from_zero": [
+        8.9179,
+        10.3508,
+        11.0307,
+        10.3508,
+        6.2832,
+        7.7956
+      ],
+      "tip_to_prop_mm": {
+        "L3": 0.59978,
+        "R3": 0.59959,
+        "M3": 0.60025,
+        "I3": 0.59959,
+        "T4": 0.60399
+      }
+    }
+  },
+  "samples": [
+    {
+      "pose": "open",
+      "fraction": 0.0,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.08333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.16666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.25,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.33333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.41666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.5,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.58333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.66666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.75,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.83333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 0.91666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "open",
+      "fraction": 1.0,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.0,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.08333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.16666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.25,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.33333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.41666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.5,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.58333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.66666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.75,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.83333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 0.91666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "curl",
+      "fraction": 1.0,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.0,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.08333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.16666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.25,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.33333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.41666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.5,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.58333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.66666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.75,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.83333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 0.91666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "point",
+      "fraction": 1.0,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.0,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.08333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.16666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.25,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.33333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.41666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.5,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.58333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.66666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.75,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.83333333,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 0.91666667,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pinch",
+      "fraction": 1.0,
+      "overlaps_mm3": []
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.0,
+      "overlaps_mm3": [],
+      "prop_min_mm": 48.00665,
+      "nearest": "T3"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.08333333,
+      "overlaps_mm3": [],
+      "prop_min_mm": 42.73681,
+      "nearest": "T3"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.16666667,
+      "overlaps_mm3": [],
+      "prop_min_mm": 37.12501,
+      "nearest": "T3"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.25,
+      "overlaps_mm3": [],
+      "prop_min_mm": 30.69481,
+      "nearest": "T4"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.33333333,
+      "overlaps_mm3": [],
+      "prop_min_mm": 23.95032,
+      "nearest": "T4"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.41666667,
+      "overlaps_mm3": [],
+      "prop_min_mm": 17.52086,
+      "nearest": "T4"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.5,
+      "overlaps_mm3": [],
+      "prop_min_mm": 12.00906,
+      "nearest": "T4"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.58333333,
+      "overlaps_mm3": [],
+      "prop_min_mm": 8.42282,
+      "nearest": "T4"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.66666667,
+      "overlaps_mm3": [],
+      "prop_min_mm": 6.14064,
+      "nearest": "T4"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.75,
+      "overlaps_mm3": [],
+      "prop_min_mm": 4.24006,
+      "nearest": "T3"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.83333333,
+      "overlaps_mm3": [],
+      "prop_min_mm": 3.2105,
+      "nearest": "T3"
+    },
+    {
+      "pose": "pen",
+      "fraction": 0.91666667,
+      "overlaps_mm3": [],
+      "prop_min_mm": 2.20267,
+      "nearest": "T4"
+    },
+    {
+      "pose": "pen",
+      "fraction": 1.0,
+      "overlaps_mm3": [],
+      "prop_min_mm": 0.40172,
+      "nearest": "I3"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.0,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.08333333,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.16666667,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.25,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.33333333,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.41666667,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.5,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.58333333,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.66666667,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.75,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.67424,
+      "nearest": "P"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.83333333,
+      "overlaps_mm3": [],
+      "prop_min_mm": 5.5387,
+      "nearest": "M1"
+    },
+    {
+      "pose": "cup",
+      "fraction": 0.91666667,
+      "overlaps_mm3": [],
+      "prop_min_mm": 4.56751,
+      "nearest": "M1"
+    },
+    {
+      "pose": "cup",
+      "fraction": 1.0,
+      "overlaps_mm3": [],
+      "prop_min_mm": 0.59959,
+      "nearest": "I3"
+    }
+  ]
+}

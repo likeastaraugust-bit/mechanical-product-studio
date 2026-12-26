@@ -1,0 +1,690 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="DH16">
+  <link name="P">
+    <visual>
+      <geometry>
+        <mesh filename="parts/P00.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_P">
+        <color rgba="0.13725490196078433 0.2784313725490196 0.3803921568627451 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/P00.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L1">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F31.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_L1">
+        <color rgba="0.7764705882352941 0.8352941176470589 0.8745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F31.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_L1" type="revolute">
+    <parent link="P" />
+    <child link="L1" />
+    <origin xyz="-0.033 0.086 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="L1p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_L1p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_L1p" type="fixed">
+    <parent link="L1" />
+    <child link="L1p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="L2">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F22.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_L2">
+        <color rgba="0.596078431372549 0.7176470588235294 0.807843137254902 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F22.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_L2" type="revolute">
+    <parent link="L1" />
+    <child link="L2" />
+    <origin xyz="0.0 0.031 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="L2p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_L2p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_L2p" type="fixed">
+    <parent link="L2" />
+    <child link="L2p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="L3">
+    <visual>
+      <geometry>
+        <mesh filename="parts/D22.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_L3">
+        <color rgba="0.0 0.5294117647058824 0.5019607843137255 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/D22.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_L3" type="revolute">
+    <parent link="L2" />
+    <child link="L3" />
+    <origin xyz="0.0 0.022 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="L3p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_L3p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_L3p" type="fixed">
+    <parent link="L3" />
+    <child link="L3p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="R1">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F39.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_R1">
+        <color rgba="0.7764705882352941 0.8352941176470589 0.8745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F39.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_R1" type="revolute">
+    <parent link="P" />
+    <child link="R1" />
+    <origin xyz="-0.011 0.086 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="R1p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_R1p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_R1p" type="fixed">
+    <parent link="R1" />
+    <child link="R1p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="R2">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F26.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_R2">
+        <color rgba="0.596078431372549 0.7176470588235294 0.807843137254902 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F26.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_R2" type="revolute">
+    <parent link="R1" />
+    <child link="R2" />
+    <origin xyz="0.0 0.039 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="R2p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_R2p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_R2p" type="fixed">
+    <parent link="R2" />
+    <child link="R2p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="R3">
+    <visual>
+      <geometry>
+        <mesh filename="parts/D24.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_R3">
+        <color rgba="0.0 0.5294117647058824 0.5019607843137255 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/D24.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_R3" type="revolute">
+    <parent link="R2" />
+    <child link="R3" />
+    <origin xyz="0.0 0.026 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="R3p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_R3p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_R3p" type="fixed">
+    <parent link="R3" />
+    <child link="R3p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="M1">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F42.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_M1">
+        <color rgba="0.7764705882352941 0.8352941176470589 0.8745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F42.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_M1" type="revolute">
+    <parent link="P" />
+    <child link="M1" />
+    <origin xyz="0.011 0.086 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="M1p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_M1p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_M1p" type="fixed">
+    <parent link="M1" />
+    <child link="M1p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="M2">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F29.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_M2">
+        <color rgba="0.596078431372549 0.7176470588235294 0.807843137254902 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F29.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_M2" type="revolute">
+    <parent link="M1" />
+    <child link="M2" />
+    <origin xyz="0.0 0.042 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="M2p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_M2p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_M2p" type="fixed">
+    <parent link="M2" />
+    <child link="M2p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="M3">
+    <visual>
+      <geometry>
+        <mesh filename="parts/D25.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_M3">
+        <color rgba="0.0 0.5294117647058824 0.5019607843137255 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/D25.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_M3" type="revolute">
+    <parent link="M2" />
+    <child link="M3" />
+    <origin xyz="0.0 0.029 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="M3p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_M3p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_M3p" type="fixed">
+    <parent link="M3" />
+    <child link="M3p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="I1">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F39.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_I1">
+        <color rgba="0.7764705882352941 0.8352941176470589 0.8745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F39.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_I1" type="revolute">
+    <parent link="P" />
+    <child link="I1" />
+    <origin xyz="0.033 0.086 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="I1p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_I1p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_I1p" type="fixed">
+    <parent link="I1" />
+    <child link="I1p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="I2">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F26.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_I2">
+        <color rgba="0.596078431372549 0.7176470588235294 0.807843137254902 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F26.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_I2" type="revolute">
+    <parent link="I1" />
+    <child link="I2" />
+    <origin xyz="0.0 0.039 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="I2p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_I2p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_I2p" type="fixed">
+    <parent link="I2" />
+    <child link="I2p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="I3">
+    <visual>
+      <geometry>
+        <mesh filename="parts/D24.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_I3">
+        <color rgba="0.0 0.5294117647058824 0.5019607843137255 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/D24.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_I3" type="revolute">
+    <parent link="I2" />
+    <child link="I3" />
+    <origin xyz="0.0 0.026 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="I3p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_I3p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_I3p" type="fixed">
+    <parent link="I3" />
+    <child link="I3p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="T1">
+    <visual>
+      <geometry>
+        <mesh filename="parts/A33.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_T1">
+        <color rgba="0.7764705882352941 0.8352941176470589 0.8745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/A33.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_T1" type="revolute">
+    <parent link="P" />
+    <child link="T1" />
+    <origin xyz="0.056 0.045 0.0" rpy="0 0.0 -1.5707963267948966" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="T1p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_T1p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_T1p" type="fixed">
+    <parent link="T1" />
+    <child link="T1p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="T2">
+    <visual>
+      <geometry>
+        <mesh filename="parts/B23.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_T2">
+        <color rgba="0.596078431372549 0.7176470588235294 0.807843137254902 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/B23.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_T2" type="revolute">
+    <parent link="T1" />
+    <child link="T2" />
+    <origin xyz="0.0 0.033 0.0" rpy="0 -1.5707963267948966 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="T2p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_T2p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_T2p" type="fixed">
+    <parent link="T2" />
+    <child link="T2p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="T3">
+    <visual>
+      <geometry>
+        <mesh filename="parts/F25.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_T3">
+        <color rgba="0.06274509803921569 0.4980392156862745 0.5294117647058824 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/F25.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_T3" type="revolute">
+    <parent link="T2" />
+    <child link="T3" />
+    <origin xyz="0.0 0.023 0.0" rpy="0 1.5707963267948966 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="T3p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_T3p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_T3p" type="fixed">
+    <parent link="T3" />
+    <child link="T3p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+  <link name="T4">
+    <visual>
+      <geometry>
+        <mesh filename="parts/D23.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_T4">
+        <color rgba="0.0 0.5294117647058824 0.5019607843137255 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/D23.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_T4" type="revolute">
+    <parent link="T3" />
+    <child link="T4" />
+    <origin xyz="0.0 0.025 0.0" rpy="0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0" velocity="0" />
+  </joint>
+  <link name="T4p">
+    <visual>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="mat_T4p">
+        <color rgba="0.9294117647058824 0.5647058823529412 0.20784313725490197 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="parts/AX.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J_T4p" type="fixed">
+    <parent link="T4" />
+    <child link="T4p" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0.0 0.0" />
+  </joint>
+</robot>

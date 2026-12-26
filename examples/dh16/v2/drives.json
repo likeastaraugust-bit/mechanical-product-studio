@@ -1,0 +1,854 @@
+[
+  {
+    "id": "VBase",
+    "name": "分体驱动托架",
+    "color": "#203B4D",
+    "kind": "tray",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      -12
+    ]
+  },
+  {
+    "id": "VPlate1",
+    "name": "掌侧夹条 1",
+    "color": "#5A798A",
+    "kind": "tray",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      13
+    ]
+  },
+  {
+    "id": "VClamp1",
+    "name": "夹条锁紧件 1",
+    "color": "#B4C6CE",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      40
+    ]
+  },
+  {
+    "id": "VPlate2",
+    "name": "掌侧夹条 2",
+    "color": "#5A798A",
+    "kind": "tray",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      13
+    ]
+  },
+  {
+    "id": "VClamp2",
+    "name": "夹条锁紧件 2",
+    "color": "#B4C6CE",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      40
+    ]
+  },
+  {
+    "id": "VPlate3",
+    "name": "掌侧夹条 3",
+    "color": "#5A798A",
+    "kind": "tray",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      13
+    ]
+  },
+  {
+    "id": "VClamp3",
+    "name": "夹条锁紧件 3",
+    "color": "#B4C6CE",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      40
+    ]
+  },
+  {
+    "id": "VPlate4",
+    "name": "掌侧夹条 4",
+    "color": "#5A798A",
+    "kind": "tray",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      13
+    ]
+  },
+  {
+    "id": "VClamp4",
+    "name": "夹条锁紧件 4",
+    "color": "#B4C6CE",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      40
+    ]
+  },
+  {
+    "id": "V1E",
+    "name": "小指 · 磁编码器包络",
+    "color": "#175365",
+    "kind": "encoder",
+    "channel": 0,
+    "move": [
+      16,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V1M",
+    "name": "小指 · 无刷电机包络",
+    "color": "#A1B4C0",
+    "kind": "motor",
+    "channel": 0,
+    "move": [
+      0,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V1G",
+    "name": "小指 · 四级行星减速器包络",
+    "color": "#526C80",
+    "kind": "gear",
+    "channel": 0,
+    "move": [
+      -12,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V1S",
+    "name": "小指 · 联轴及支承芯轴",
+    "color": "#D2DDEA",
+    "kind": "rotor",
+    "channel": 0,
+    "move": [
+      -17,
+      0,
+      -24
+    ],
+    "spin": [
+      -32.0,
+      66.25,
+      -17.5
+    ]
+  },
+  {
+    "id": "V1B1",
+    "name": "小指 · 内侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 0,
+    "move": [
+      -22,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V1W",
+    "name": "小指 · 卷线轮",
+    "color": "#F37C25",
+    "kind": "rotor",
+    "channel": 0,
+    "move": [
+      -29,
+      0,
+      -24
+    ],
+    "spin": [
+      -32.0,
+      66.25,
+      -17.5
+    ]
+  },
+  {
+    "id": "V1B2",
+    "name": "小指 · 外侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 0,
+    "move": [
+      -36,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V1F",
+    "name": "小指 · 引线接出区",
+    "color": "#E2A243",
+    "kind": "board",
+    "channel": 0,
+    "move": [
+      21,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V2E",
+    "name": "无名指 · 磁编码器包络",
+    "color": "#175365",
+    "kind": "encoder",
+    "channel": 1,
+    "move": [
+      16,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V2M",
+    "name": "无名指 · 无刷电机包络",
+    "color": "#A1B4C0",
+    "kind": "motor",
+    "channel": 1,
+    "move": [
+      0,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V2G",
+    "name": "无名指 · 四级行星减速器包络",
+    "color": "#526C80",
+    "kind": "gear",
+    "channel": 1,
+    "move": [
+      -12,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V2S",
+    "name": "无名指 · 联轴及支承芯轴",
+    "color": "#D2DDEA",
+    "kind": "rotor",
+    "channel": 1,
+    "move": [
+      -17,
+      0,
+      -24
+    ],
+    "spin": [
+      -32.0,
+      54.75,
+      -17.5
+    ]
+  },
+  {
+    "id": "V2B1",
+    "name": "无名指 · 内侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 1,
+    "move": [
+      -22,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V2W",
+    "name": "无名指 · 卷线轮",
+    "color": "#F37C25",
+    "kind": "rotor",
+    "channel": 1,
+    "move": [
+      -29,
+      0,
+      -24
+    ],
+    "spin": [
+      -32.0,
+      54.75,
+      -17.5
+    ]
+  },
+  {
+    "id": "V2B2",
+    "name": "无名指 · 外侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 1,
+    "move": [
+      -36,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V2F",
+    "name": "无名指 · 引线接出区",
+    "color": "#E2A243",
+    "kind": "board",
+    "channel": 1,
+    "move": [
+      21,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V3E",
+    "name": "中指 · 磁编码器包络",
+    "color": "#175365",
+    "kind": "encoder",
+    "channel": 2,
+    "move": [
+      16,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V3M",
+    "name": "中指 · 无刷电机包络",
+    "color": "#A1B4C0",
+    "kind": "motor",
+    "channel": 2,
+    "move": [
+      0,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V3G",
+    "name": "中指 · 四级行星减速器包络",
+    "color": "#526C80",
+    "kind": "gear",
+    "channel": 2,
+    "move": [
+      -12,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V3S",
+    "name": "中指 · 联轴及支承芯轴",
+    "color": "#D2DDEA",
+    "kind": "rotor",
+    "channel": 2,
+    "move": [
+      -17,
+      0,
+      -24
+    ],
+    "spin": [
+      -32.0,
+      43.25,
+      -17.5
+    ]
+  },
+  {
+    "id": "V3B1",
+    "name": "中指 · 内侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 2,
+    "move": [
+      -22,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V3W",
+    "name": "中指 · 卷线轮",
+    "color": "#F37C25",
+    "kind": "rotor",
+    "channel": 2,
+    "move": [
+      -29,
+      0,
+      -24
+    ],
+    "spin": [
+      -32.0,
+      43.25,
+      -17.5
+    ]
+  },
+  {
+    "id": "V3B2",
+    "name": "中指 · 外侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 2,
+    "move": [
+      -36,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V3F",
+    "name": "中指 · 引线接出区",
+    "color": "#E2A243",
+    "kind": "board",
+    "channel": 2,
+    "move": [
+      21,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V4E",
+    "name": "食指 · 磁编码器包络",
+    "color": "#175365",
+    "kind": "encoder",
+    "channel": 3,
+    "move": [
+      -16,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V4M",
+    "name": "食指 · 无刷电机包络",
+    "color": "#A1B4C0",
+    "kind": "motor",
+    "channel": 3,
+    "move": [
+      0,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V4G",
+    "name": "食指 · 四级行星减速器包络",
+    "color": "#526C80",
+    "kind": "gear",
+    "channel": 3,
+    "move": [
+      12,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V4S",
+    "name": "食指 · 联轴及支承芯轴",
+    "color": "#D2DDEA",
+    "kind": "rotor",
+    "channel": 3,
+    "move": [
+      17,
+      0,
+      -24
+    ],
+    "spin": [
+      32.0,
+      31.75,
+      -17.5
+    ]
+  },
+  {
+    "id": "V4B1",
+    "name": "食指 · 内侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 3,
+    "move": [
+      22,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V4W",
+    "name": "食指 · 卷线轮",
+    "color": "#F37C25",
+    "kind": "rotor",
+    "channel": 3,
+    "move": [
+      29,
+      0,
+      -24
+    ],
+    "spin": [
+      32.0,
+      31.75,
+      -17.5
+    ]
+  },
+  {
+    "id": "V4B2",
+    "name": "食指 · 外侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 3,
+    "move": [
+      36,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V4F",
+    "name": "食指 · 引线接出区",
+    "color": "#E2A243",
+    "kind": "board",
+    "channel": 3,
+    "move": [
+      -21,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V5E",
+    "name": "拇指对掌 · 磁编码器包络",
+    "color": "#175365",
+    "kind": "encoder",
+    "channel": 4,
+    "move": [
+      -16,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V5M",
+    "name": "拇指对掌 · 无刷电机包络",
+    "color": "#A1B4C0",
+    "kind": "motor",
+    "channel": 4,
+    "move": [
+      0,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V5G",
+    "name": "拇指对掌 · 四级行星减速器包络",
+    "color": "#526C80",
+    "kind": "gear",
+    "channel": 4,
+    "move": [
+      12,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V5S",
+    "name": "拇指对掌 · 联轴及支承芯轴",
+    "color": "#D2DDEA",
+    "kind": "rotor",
+    "channel": 4,
+    "move": [
+      17,
+      0,
+      -24
+    ],
+    "spin": [
+      32.0,
+      20.25,
+      -17.5
+    ]
+  },
+  {
+    "id": "V5B1",
+    "name": "拇指对掌 · 内侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 4,
+    "move": [
+      22,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V5W",
+    "name": "拇指对掌 · 卷线轮",
+    "color": "#F37C25",
+    "kind": "rotor",
+    "channel": 4,
+    "move": [
+      29,
+      0,
+      -24
+    ],
+    "spin": [
+      32.0,
+      20.25,
+      -17.5
+    ]
+  },
+  {
+    "id": "V5B2",
+    "name": "拇指对掌 · 外侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 4,
+    "move": [
+      36,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V5F",
+    "name": "拇指对掌 · 引线接出区",
+    "color": "#E2A243",
+    "kind": "board",
+    "channel": 4,
+    "move": [
+      -21,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V6E",
+    "name": "拇指屈曲 · 磁编码器包络",
+    "color": "#175365",
+    "kind": "encoder",
+    "channel": 5,
+    "move": [
+      -16,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V6M",
+    "name": "拇指屈曲 · 无刷电机包络",
+    "color": "#A1B4C0",
+    "kind": "motor",
+    "channel": 5,
+    "move": [
+      0,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V6G",
+    "name": "拇指屈曲 · 四级行星减速器包络",
+    "color": "#526C80",
+    "kind": "gear",
+    "channel": 5,
+    "move": [
+      12,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V6S",
+    "name": "拇指屈曲 · 联轴及支承芯轴",
+    "color": "#D2DDEA",
+    "kind": "rotor",
+    "channel": 5,
+    "move": [
+      17,
+      0,
+      -24
+    ],
+    "spin": [
+      32.0,
+      8.75,
+      -17.5
+    ]
+  },
+  {
+    "id": "V6B1",
+    "name": "拇指屈曲 · 内侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 5,
+    "move": [
+      22,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V6W",
+    "name": "拇指屈曲 · 卷线轮",
+    "color": "#F37C25",
+    "kind": "rotor",
+    "channel": 5,
+    "move": [
+      29,
+      0,
+      -24
+    ],
+    "spin": [
+      32.0,
+      8.75,
+      -17.5
+    ]
+  },
+  {
+    "id": "V6B2",
+    "name": "拇指屈曲 · 外侧滑动轴承",
+    "color": "#B78B53",
+    "kind": "bearing",
+    "channel": 5,
+    "move": [
+      36,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "V6F",
+    "name": "拇指屈曲 · 引线接出区",
+    "color": "#E2A243",
+    "kind": "board",
+    "channel": 5,
+    "move": [
+      -21,
+      0,
+      -24
+    ]
+  },
+  {
+    "id": "VIO1",
+    "name": "线束转接板占位 1",
+    "color": "#197A70",
+    "kind": "board",
+    "channel": -1,
+    "move": [
+      -9,
+      0,
+      -23
+    ]
+  },
+  {
+    "id": "VIO2",
+    "name": "线束转接板占位 2",
+    "color": "#197A70",
+    "kind": "board",
+    "channel": -1,
+    "move": [
+      9,
+      0,
+      -23
+    ]
+  },
+  {
+    "id": "VLid",
+    "name": "手背开窗压盖",
+    "color": "#326573",
+    "kind": "cover",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      -48
+    ]
+  },
+  {
+    "id": "VLock1",
+    "name": "背盖锁紧件 1",
+    "color": "#BCCAD0",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      -62
+    ]
+  },
+  {
+    "id": "VLock2",
+    "name": "背盖锁紧件 2",
+    "color": "#BCCAD0",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      -62
+    ]
+  },
+  {
+    "id": "VLock3",
+    "name": "背盖锁紧件 3",
+    "color": "#BCCAD0",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      -62
+    ]
+  },
+  {
+    "id": "VLock4",
+    "name": "背盖锁紧件 4",
+    "color": "#BCCAD0",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      -62
+    ]
+  },
+  {
+    "id": "VLock5",
+    "name": "背盖锁紧件 5",
+    "color": "#BCCAD0",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      -62
+    ]
+  },
+  {
+    "id": "VLock6",
+    "name": "背盖锁紧件 6",
+    "color": "#BCCAD0",
+    "kind": "screw",
+    "channel": -1,
+    "move": [
+      0,
+      0,
+      -62
+    ]
+  }
+]

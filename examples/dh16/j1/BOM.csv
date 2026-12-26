@@ -1,0 +1,93 @@
+﻿实例,名称,分组,跟随,件数,材料,状态
+CAP,固定端盖,case,fixed,1,待选,数字样件
+SHELL,主壳体与引线窗口,case,fixed,1,待选,数字样件
+PCB,驱动及反馈板占位,sensor,fixed,1,待选,简化示意
+ENC,轴端磁角度传感器,sensor,fixed,1,待选,简化示意
+IC1,功率元件占位 1,sensor,fixed,1,待选,简化示意
+IC2,功率元件占位 2,sensor,fixed,1,待选,简化示意
+IC3,功率元件占位 3,sensor,fixed,1,待选,简化示意
+IC4,功率元件占位 4,sensor,fixed,1,待选,简化示意
+IC5,功率元件占位 5,sensor,fixed,1,待选,简化示意
+IC6,功率元件占位 6,sensor,fixed,1,待选,简化示意
+MAG,输入轴反馈磁靶,motor,input,1,待选,数字样件
+SHAFT,转子轴,motor,input,1,待选,数字样件
+END1,电机轴承座 1,motor,fixed,1,待选,数字样件
+J1,输入轴承外圈 1,motor,fixed,1,待选,简化示意
+J1I,输入轴承内圈 1,motor,input,1,待选,简化示意
+END2,电机轴承座 2,motor,fixed,1,待选,数字样件
+J2,输入轴承外圈 2,motor,fixed,1,待选,简化示意
+J2I,输入轴承内圈 2,motor,input,1,待选,简化示意
+W1,定子绕组 1,motor,fixed,1,待选,数字样件
+W2,定子绕组 2,motor,fixed,1,待选,数字样件
+W3,定子绕组 3,motor,fixed,1,待选,数字样件
+W4,定子绕组 4,motor,fixed,1,待选,数字样件
+W5,定子绕组 5,motor,fixed,1,待选,数字样件
+W6,定子绕组 6,motor,fixed,1,待选,数字样件
+W7,定子绕组 7,motor,fixed,1,待选,数字样件
+W8,定子绕组 8,motor,fixed,1,待选,数字样件
+W9,定子绕组 9,motor,fixed,1,待选,数字样件
+STATOR,九槽定子铁芯,motor,fixed,1,待选,数字样件
+HUB,转子轭铁,motor,input,1,待选,数字样件
+PM1,转子磁极 1,motor,input,1,待选,数字样件
+PM2,转子磁极 2,motor,input,1,待选,数字样件
+PM3,转子磁极 3,motor,input,1,待选,数字样件
+PM4,转子磁极 4,motor,input,1,待选,数字样件
+PM5,转子磁极 5,motor,input,1,待选,数字样件
+PM6,转子磁极 6,motor,input,1,待选,数字样件
+PM7,转子磁极 7,motor,input,1,待选,数字样件
+PM8,转子磁极 8,motor,input,1,待选,数字样件
+RING,固定内齿圈,gear,fixed,1,待选,数字样件
+SUN,输入太阳轮,gear,input,1,待选,数字样件
+PL1,行星轮 1,gear,planet,1,待选,数字样件
+PL2,行星轮 2,gear,planet,1,待选,数字样件
+PL3,行星轮 3,gear,planet,1,待选,数字样件
+PIN1,行星销 1,output,output,1,待选,数字样件
+PIN2,行星销 2,output,output,1,待选,数字样件
+PIN3,行星销 3,output,output,1,待选,数字样件
+CARRIER,三臂行星架,output,output,1,待选,数字样件
+BOSS,输出轮毂,output,output,1,待选,数字样件
+SEAT,输出支承座,support,fixed,1,待选,数字样件
+BRGO,输出轴承外圈,support,fixed,1,待选,简化示意
+BRGI,输出轴承内圈,support,output,1,待选,简化示意
+FLANGE,运动输出法兰,output,output,1,待选,数字样件
+P3,改装掌架,mount,fixed,1,待选,数字样件
+FIXEAR,可拆固定耳,mount,fixed,1,待选,数字样件
+IF3,食指近节及输出耳,mount,output,1,待选,数字样件
+K1,固定侧锁紧件 1,mount,fixed,1,待选,简化示意
+K2,固定侧锁紧件 2,mount,fixed,1,待选,简化示意
+K3,固定侧锁紧件 3,mount,fixed,1,待选,简化示意
+U1,输出侧锁紧件 1,mount,output,1,待选,简化示意
+U2,输出侧锁紧件 2,mount,output,1,待选,简化示意
+U3,输出侧锁紧件 3,mount,output,1,待选,简化示意
+Z1,插座横销 1（止退待定）,mount,fixed,1,待选,简化示意
+Z2,插座横销 2（止退待定）,mount,fixed,1,待选,简化示意
+L1,小指1 段,context,fixed,1,待选,数字样件
+L1p,小指1 销,context,fixed,1,待选,数字样件
+L2,小指2 段,context,fixed,1,待选,数字样件
+L2p,小指2 销,context,fixed,1,待选,数字样件
+L3,小指3 段,context,fixed,1,待选,数字样件
+L3p,小指3 销,context,fixed,1,待选,数字样件
+R1,无名指1 段,context,fixed,1,待选,数字样件
+R1p,无名指1 销,context,fixed,1,待选,数字样件
+R2,无名指2 段,context,fixed,1,待选,数字样件
+R2p,无名指2 销,context,fixed,1,待选,数字样件
+R3,无名指3 段,context,fixed,1,待选,数字样件
+R3p,无名指3 销,context,fixed,1,待选,数字样件
+M1,中指1 段,context,fixed,1,待选,数字样件
+M1p,中指1 销,context,fixed,1,待选,数字样件
+M2,中指2 段,context,fixed,1,待选,数字样件
+M2p,中指2 销,context,fixed,1,待选,数字样件
+M3,中指3 段,context,fixed,1,待选,数字样件
+M3p,中指3 销,context,fixed,1,待选,数字样件
+I2,食指2 段,digit,output,1,待选,数字样件
+I2p,食指2 销,digit,output,1,待选,数字样件
+I3,食指3 段,digit,output,1,待选,数字样件
+I3p,食指3 销,digit,output,1,待选,数字样件
+T1,拇指1 段,context,fixed,1,待选,数字样件
+T1p,拇指1 销,context,fixed,1,待选,数字样件
+T2,拇指2 段,context,fixed,1,待选,数字样件
+T2p,拇指2 销,context,fixed,1,待选,数字样件
+T3,拇指3 段,context,fixed,1,待选,数字样件
+T3p,拇指3 销,context,fixed,1,待选,数字样件
+T4,拇指4 段,context,fixed,1,待选,数字样件
+T4p,拇指4 销,context,fixed,1,待选,数字样件

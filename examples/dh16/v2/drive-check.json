@@ -1,0 +1,21 @@
+{
+  "variant": "DH16 dorsal concept v2",
+  "candidate": "ECP10030H12-S002 / FS10-1024 / PG10C-0256",
+  "candidate_envelope_mm": [
+    10,
+    51
+  ],
+  "drive_instances": 66,
+  "reference": "sample/output/verification.json",
+  "pose_count": 49,
+  "method": "AABB rejection, then B-rep common volume. Tangency allowed.",
+  "volume_threshold_mm3": 0.0001,
+  "internal_pairs": 2145,
+  "frame_pairs": 66,
+  "pose_pairs": 103488,
+  "narrow_phase_count": 161,
+  "interferences": [],
+  "scope": "Nominal cassette vs P00 and the original V1 motions. Excludes tendons, hardware tolerances, assembly paths, wiring and thermal duty.",
+  "outlet_probe_diameter_mm": 1.0,
+  "outlet_pairs": 396
+}

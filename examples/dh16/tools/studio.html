@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DH16 / 六路驱动实验台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1821;color:#eff5f8;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;--cyan:#74e8cf;--line:#2c3d49;--mute:#afc2cb;--mono:Menlo,Consolas,monospace}
+header,.row,.dock,nav{display:flex;gap:9px;align-items:center;flex-wrap:wrap}header,.row{justify-content:space-between}
+header{min-height:64px;border-bottom:1px solid var(--line);padding:10px 24px}header b{font-size:18px}em{font-style:normal;color:var(--cyan)}
+button,a,select{background:#223442;border:1px solid #385062;color:inherit;padding:8px 12px;cursor:pointer;line-height:1.35;font-size:14px;font-family:inherit;text-decoration:none;border-radius:7px;font-weight:550}
+button:hover,a:hover,select:hover{border-color:var(--cyan)}button[aria-pressed=true],.go{background:var(--cyan);color:#082621;border-color:var(--cyan)}
+button:focus-visible,a:focus-visible{outline:2px solid #efa769}small,.tag,output{font:12px/1.5 var(--mono);letter-spacing:.4px;color:var(--mute)}output{color:var(--cyan)}main{display:grid;grid-template-columns:minmax(0,1fr) 348px}#stage{height:calc(100dvh - 65px);min-height:565px;position:sticky;top:0;background:radial-gradient(ellipse at 45% 44%,#344859,#182736 65%,#101c27);overflow:hidden}
+canvas{display:block;width:100%;height:100%;position:absolute;inset:0;touch-action:none}.hud,.side,.deck{position:absolute;z-index:1}.hud{top:24px;left:3%;pointer-events:none;text-shadow:0 1px 9px #082031}.hud h1{font-size:clamp(20px,2vw,31px);margin:6px 0}.side{top:20px;right:2.8%;display:grid;gap:7px}.side button{background:#112334db;font-size:13px}.deck{bottom:16px;left:3%;right:3%;background:#0d1a25dc;border:1px solid #ffffff21;border-radius:10px;padding:12px 16px}
+input{width:100%;accent-color:var(--cyan);cursor:pointer;margin:7px 0 0}.deck input{margin:10px 0 0}
+aside{padding:20px;border-left:1px solid var(--line)}section+section{border-top:1px solid var(--line);margin-top:17px;padding-top:16px}h2,h3,p{margin:0}h2{font-size:17px;margin:0 0 10px}p{font-size:13px;color:var(--mute);margin:8px 0;line-height:1.7}
+.grid{display:grid;gap:6px;grid-template-columns:repeat(3,1fr)}.grid button{padding:9px 1px}.grid.two{grid-template-columns:1fr 1fr}
+#channels{display:grid;gap:3px}#channels button{background:none;border-color:transparent;display:grid;grid-template-columns:64px 1fr 80px;align-items:center;gap:8px;padding:5px;text-align:left;font-size:13px;color:var(--mute)}
+#channels button[aria-pressed=true]{color:white;border-color:#537485;background:#1e303e}#channels span{height:5px;background:#243946;border-radius:4px}
+#channels i{height:100%;display:block;background:var(--cyan);border-radius:4px}#channels output{text-align:right}
+select{width:100%}.dock{margin-top:10px}.dock a{font-size:12px;flex:1;text-align:center;padding:7px 3px}#meter{color:#ffc98e}
+#callout{z-index:2;position:absolute;left:3%;bottom:135px;font-size:14px;background:#0c1e2de3;padding:7px 12px;border:1px solid #8bddca77;border-radius:5px;pointer-events:none;max-width:90%}
+#help{background:#142431;position:absolute;z-index:5;inset:20% 10%;padding:24px}#stage:fullscreen{height:100vh}
+@media(max-width:880px){main{display:block}#stage{height:62svh;min-height:400px;position:relative}.hud{top:12px}.hud h1{margin:1px 0;font-size:19px}.side{top:12px;gap:4px}.side button{padding:6px 8px;font-size:12px}aside{padding:16px}.deck{bottom:8px;padding:8px}.deck button{padding:6px 9px;font-size:13px}.deck small{font-size:10px}.deck .row{gap:4px}.deck input{margin:6px 0 0}header{padding:10px 12px;min-height:50px}header b{font-size:15px}header a,header button{font-size:12px;padding:6px}header small,#hint{display:none}nav{gap:4px}#meter{font-size:11px}.grid button{font-size:14px}}
+</style></head><body>
+<header><b><em>DH16</em>　/　驱动实验台</b><small>R2　 ·　 KINEMATIC PROTOTYPE　 /　 RIGHT</small><nav><a href="drive.pdf" target="_blank">驱动图</a><a href="DH16-R2.step" download>STEP ↓</a><a href="../index.html" target="_top">首页</a></nav></header>
+<main><div id="stage"><canvas aria-label="灵巧手三维装配和动作"></canvas>
+<div class="hud"><small id="modeTitle"></small><h1 id="title"></h1><small id="hint">拖动旋转 · 双指缩放 · 点选零件</small></div>
+<div class="side"><button id="back">手背</button><button id="palm">掌面</button><button id="side">侧面</button><button id="iso">轴测</button><button id="full">全屏</button></div>
+<svg id="leaders" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></svg><div id="callout" hidden></div><div class="deck"><div class="row"><nav><button id="play" class="go">播放</button><button id="rev">倒放</button><button id="reset">复位</button></nav><output id="meter"></output></div>
+<input id="time" type="range" min="0" max="1000" step="1" aria-label="播放进度"></div>
+<div id="help" hidden>当前环境无法初始化 WebGL2。可观看 <a href="demo.mp4">高清演示</a>，或打开驱动图。</div></div>
+<aside><section><div class="row"><h2>整手演示</h2><a style="font-size:12px;padding:3px 8px;margin-bottom:8px" href="demo.mp4" target="_blank">观看成片 ↗</a></div><div class="grid" id="actions"><button>张开</button><button>握拳</button><button>指向</button><button>对指</button><button>捏笔</button><button>环杯</button></div>
+<p id="desc"></p></section>
+<section><h2>拆装与传动</h2><div class="grid two" id="engineering"><button>驱动舱拆装</button><button>食指装销</button><button>透视走线</button><button>对指特写</button><button>电机特写</button><button>驱动回装</button></div>
+<div class="dock"><button id="prev">上一步</button><button id="next">下一步</button><button id="cover">隐藏舱盖</button></div><p id="note"></p></section>
+<section><div class="row"><h2>六路收线量</h2><small>模型估算 · mm</small></div><div id="channels"></div>
+<p id="load"></p></section>
+<section><h2>实例与图纸</h2><select id="bom" aria-label="选择实例"></select><p id="inspect"></p><div class="dock" id="docs"></div></section>
+<section><small>设计评审 R2　/　非生产放行</small><p>六套动力总成为候选包络。走线、弹性回位和物体接近为原理示意，未验证夹持力与连续运行温升。</p><div class="dock"><a href="robot.zip">URDF</a><a href="BOM.csv">BOM</a><a href="demo.mp4">高清演示</a></div></section></aside></main>
+<script>/*LIB*/</script><script>
+const data=/*DATA*/
+/*ENGINE*/
+</script></body></html>
