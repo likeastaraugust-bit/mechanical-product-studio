@@ -172,3 +172,20 @@ def section(shape, view, ordinate, spacing=1.0):
     if not outlines or cut.Area() < 0.001:
         raise ValueError("Empty section")
     return outlines, list(hatch_lines(outlines, spacing)), cut.Area()
+
+def dimension_bounds(shape, view, polylines):
+    """Use analytic solid extrema, not the sampled polyline, on axial views."""
+    from OCP.Bnd import Bnd_Box
+    from OCP.BRepBndLib import BRepBndLib
+    if not np.allclose(abs(view).max(0), 1, atol=1e-9, rtol=0):
+        raise ValueError("Expected an axial view")
+    box = Bnd_Box()
+    BRepBndLib.AddOptimal_s(shape.wrapped, box, False, False)
+    b = box.Get()
+    points = np.array([[x,y,z] for x in [b[0],b[3]] for y in [b[1],b[4]]
+                       for z in [b[2],b[5]]]) @ view[:2].T
+    exact = np.array([points.min(0), points.max(0)])
+    sampled = np.array([polylines.min(0), polylines.max(0)])
+    if not np.allclose(sampled, exact, atol=0.025, rtol=0):
+        raise ValueError("Projection and solid bounds differ; inspect the view")
+    return exact

@@ -1,0 +1,16 @@
+{
+  "python": "3.12.13",
+  "system": "macOS-27.3.1-arm64-arm-64bit",
+  "cadquery": "2.8.0",
+  "ezdxf": "1.4.5",
+  "chrome": "159.0.8154.113",
+  "fonts": [
+    {
+      "familyName": "PingFang SC",
+      "postScriptName": "PingFangSC-Regular",
+      "isCustomFont": false,
+      "glyphCount": 4
+    }
+  ],
+  "ffmpeg": "7.1"
+}

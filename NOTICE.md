@@ -20,6 +20,10 @@ J1 在 DH16 原创右手的基准几何上独立改装食指掌指关节。模�
 
 本次整合更新 J1 交互页，使整手屈伸与电机剖面同步显示，并增加视图直达入口。原影片保留原有分镜。[工程评审记录](examples/dh16/j1/review.json)仅适用于列明的文件与版本，未覆盖网页和影片。电子件与轴承为简化示意，实物适配和带载性能待验证。
 
+## RP1 腕部快换
+
+RoboParty RP1.3.4 的 M000330 与 M000331 及相应硬件衍生资料保留 [CERN-OHL-W-2.0](examples/rp1/source/LICENSE)。详见[来源、改动与许可边界](examples/rp1/NOTICE.md)。[独立复建包](examples/rp1/RP1-R42.zip)提供两份原件、修改来源、参数和验证记录。转载硬件设计时请一并保留。
+
 ## 软件
 
 页面及技能包含 [Three.js](LICENSES/three.txt) 与 [fflate](LICENSES/fflate.txt)，均为 MIT。DWG 转换脚本使用 [ACadSharp](LICENSES/ACadSharp.LICENSE.txt) 与 [CSUtilities](LICENSES/CSUtilities.LICENSE.txt)，均为 MIT，构建时调整了尺寸样式读写。独立调用的 [GNU LibreDWG](https://www.gnu.org/software/libredwg/) 按 GPL-3.0-or-later 分发，本库不包含其可执行文件。FreeCAD、浏览器、Python 包、FFmpeg、字体和其他本地工具由使用者按各自许可提供。

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从传动到插轴 · RP1 局部设计</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f9faf8;color:#163244;margin:auto;padding:0 5%;max-width:1380px;font:16px/1.75 system-ui,sans-serif}
+nav,footer,.links{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;font-size:14px}
+nav,footer{padding:20px 0;border-bottom:1px solid #cedad8}
+a{color:#006e65;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:#923e10}
+header{padding:clamp(30px,4vw,56px) 0 30px}
+small,nav span{font:600 13px/1.5 ui-monospace,monospace;color:#067269;letter-spacing:.08em}
+h1{font-size:clamp(32px,4vw,56px);line-height:1.25;letter-spacing:-.035em;margin:10px 0 12px}
+p{margin:0;color:#435b65}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}
+article{display:flex;flex-direction:column;scroll-margin:20px}
+article>a{text-decoration:none;color:inherit}
+img{width:100%;aspect-ratio:5/3;object-fit:cover;display:block;border:1px solid #dbe3e4;border-radius:10px;margin-bottom:18px}
+a:hover img{border-color:#007566}
+h2{font-size:clamp(20px,1.8vw,25px);margin:4px 0 9px;line-height:1.45}
+h2 span{float:right;font-weight:400;color:#007566}
+article p{font-size:15px;margin:0 0 16px}
+.links{justify-content:start;border-top:1px solid #d3dfdd;padding:14px 0;margin-top:auto}
+section{margin:28px 0;padding:22px clamp(16px,3vw,38px);background:#e6f1ed;border-radius:10px}
+section .links{padding-bottom:0;border:none}
+footer{border-top:1px solid #ccd9d8;border-bottom:none;padding-bottom:36px}
+@media(max-width:850px){main{grid-template-columns:1fr;gap:26px}body{max-width:620px}img{margin-bottom:10px}article p{margin-bottom:12px}}
+</style>
+<nav><a href="../../../../robot.html">← 返回 RP1 人形机器人</a><span>RP1　/　局部设计</span></nav>
+<header><small>机械设计档案　/　I1</small>
+<h1>从两级传动到精密插轴</h1>
+<p>先看齿轮如何减速，再拆开工件，最后观察两只夹爪如何配合。进入三维视图后，可点选零件下载 STEP 和对应图纸。</p>
+</header>
+<main>
+<article id="G9">
+<a href="G9/index.html"><img src="G9/cover.png" alt="透过上盖观察两对直齿轮"><small>01　G9　/　34 个实例</small>
+<h2>两级直齿减速器 <span>↗</span></h2></a>
+<p>每级用 20 齿小轮驱动 60 齿大轮。把进度拉到末尾，输入轴转 9 圈，中间轴反转 3 圈，输出轴同向转 1 圈。</p>
+<p>单级在 0–18° 内抽查 73 个相位的二维齿形。齿根为近似轮廓，承载能力和原机关节替换条件待验证。</p>
+<div class="links"><a download href="G9/G9.step.zip">总装 STEP (ZIP)</a><a href="G9/atlas.pdf">图册 20 页</a><a download href="G9/BOM.csv">BOM</a></div>
+</article>
+<article id="I1">
+<a href="station/interactive.html"><img src="station/cover.png" alt="底板、精密轴套和抬起的阶梯轴"><small>02　I1　/　3 个工件</small>
+<h2>精密插轴工位 <span>↗</span></h2></a>
+<p>先移出阶梯轴，再提起轴套。装回时看轴肩与套端面的接触，轴端到底部应留 3 mm，理想同心时单侧最小间隙为 0.011 mm。</p>
+<p>仅检查标称同轴状态下的 41 个位置。夹持变形、偏心和插入力仍待实测。</p>
+<div class="links"><a download href="station/assembly.step">总装 STEP</a><a href="station/lesson.html">三件图纸</a><a download href="station/bom.csv">BOM</a><a href="station/report.md">核验记录</a><a href="station/autoplay.html">自动演示</a></div>
+</article>
+<article id="CELL">
+<a href="CELL/index.html"><img src="CELL/cover.png" alt="左侧弧面夹指扶套，右侧夹爪竖直持轴"><small>03　CELL　/　53 个实例</small>
+<h2>双臂末端协同 <span>↗</span></h2></a>
+<p>左侧 G24 扶套，右侧 G18 持轴下降 34 mm。轴肩到位后，两侧夹指各退 8 mm。清单已包含两套 Q3 旋锁和三个 I1 工件。</p>
+<p>仅演示末端刚体运动，未求解整机逆运动学或夹持力。图册收录夹爪与旋锁，工件图见 I1。</p>
+<div class="links"><a download href="CELL/CELL.step">总装 STEP</a><a href="CELL/atlas.pdf">图册 19 页</a><a download href="CELL/BOM.csv">BOM</a></div>
+</article>
+</main>
+<section id="P1"><small>P1　/　独立打印练习</small>
+<h2>用放大的间隙练习装配</h2>
+<p>按毫米导入 STL。沉座改为 Ø24.60，套孔改为 Ø12.30，细轴改为 Ø11.70。先试打短段并检查首层扩边。P1 只供试配，禁止混用 I1 金属件或据此判断精密间隙。</p>
+<div class="links"><a download href="station/P1/ST01-practice.stl">底板 STL</a><a download href="station/P1/ST02-practice.stl">轴套 STL</a><a download href="station/P1/ST03-practice.stl">阶梯轴 STL</a><a href="station/P1/README.md">方向与支撑</a></div></section>
+<footer><p>项目自研历史样件。数字检查仅覆盖所列范围，未获生产或带载放行。</p><a href="../../NOTICE.md">来源与许可</a></footer>
+</html>

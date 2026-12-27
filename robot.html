@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RP1 人形机器人 · Mechanical Product Studio</title>
+<meta name="description" content="机器人设计工作流与项目级 Codex 技能。浏览机械臂、灵巧手和人形机器人的三维拆装、关节驱动、模型、图纸与核验记录。">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css">
+<script src="site/catalog.js" defer></script><script src="site/app.js" defer></script></head>
+<body data-case="rp1">
+<header><div class="wrap nav"><a class="brand" href="index.html"><img src="site/mark.svg" alt="" width="36" height="36">Mechanical Product Studio</a>
+<nav aria-label="主导航"><a href="index.html">首页</a><a href="workflows.html">工作流</a><a href="gallery.html" aria-current="page">案例库</a><a href="resources.html">资源中心</a></nav><a class="git" href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></header>
+<main>
+<section class="wrap sub bench" id="studio">
+<div class="kicker"><a href="gallery.html?line=robot">← 案例库</a>　 /　 RP1.3.4　/　28 DOF</div>
+<div class="head"><h1>RP1 人形机器人</h1><a class="link" href="resources.html#rp1">模型、图纸与核验　↗</a></div><div class="case-paths"><a href="examples/rp1/whole.html">实战讲解 ↗</a><a href="examples/rp1/factory/web/index.html">原机分件库 ↗</a><a href="examples/rp1/sample/index.html">腕部快换 ↗</a><a href="examples/rp1/labs/web/station/interactive.html">精密插轴 ↗</a><a href="examples/rp1/labs/web/G9/index.html">两级传动 ↗</a><a href="examples/rp1/labs/web/CELL/index.html">双臂工位 ↗</a></div>
+<div id="player">
+<div class="controls"><div id="modes" aria-label="工作台视图"><button data-mode="examples/rp1/body/web/index.html#pose" aria-pressed="false">整机关节</button><button data-mode="examples/rp1/body/web/index.html#explode" aria-pressed="false">分级拆装</button><button data-mode="examples/rp1/body/web/index.html#walk" aria-pressed="false">双足步态</button><button data-mode="examples/rp1/body/web/index.html#work" aria-pressed="false">双臂插轴</button><button data-mode="examples/rp1/body/web/index.html#tour" aria-pressed="false">自动导览</button></div>
+<div><button id="full">全屏 ⛶</button><a id="open" href="examples/rp1/body/web/index.html#pose" target="_blank" rel="noopener">独立打开 ↗</a></div></div>
+<div id="frame"><button id="load"><img src="examples/rp1/body/web/cover.jpg" alt="RP1 人形机器人预览"><span class="btn">载入 3D 工作台　→</span></button></div>
+</div>
+<p id="tip" aria-live="polite">点选连杆并调节角度。完整外观可通过下方“载入上游外观”读取，或从本机选取原版 meshes 目录。</p>
+<p class="hint">整机默认使用自绘示意外观，可在工作台中载入上游 33 份 STL。轨迹只用于运动学讲解。 交互需要 WebGL 2，也可以<a class="link" href="#film">直接观看视频</a>。</p>
+</section>
+<section class="band" id="film"><div class="wrap block">
+<div class="kicker">DEMO　 /　 RP1.3.4　/　28 DOF</div>
+<h2>演示与设计记录</h2>
+<div class="viewer"><video controls playsinline preload="none" poster="examples/rp1/body/web/cover.jpg" src="examples/rp1/body/web/RP1.mp4" aria-label="RP1 人形机器人演示"></video>
+<div><a href="examples/rp1/whole.html">从整机到分件<span>工作流与资料边界</span></a>
+<a href="examples/rp1/factory/web/index.html">单机用量与待核项<span>142 个料号</span></a>
+<a href="examples/rp1/factory/web/RP1-28DOF.pdf">原机分件参考图<span>PDF · 140 页</span></a>
+<a href="examples/rp1/guide.html">腕端干涉与改进<span>R42 · 实战</span></a>
+<a href="examples/rp1/labs/web/index.html">从传动到定位<span>G9 / I1 / CELL</span></a>
+</div></div>
+<div class="next"><a href="workflows.html?line=robot#workflow">回看这条工作流　→</a><a href="resources.html#rp1">下载本例资料　→</a></div>
+</div></section></main>
+<footer><div class="wrap"><b>Mechanical Product Studio</b><div><a href="workflows.html">技能目录</a><a href="NOTICE.md">许可与来源</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></div></footer>
+</body></html>

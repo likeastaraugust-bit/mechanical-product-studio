@@ -1,0 +1,4 @@
+interface:
+  display_name: "人形机器人工作室"
+  short_description: "从整机资料复建总成，核对接口与运动，生成拆装演示和工程图"
+  default_prompt: "使用 $humanoid-robot-studio 盘点我的人形机器人资料，列出版本、总成和证据缺口，先复建一个功能总成供看样。"

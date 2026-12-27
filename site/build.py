@@ -32,7 +32,7 @@ def render(cases):
             src = source(ROOT, guide["source"])
             if (src.parent != path.parent or path.suffix != '.html'
                     or src.suffix != '.md' or relative(guide["page"]).parts[0] != 'examples'
-                    or path.name != 'guide.html' and path != P / 'index.html'):
+                    or path.name not in ('guide.html', 'whole.html') and path != P / 'index.html'):
                 raise ValueError(f"Invalid guide paths: {guide}")
             render_article(src, path, d, case)
 

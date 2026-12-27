@@ -109,6 +109,9 @@ def sheet(part, shape, dxf, pdf):
     else:
         views.append(project(shape, iso(front), hidden=False, smooth=False))
     pts = [np.vstack([q for _, q in v]) for v in views]
+    from projection import dimension_bounds
+    for i, frame in enumerate(first_angle(front)):
+        pts[i] = dimension_bounds(shape, frame, pts[i])
     scale = max(
         (
             v
@@ -224,6 +227,8 @@ def sheet(part, shape, dxf, pdf):
             abs(e.get_measurement() * float(e.override().get("dimlfac")) - w) < 1e-6,
             "dimension drift",
         )
+    from quality import drawing
+    drawing(dxf, checks)
     if pdf:
         print_pdf(re, pdf)
     return {

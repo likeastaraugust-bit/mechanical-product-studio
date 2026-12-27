@@ -1,0 +1,31 @@
+{
+  "geometry_changes": [
+    "A03",
+    "R42",
+    "U00",
+    "U01"
+  ],
+  "dimension_changes": [
+    "A03"
+  ],
+  "poses_checked": 12,
+  "trial_overlap_mm3": 29.697868053466014,
+  "results": [
+    {
+      "depth_mm": 3.2,
+      "remaining_mm": 2.8,
+      "recess_mm": 0.2,
+      "insert_mm": 5.2,
+      "A03_volume_mm3": 18790.4531,
+      "U01_center_z_mm": 14.8279
+    },
+    {
+      "depth_mm": 3.4,
+      "remaining_mm": 2.6,
+      "recess_mm": 0.4,
+      "insert_mm": 5.4,
+      "A03_volume_mm3": 18782.0085,
+      "U01_center_z_mm": 15.0279
+    }
+  ]
+}

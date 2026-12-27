@@ -1,0 +1,24 @@
+{
+  "geometry_changes": [],
+  "dimension_changes": [],
+  "poses_checked": 12,
+  "trial_overlap_mm3": 29.697868053466014,
+  "results": [
+    {
+      "depth_mm": 3.2,
+      "remaining_mm": 2.8,
+      "recess_mm": 0.2,
+      "insert_mm": 5.2,
+      "A03_volume_mm3": 18790.4531,
+      "U01_center_z_mm": 14.8279
+    },
+    {
+      "depth_mm": 3.2,
+      "remaining_mm": 2.8,
+      "recess_mm": 0.2,
+      "insert_mm": 5.2,
+      "A03_volume_mm3": 18790.4531,
+      "U01_center_z_mm": 14.8279
+    }
+  ]
+}

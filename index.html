@@ -2,7 +2,7 @@
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>机器人设计技能 · Mechanical Product Studio</title>
-<meta name="description" content="机器人设计工作流与项目级 Codex 技能。浏览机械臂和灵巧手的三维拆装、关节驱动、模型、图纸与核验记录。">
+<meta name="description" content="机器人设计工作流与项目级 Codex 技能。浏览机械臂、灵巧手和人形机器人的三维拆装、关节驱动、模型、图纸与核验记录。">
 <link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css">
 <script src="site/catalog.js" defer></script><script src="site/app.js" defer></script></head>
 <body data-home>
@@ -27,13 +27,17 @@
 <p class="lead">各条工作流共用选品、建模、拆装、出图、评审五个步骤。选一条，查看每一步的输入、操作、产物和参与的文件。</p>
 <div class="routes" id="structure">
 <a class="route" href="workflows.html?line=arm">
-<div><small>ARM　/　23 个文件</small><span aria-hidden="true">↗</span></div>
+<div><small>ARM　/　24 个文件</small><span aria-hidden="true">↗</span></div>
 <h3>机械臂与配件</h3><p>复原主从臂装配，核对法兰、夹爪和外挂件的安装接口。</p><b>安装面 · 孔组 · 紧固顺序</b>
 <code>&#36;mechanical-product-studio</code></a>
 <a class="route" href="workflows.html?line=hand">
-<div><small>HAND　/　31 个文件</small><span aria-hidden="true">↗</span></div>
+<div><small>HAND　/　32 个文件</small><span aria-hidden="true">↗</span></div>
 <h3>灵巧手与关节模组</h3><p>从手型和指节转轴开始，分析五指联动、手背驱动与同轴关节。</p><b>运动链 · 驱动布置 · 传动比</b>
-<code>&#36;dexterous-hand-studio</code></a></div>
+<code>&#36;dexterous-hand-studio</code></a>
+<a class="route" href="workflows.html?line=robot">
+<div><small>HUMANOID　/　33 个文件</small><span aria-hidden="true">↗</span></div>
+<h3>人形机器人</h3><p>沿整机运动链拆解双臂和双腿，再查分件图、腕部快换与双臂插轴。</p><b>整机配置 · 运动学 · 工艺追溯</b>
+<code>&#36;humanoid-robot-studio</code></a></div>
 <div class="next"><a href="workflows.html#workflow">逐步了解制作过程　→</a><a id="downloads" href="resources.html">使用说明与下载　→</a></div>
 </div></section>
 <section class="wrap block" id="studio">
@@ -47,6 +51,9 @@
 <div class="copy"><small>DH16  /  R2 + R1</small><h3>DH16 五指灵巧手</h3><p>观察六路手背驱动如何分配给五指，切换到基础版比较结构。</p></div></a>
 <a class="case" href="joint.html" data-line="hand">
 <div class="shot"><img loading="lazy" src="examples/dh16/j1/cover.jpg" alt="J1 同轴关节模组预览"><span aria-hidden="true">↗</span></div>
-<div class="copy"><small>DH16  /  J1</small><h3>J1 同轴关节模组</h3><p>看整手里的食指屈伸，同步观察电机、行星轮与输出法兰。</p></div></a></div></section></main>
+<div class="copy"><small>DH16  /  J1</small><h3>J1 同轴关节模组</h3><p>看整手里的食指屈伸，同步观察电机、行星轮与输出法兰。</p></div></a>
+<a class="case" href="robot.html" data-line="robot">
+<div class="shot"><img loading="lazy" src="examples/rp1/body/web/cover.jpg" alt="RP1 人形机器人预览"><span aria-hidden="true">↗</span></div>
+<div class="copy"><small>RP1.3.4　/　28 DOF</small><h3>RP1 人形机器人</h3><p>拆开 29 个连杆，观察步态和双臂插轴，再进入腕部、工位与 140 页分件图册。</p></div></a></div></section></main>
 <footer><div class="wrap"><b>Mechanical Product Studio</b><div><a href="workflows.html">技能目录</a><a href="NOTICE.md">许可与来源</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></div></footer>
 </body></html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RP1.3.4 机械分件图册 · Mechanical Product Studio</title>
+<link rel="stylesheet" href="factory.css">
+<script defer src="parts.js"></script>
+<script defer src="factory.js"></script>
+</head>
+<body>
+<header>
+<nav><a href="../../../../robot.html">← 返回人形机器人</a><span>RP1.3.4　/　28 DOF</span></nav>
+<div class="head">
+<div><h1>机械分件图册</h1>
+<p>双臂各七自由度 · 运控头　/　142 个加工料号，单机 201 件</p></div>
+<a class="book" href="RP1-28DOF.pdf" target="_blank" rel="noopener">打开 A3 图册　140 页 · 56 MiB ↗</a>
+</div>
+<p>2026-12-26 历史资料，仅供核对名义几何。未重新评审，禁止直接投产。两项连杆装配体计入用量，未展开子件。</p>
+<div class="links">
+<a href="parts.csv" download>分件总表 ↓</a><a href="held.csv" download>隔离清单 ↓</a>
+<details><summary>核验记录与来源许可</summary>
+<div>
+<p>图页采用第一角投影，尺寸单位为毫米。工艺按上游加工表分组。材料与 CMF（颜色、材料、表面处理）记录有冲突时请回查原表。外廓和圆柱面不能用于推定公差、螺纹或配合。采购件、电子件及线束请查整机表。</p>
+<p>历史记录显示，140 个原始 STEP 中，130 个通过拓扑检查，9 个未通过，M000663 原件读入为空。该件图页采用六处顶点引用修复候选。离线保留合订图册、缩略图、索引与核验摘要。原件与表格链接需联网。浏览器若未跳转到指定页，请按标注页码查找。</p>
+<p><a href="summary.json">历史核验汇总</a> · <a href="source-files.csv" download>255 项输入摘要 ↓</a> · <a href="book.sha256" download>图册 SHA-256 ↓</a> · <a href="cylinders.csv" download>圆柱表 ↓</a> · <a href="M000663.json">M000663 修改记录</a></p>
+<p>机械设计来自 <a href="https://github.com/Roboparty/RP1_hardware/tree/69d03044283d72c5684c0963823eee5213069b10">RoboParty RP1_hardware · 69d0304 ↗</a>。Mechanical Product Studio 于 2026-12-26 筛选配置、派生图页、记录修复候选，于 2026-12-28 整理网页索引。未经原厂签审。硬件与派生图纸保留 <a href="LICENSE">CERN-OHL-W-2.0</a>，说明文档按 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。第三方资料遵循各自条款。详见<a href="LICENSES.md">分项许可</a>及<a href="../../NOTICE.md">来源与改动</a>。</p>
+</div></details>
+</div>
+</header>
+<main>
+<div class="tools">
+<input id="q" type="search" aria-label="检索分件" placeholder="搜料号、部位、材料或隔离原因">
+<select id="group" aria-label="工艺分组"><option value="">全部工艺</option><option>CNC</option><option>3D 打印</option><option>橡胶</option></select>
+<label><input id="held" type="checkbox">仅隔离 24</label>
+<button id="reset">重置</button>
+</div>
+<p id="count" role="status"></p>
+<div id="cards"><noscript>请启用 JavaScript 检索，或从上方下载分件总表。</noscript></div>
+</main>
+</body></html>

@@ -156,6 +156,11 @@ def validate(base, cases):
                         or sha256((base / item).read_bytes()).hexdigest() != expected):
                     raise ValueError(f'Drawing checksum failed: {item}')
         ext = rel.suffix.lower()
+        if rel.name.endswith('.zip.sha256'):
+            archive = rel.with_suffix('')
+            if (archive not in files or path.read_text().split() !=
+                    [sha256((base/archive).read_bytes()).hexdigest(), archive.name]):
+                raise ValueError(f'Archive checksum mismatch: {rel}')
         if ext == '.zip':
             check_archive(path)
         if ext not in {'.html', '.htm', '.css', '.js', '.svg'}:
@@ -172,6 +177,8 @@ def validate(base, cases):
             if rel == ATLAS:
                 # The atlas navigates to sheet IDs in its embedded JSON.
                 parser.anchors.update(re.findall(r'"id":"([^"]+)","n":', text))
+            elif rel.as_posix() == 'examples/rp1/body/web/index.html':
+                parser.anchors.update({'pose','explode','walk','work','tour'})
             elif rel == J1:
                 parser.anchors.update({'hand', 'section', 'gear', 'explode', 'install'})
             anchors[rel] = parser.anchors
@@ -186,6 +193,17 @@ def validate(base, cases):
             expected = json.loads((base/report).read_text(encoding='utf8'))[record.get('field','sha256')]
             if len(expected) != record['count']:
                 raise ValueError(f"Review scope changed: {report}")
+            if "approval" in record:
+                review = json.loads((base/relative(record["approval"])).read_text(encoding="utf8"))
+                snapshot = json.loads((base/relative(record["seal"])).read_text(encoding="utf8"))
+                digest = snapshot.pop("digest")
+                if (review["verdict"] != "PASS" or review["blockers"] or not review["evidence"]
+                        or review["maker"] == review["reviewer"] or review["digest"] != digest
+                        or sha256(json.dumps(snapshot, sort_keys=True).encode()).hexdigest() != digest
+                        or snapshot["files"] != {**expected, report.name: sha256((base/report).read_bytes()).hexdigest()}
+                        or set(review["scores"]) != set(expected)
+                        or not all(90 <= n <= 100 for n in review["scores"].values())):
+                    raise ValueError(f"Stale review: {report}")
             for name,digest in expected.items():
                 asset = relative(record['base']) / relative(name)
                 if asset not in files or sha256((base/asset).read_bytes()).hexdigest()!=digest:

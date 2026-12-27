@@ -16,6 +16,8 @@ FORMATS = [
     "autoplay",
     "mp4",
     "step",
+    "stl",
+    "urdf",
     "fcstd",
     "dxf",
     "dwg",

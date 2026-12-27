@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R42 腕部快换 · RP1.3.4</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e3b;--muted:#566f7e;--line:#d7e1e6;--teal:#026860;--wash:#e1f3ef;--accent:#bb382c}
+body{margin:0;color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header,.row,.tabs,nav,footer,.links,.bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{height:66px;background:#102d3b;color:white;padding:0 24px;gap:15px}
+header .links{margin-left:auto}header a{color:#d8eaf0}
+svg{display:block}
+h1,h2,h3,p{margin:0}h1{font-size:19px;letter-spacing:.03em}h2{font-size:18px}h3{font-size:15px}
+small,.mono{font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.04em}
+small{color:#9fcfc9}p{color:var(--muted);line-height:1.75}
+button,input,a{font:inherit;color:inherit}button,a{cursor:pointer;border:none;border-radius:7px;padding:8px 12px;font-weight:550;text-decoration:none;background:transparent}
+button:hover,a:hover{background:#e5efef;color:#075e56}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #30ac99}
+button:disabled{opacity:.42;cursor:default}
+button.active,.primary{background:var(--teal);color:white}
+main{display:grid;grid-template-columns:minmax(0,1fr) 316px;height:calc(100dvh - 66px)}
+article{display:flex;flex-direction:column;min-height:0}
+nav{border-bottom:1px solid var(--line);padding:11px 18px;gap:4px}
+nav button.active{background:var(--wash);color:var(--teal)}
+nav span{font:12px monospace;opacity:.7;margin-right:8px}
+#scene{position:relative;flex:1;background:radial-gradient(ellipse at 50% 44%,#fff 0%,#eef3f6 70%,#e0e9ed);isolation:isolate;overflow:hidden}
+#scene:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#587c901f 1px,transparent 1px);background-size:22px 22px;z-index:-1}
+canvas{display:block;touch-action:none}
+#camera,.label,#scale,#axes{position:absolute}
+.label{top:19px;left:22px;color:var(--muted);pointer-events:none}
+#camera{right:18px;top:15px;background:#ffffffec;box-shadow:0 2px 8px #18334911;border:1px solid var(--line);border-radius:8px;gap:0}
+#camera button{padding:7px 10px;font-size:13px}
+#axes{bottom:12px;left:12px;pointer-events:none}
+#scale{bottom:22px;right:22px;border:solid currentColor;border-width:0 1px 2px;text-align:center;color:#45616f;white-space:nowrap;font-size:12px;line-height:19px;pointer-events:none}
+footer{padding:17px 24px 20px;align-items:start;border-top:1px solid var(--line);gap:12px}
+footer>div{width:100%}
+#story{flex:1;min-width:220px}
+#story p{margin-top:4px}
+#measure{width:auto;border-left:1px solid var(--line);padding-left:22px;min-width:140px;color:var(--teal)}
+#measure b{font:650 25px/1.35 ui-monospace,monospace;display:block}
+.bar{border-top:1px solid var(--line);padding-top:12px}
+.bar button.active:not(.primary){background:var(--teal);color:white}
+.bar button:not(.primary){background:#edf3f5}
+select{padding:5px;border:1px solid var(--line);border-radius:5px;color:var(--ink)}
+input[type=range]{accent-color:var(--teal);flex:1;min-width:88px}
+aside{display:flex;flex-direction:column;min-height:0;border-left:1px solid var(--line)}
+.block{padding:18px 19px;border-bottom:1px solid var(--line)}
+.tabs{padding:4px;border-radius:9px;background:#edf2f4;gap:0;margin-bottom:15px}
+.tabs button{flex:1;padding:6px}
+.tabs button.active{background:white;color:var(--teal);box-shadow:0 1px 5px #0e33431a}
+#details{max-height:42%;overflow:auto}
+#details p{font-size:13px;margin:6px 0}
+#details a,#details .row button{color:var(--teal);padding:5px 8px;background:var(--wash);font-size:13px}
+#details .row{gap:5px;margin-top:8px}
+#details .links{gap:5px;margin-top:12px}
+#find{padding:14px 18px 9px}
+#find input{display:block;padding:9px 10px;background:#f6f8f9;border:1px solid var(--line);border-radius:7px;width:100%;margin-top:9px}
+#tree{overflow:auto;flex:1;padding:0 12px 10px}
+#tree button{display:flex;width:100%;align-items:center;text-align:left;gap:9px;padding:7px 9px;font-size:13px}
+#tree button.active{background:var(--wash);color:#075b54}
+#tree i{width:10px;height:10px;border-radius:3px;flex:none}
+#tree .mono{min-width:46px}
+#tree h3{color:var(--muted);font-size:12px;padding:10px 9px 4px;font-weight:500}
+aside>p{padding:12px 18px;font-size:12px;background:#f5f8fa;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+@media(min-width:881px) and (max-height:650px){main{height:610px}}
+@media(max-width:880px){
+header{height:auto;min-height:58px;gap:8px;padding:10px 14px}header .links{gap:0}header a{padding:4px 6px;font-size:12px}h1{font-size:16px}
+main{display:block;height:auto}nav{padding:8px;gap:2px;justify-content:space-between}nav button{font-size:13px;padding:8px 6px;scroll-margin-top:165px}nav span{display:none}
+#scene{flex:none;height:clamp(340px,53dvh,610px)}.label{top:12px;left:12px;font-size:11px}
+#camera{top:34px;right:10px}#camera button{font-size:12px;padding:5px 7px}
+footer{padding:14px;font-size:13px}#measure{padding-left:11px;min-width:0}#measure b{font-size:18px}
+aside{border-left:0;border-top:1px solid var(--line)}#tree{flex:none;max-height:355px}#details{max-height:none}
+.bar{gap:5px}.bar button{font-size:13px;padding:7px 9px}.bar input{flex-basis:100%;order:-1}
+}
+@media(max-width:560px){header .links{width:100%;justify-content:space-between}header small{margin-left:auto;font-size:11px}#story{min-width:180px}#measure{font-size:12px}}
+</style>
+<header>
+<svg width="32" height="32" viewBox="0 0 32 32" stroke="#73ddc6" fill="none" stroke-width="2"><path d="M16 2 29 9v14l-13 7-13-7V9Z"/><circle cx="16" cy="16" r="6"/><path d="M16 2v8m5 9 8 4M3 23l8-4"/></svg>
+<h1>R42 腕部快换</h1><small>RP1.3.4　/　数字样件</small>
+<div class="links"><a href="R42.pdf" target="_blank">图册 PDF ↗</a><a href="R42.step" download>总装 STEP ↓</a><a href="BOM.csv" download>物料表 ↓</a><a href="report.md" target="_blank">核验记录 ↗</a></div>
+</header>
+<main><article>
+<nav aria-label="观察场景">
+<button id="assembly"><span>01</span>总装</button>
+<button id="source"><span>02</span>原件</button>
+<button id="flat"><span>03</span>A02 平盖</button>
+<button id="seat"><span>04</span>A03 沉座</button>
+<button id="explode"><span>05</span>拆装</button>
+<button id="motion"><span>06</span>换手</button>
+</nav>
+<div id="scene">
+<div class="label mono" id="label"></div>
+<div class="row" id="camera"><button id="front">正视</button><button id="bottom">底视</button><button id="xray">透视内部</button><button id="reset">复位</button></div>
+<svg id="axes" width="92" height="92" viewBox="-46 -46 92 92" aria-hidden="true"></svg>
+<div id="scale"></div><svg id="leaders" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none"></svg>
+</div>
+<footer>
+<div id="story"><h2 id="title"></h2><p id="lesson"></p></div>
+<div id="measure"></div>
+<div class="bar" id="playback" hidden>
+<button id="go" class="primary">播放</button><button id="back">复装</button><button id="prev">上一步</button>
+<input id="slider" aria-label="动作进度" type="range" min="0" max="1" value="0" step=".001">
+<button id="next">下一步</button><button id="end">到末步</button>
+</div>
+<div class="bar" id="samples" hidden><label for="pose">实体核验姿态</label><select id="pose"></select><span>仅检所列静态位置，连续路径未验</span></div>
+<div class="bar" id="compare"  hidden><button id="switch">切换</button><button id="mark">隐藏重叠</button><span id="legend"></span></div>
+<div class="bar" id="ref" hidden><button id="first">M000330 固定件</button><button id="second">M000331 转接件</button></div>
+</footer>
+</article>
+<aside>
+<div id="details" class="block">
+<div class="tabs"><button class="active" id="teach">教学模式</button><button id="engineer">工程模式</button></div>
+<h2 id="part"></h2><p id="info"></p><div id="actions" class="row"></div><div class="links" id="files"></div>
+</div>
+<div id="find"><div class="row"><h3>装配树</h3><span class="mono" id="count"></span></div>
+<input type="search" id="search" placeholder="查实例、料号或名称" aria-label="搜索装配树"></div>
+<div id="tree"></div>
+<p>拖动旋转，右键平移，滚轮缩放。点击模型查看实例。螺纹、防松、防坠与额定载荷待验证，禁止带载。</p>
+</aside>
+</main>
+<script>/*VENDOR*/</script>
+<script>
+'use strict';
+const D=/*DATA*/, T=CAD, $=id=>document.getElementById(id), V=(...a)=>new T.Vector3(...a);
+const host=$('scene'),scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.1,3000);
+const renderer=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+const canvas=renderer.domElement;
+host.append(canvas);
+renderer.setPixelRatio(Math.min(2,devicePixelRatio));
+camera.up.set(0,0,1);
+const orbit=new T.OrbitControls(camera,canvas);
+orbit.minZoom=.25;orbit.maxZoom=32;
+scene.add(new T.HemisphereLight(0xfffcf6,0xc0d9eb,1.9));
+for(const [x,y,z,k] of [[4,-5,9,2.1],[-5,3,2,1.1],[1,-1,-5,.9]]){
+ const light=new T.DirectionalLight(0xffffff,k);light.position.set(x,y,z);scene.add(light);
+}
+const rows=Object.fromEntries(D.parts.map(p=>[p.id,p]));
+rows.A02={id:'A02',name:'平盖试配',grade:'对照',color:'#e89548',info:'Q3 平盖。两处 Ø3.4 孔位与原件一致。仅用于试配，不计入 R42 用量。'};
+rows.M000331={id:'M000331',name:'RP_Hand 转接件',grade:'资料',color:'#83a3b8',info:'原机接口参照件，保留原始坐标。未装入 R42。'};
+rows.head={id:'head',name:'试配螺钉头',grade:'包络',color:'#37475d',info:'Ø5.5 × 3 实心圆柱包络，不扣除内六角凹槽。仅用于局部干涉计算。'};
+function makeMeshes(data){
+ const objects={};
+ for(const [id,[count,packed]] of Object.entries(data)){
+  const bytes=T.unzlibSync(Uint8Array.from(atob(packed),c=>c.charCodeAt(0)));
+  const g=new T.BufferGeometry();
+  g.setAttribute('position',new T.BufferAttribute(new Float32Array(bytes.buffer,0,count),3));
+  g.setIndex(new T.BufferAttribute(new Uint32Array(bytes.buffer,count*4),1));
+  g.computeVertexNormals();g.computeBoundingBox();
+  const color=id==='A02'?'#e89548':rows[id]?.color;
+  const material=color?new T.MeshStandardMaterial({color,side:T.DoubleSide,roughness:.48,metalness:.18}):
+   new T.MeshBasicMaterial({color:0xff2545,side:T.DoubleSide,depthTest:false,transparent:true});
+  const m=new T.Mesh(g,material);m.name=id;m.visible=false;
+  if(color)m.add(new T.LineSegments(new T.EdgesGeometry(g,27),new T.LineBasicMaterial({color:0x102838,transparent:true,opacity:.36})));
+  else m.renderOrder=10;
+  objects[id]=m;scene.add(m);
+ }
+ return objects;
+}
+const main=makeMeshes(D.geometry),cut=makeMeshes(D.section);
+let mode='assembly',selected='',engineering=false,solo=false,xray=false,mark=true,reference='RP330';
+let visible=[],span=96,progress=0,dir=0,last=0,frame=0;
+const isCut=()=>mode==='flat'||mode==='seat',isMotion=()=>mode==='motion'||mode==='explode';
+const plate=()=>mode==='flat'?'A02':'A03';
+const current=()=>isCut()?cut:main;
+const wrist=id=>!/^T|^V/.test(id);
+function leaders(){
+ const w=host.clientWidth,h=host.clientHeight,svg=$('leaders');
+ svg.replaceChildren();
+ if(w<730||w<h*1.35||selected||xray||camera.zoom!==1||(!isCut()&&mode!=='assembly'))return;
+ const view=camera.position.clone().sub(orbit.target).normalize();
+ if(view.distanceTo((isCut()?V(.25,-1,.19):V(1,-1.65,1.14)).normalize())>.001)return;
+ const flat=mode==='flat';
+ const notes=isCut()?[
+  [plate()+'  盖板',13,0,14,-1,.28],
+  ['A01  槽盘',13,0,3,-1,.73],
+  [flat?'螺钉头包络':'U01  螺钉头',23,0,flat?10.3:9.55+D.depth,1,.36],
+  ['T10  锁销',24,0,7,1,.69]
+ ]:[
+  ['RP330  固定件',-8,-15,28,-1,.26],
+  ['A01  槽盘',-6,-32,3,-1,.7],
+  ['A03  沉座盖板',28,-17,14,1,.38],
+  ['T01  工具盘',28,-19,-5,1,.76]
+ ];
+ svg.innerHTML=notes.map(([title,x,y,z,side,f])=>{
+  const v=V(x,y,z).project(camera),a=w*(v.x+1)/2,b=h*(1-v.y)/2;
+  const end=w/2+side*Math.min(w/2-130,h*.48),row=h*f;
+  return '<path d="M'+a+' '+b+' L'+(end-side*22)+' '+row+' H'+end+'" fill="none" stroke="#587589"/><circle cx="'+a+'" cy="'+b+'" r="3" fill="white" stroke="#426479"/><text x="'+(end+side*8)+'" y="'+(row+4)+'" text-anchor="'+(side===1?'start':'end')+'" fill="#365465" font-size="13">'+title+'</text>';
+ }).join('');
+}
+function draw(){
+ renderer.render(scene,camera);leaders();
+ const unit=host.clientHeight*camera.zoom/(2*camera.top);
+ const size=[.1,.2,.5,1,2,5,10,20,50,100].filter(n=>n*unit<=105).pop()||.1;
+ $('scale').style.width=size*unit+'px';$('scale').textContent=size+' mm';
+ const a=camera.matrixWorldInverse;
+ $('axes').innerHTML=['X','Y','Z'].map((l,i)=>{
+  const v=V(0,0,0).setComponent(i,1).transformDirection(a);
+  const c=['#b24838','#077966','#265aa4'][i],x=26*v.x,y=-26*v.y;
+  return Math.hypot(x,y)<3?'':'<path stroke="'+c+'" stroke-width="2" d="M0 0L'+x+' '+y+'"/><text x="'+1.38*x+'" y="'+(1.38*y+4)+'" text-anchor="middle" fill="'+c+'" font-size="12">'+l+'</text>';
+ }).join('');
+}
+function resize(){
+ const w=host.clientWidth,h=host.clientHeight;
+ const k=span*.5*Math.max(1.12,h/w)*Math.max(1,420/h);
+ camera.top=k;camera.bottom=-k;camera.right=k*w/h;camera.left=-camera.right;
+ camera.updateProjectionMatrix();renderer.setSize(w,h);draw();
+}
+function fit(direction,focus){
+ let center=V(0,0,9),view=V(1,-1.65,1.14);
+ span=86;
+ if(mode==='motion'){span=108;center.z=20;view=V(1,-2,.86)}
+ if(mode==='explode'){span=host.clientWidth<600?258:220;center.z=host.clientWidth<600?55:43;view=V(1,-2,.65)}
+ if(isCut()){center=V(21,3,10);span=26;view=V(.25,-1,.19)}
+ if(mode==='source'||focus){
+  const mesh=current()[focus||reference];
+  const box=new T.Box3().setFromObject(mesh);
+  center=box.getCenter(V());span=box.getSize(V()).length()*1.08;
+  if(mode==='source')view=V(.35,-.65,-1);
+ }
+ camera.position.copy(center).addScaledVector((direction||view).normalize(),550);
+ orbit.target.copy(center);camera.zoom=1;orbit.update();resize();
+}
+orbit.addEventListener('change',draw);
+new ResizeObserver(resize).observe(host);
+function renderSelection(){
+ for(const mesh of scene.children.filter(m=>m.isMesh))mesh.visible=false;
+ for(const id of visible){
+  const mesh=current()[id],highlight=selected===id,ghost=!highlight&&(xray||!!selected);
+  mesh.visible=!solo||highlight;
+  mesh.material.emissive.setHex(highlight?0x114f49:0);
+  mesh.material.transparent=ghost;
+  mesh.material.opacity=ghost?(selected?.063:.18):1;
+  mesh.material.color.set(ghost&&selected?'#96acb7':rows[id].color);
+  mesh.material.depthWrite=!ghost;
+  mesh.children[0].material.opacity=ghost?.075:.36;
+ }
+ const clash=cut[plate()+'_overlap'];
+ if(isCut()&&clash)clash.visible=mark&&!solo;
+ for(const b of $('tree').querySelectorAll('button'))b.classList.toggle('active',b.dataset.id===selected);
+ draw();
+}
+function details(){
+ $('samples').hidden=mode!=='motion'||!engineering||!D.samples.length;
+ const p=rows[selected];
+ $('part').textContent=p?p.id+' · '+p.name:'腕侧与工具侧';
+ $('info').textContent=p?p.info:'橙色盖板把原机固定件连接到深蓝色槽盘。工具盘上的三枚锁销穿入槽口，转动腕侧即可锁合。';
+ if(engineering){
+  $('info').textContent=p?[p.grade,p.material,p.volume!=null?p.volume.toFixed(2)+' mm³':'',p.info].filter(Boolean).join(' · '):D.warning;
+  if(p?.bbox)$('info').textContent+=' 装配包围盒 '+p.bbox.slice(0,3).map((v,i)=>(p.bbox[i+3]-v).toFixed(2)).join(' × ')+' mm。';
+ }
+ $('actions').replaceChildren();$('files').replaceChildren();
+ function action(name,fn){const b=document.createElement('button');b.textContent=name;b.onclick=fn;$('actions').append(b)}
+ function file(name,path){const a=document.createElement('a');a.textContent=name;a.href=path;a.download='';$('files').append(a)}
+ if(p){
+  action('定位',()=>{stop();fit(null,selected)});
+  action(solo?'退出隔离':'单独显示',()=>{solo=!solo;details();renderSelection()});
+  action('取消选择',()=>select(''));
+  if(p.id!=='head')file('STEP ↓',p.id+'.step');
+  if(['A01','A03','T01','A10','T10'].includes(p.id))file('DXF ↓',p.id+'.dxf');
+  if(['A11','A12','T11','T12'].includes(p.id))file('同型件 DXF ↓',p.id.slice(0,2)+'0.dxf');
+  if(p.id==='A03')file('试形 STL ↓','A03.stl');
+  if(engineering&&p.volume)file('BOM ↓','BOM.csv');
+ }else{
+  if(engineering)file('总装 DXF ↓','R42.dxf');
+  action('查看锁销',()=>select('T10'));action('查看盖板',()=>select(plate()));
+ }
+ $('details').scrollTop=0;
+}
+function select(id){
+ stop();
+ if(id&&!visible.includes(id)){
+  if(id==='A02')switchMode('flat');
+  else if(id==='M000331'||(mode==='source'&&id==='RP330')){reference=id;switchMode('source')}
+  else switchMode('assembly');
+ }
+ selected=id;solo=false;details();renderSelection();
+ const b=$('tree').querySelector('.active');if(b){
+  const tree=$('tree'),y=b.getBoundingClientRect().top-tree.getBoundingClientRect().top;
+  if(y<0||y+b.offsetHeight>tree.clientHeight)tree.scrollTop+=y-tree.clientHeight/2;
+ }
+}
+function tree(){
+ const query=$('search').value.toLowerCase().trim();
+ $('tree').replaceChildren();
+ const groups=[
+  ['腕侧 · 固定与旋锁',D.parts.filter(p=>wrist(p.id))],
+  ['工具侧 · 连接与定位',D.parts.filter(p=>!wrist(p.id))],
+  ['对照件 · 不计入用量',[rows.A02,...(main.M000331?[rows.M000331]:[])]]
+ ];
+ let count=0;
+ for(const [name,items] of groups){
+  let first=true;
+  for(const p of items){
+   if(![p.id,p.name,p.info,p.material].join(' ').toLowerCase().includes(query))continue;
+   if(first){const h=document.createElement('h3');h.textContent=name;$('tree').append(h);first=false}
+   const b=document.createElement('button'),dot=document.createElement('i'),code=document.createElement('span');
+   b.dataset.id=p.id;b.classList.toggle('active',p.id===selected);dot.style.background=p.color;
+   code.className='mono';code.textContent=p.id;b.append(dot,code,p.name);b.onclick=()=>select(p.id);
+   $('tree').append(b);count++;
+  }
+ }
+ $('count').textContent=query?count+' 条匹配':D.parts.length+' 个实例';
+ if(!count)$('tree').textContent='未找到匹配零件';
+}
+const stages=['锁合位','绕 Z 轴旋转，对准三处入口','沿 +Z 抬升腕侧','拉开工具侧，留出拆卸空间','沿 +Z 退出 A20–A22','分离盖板与支承套','退出 U00、U01，分离固定件','取出锁销和工具侧紧固件'];
+const steps=()=>mode==='motion'?2:7;
+$('pose').append(new Option('选择采样点',''));
+for(const [i,[angle,z]] of D.samples.entries())$('pose').append(new Option(angle+'° / '+z+' mm',i));
+$('pose').onchange=e=>{
+ if(!e.target.value)return;
+ stop();
+ const [angle,z]=D.samples[+e.target.value];
+ const u=z?z/26:-angle/45;
+ set(((z?1:0)+.5-Math.sin(Math.asin(1-2*u)/3))/2);
+};
+function stage(n){
+ const u=Math.max(0,Math.min(1,progress*steps()-n+1));
+ return u*u*(3-2*u);
+}
+function set(value){
+ progress=Math.max(0,Math.min(1,value));$('slider').value=progress;
+ const turn=-45*stage(1),lift=26*stage(2);
+ for(const p of D.parts){
+  const id=p.id,m=main[id];let z=0;
+  m.rotation.z=0;
+  if(isMotion()){
+   if(wrist(id)){
+    m.rotation.z=turn*Math.PI/180;z=lift;
+    if(/^A2/.test(id))z+=26*stage(4)+41*stage(5)+25*stage(6);
+    if(/^A1/.test(id))z+=15*stage(5);
+    if(/^(RP|A03|U)/.test(id))z+=41*stage(5);
+    if(/^U/.test(id))z-=18*stage(6);
+    if(id==='RP330')z+=25*stage(6);
+   }else{
+    z=-36*stage(3);
+    if(/^T1/.test(id))z+=15*stage(7);
+    if(/^V/.test(id))z+=21*stage(7);
+   }
+  }
+  m.position.z=z;
+ }
+ if(isMotion()){
+  const index=D.samples.findIndex(([angle,z])=>Math.abs(turn-angle)<1e-5&&Math.abs(z-lift)<1e-5);
+  $('pose').value=index<0?'':String(index);
+  const n=Math.ceil(progress*steps());
+  $('title').textContent=n+' / '+steps()+'　'+(dir<0&&n?'复装 · 逆向执行第 '+n+' 步':stages[n]);
+  $('lesson').textContent=mode==='motion'?'工具盘保持不动。腕侧先转至 −45°，再抬升 26 mm。未模拟线缆、载荷或防倒转。':'前两步为解锁与抬升，后续为分组爆炸示意。工具可达性、退牙及连续路径待核。';
+  metric(turn.toFixed(1)+'°',lift.toFixed(2)+' mm 抬升');
+ }
+ draw();
+}
+function metric(value,note,danger=false){
+ const el=$('measure'),strong=document.createElement('b');
+ el.style.color=danger?'var(--accent)':'var(--teal)';strong.textContent=value;el.replaceChildren(strong,note);
+}
+function stop(){
+ dir=0;cancelAnimationFrame(frame);
+ $('go').textContent=mode==='motion'?'播放换手':'播放拆解';
+}
+function tick(time){
+ if(!dir)return;
+ set(progress+dir*Math.min(100,time-last)/(steps()*1650));last=time;
+ if(progress===0&&dir<0||progress===1&&dir>0){stop();set(progress)}
+ else frame=requestAnimationFrame(tick);
+}
+function play(direction){
+ if(dir===direction){stop();return}
+ stop();if(direction>0&&progress===1||direction<0&&progress===0)set(1-progress);
+ dir=direction;last=performance.now();$('go').textContent='暂停';frame=requestAnimationFrame(tick);
+}
+function switchMode(next){
+ if(location.hash!=='#'+next)history.replaceState(null,'','#'+next);
+ if(parent!==window)parent.postMessage({type:'mps:mode',mode:next},'*');
+ const previous=mode==='source'?'':selected;
+ const keep=isCut()&&['flat','seat'].includes(next);
+ stop();mode=next;selected='';solo=false;xray=false;mark=true;
+ $('xray').classList.remove('active');
+ for(const b of document.querySelectorAll('nav button'))b.classList.toggle('active',b.id===mode);
+ $('playback').hidden=!isMotion();$('compare').hidden=!isCut();$('ref').hidden=mode!=='source';
+ $('back').textContent=mode==='motion'?'反向锁合':'倒放复装';
+ $('label').textContent='R42　/　装配坐标　·　mm';
+ visible=D.parts.map(p=>p.id);
+ if(isCut()){
+  const id=plate(),flat=id==='A02',vol=D.volumes[id];
+  visible=['RP330',id,flat?'head':'U01','T10','A01'];
+  $('label').textContent=id+'　/　局部剖切　Y = 0　·　X = +21 mm';
+  $('title').textContent=flat?'平盖下方的螺钉头侵入锁销':'沉座把螺钉头收进盖板';
+  $('lesson').textContent=flat?'橙色平盖下方的深色圆柱为 Ø5.5 × 3 螺钉头包络，红色为它与金色 T10 的共同实体。此试配仅针对项目方案。':'Ø6.2 沉座深 '+D.depth.toFixed(2)+' mm，余壁 '+(6-D.depth).toFixed(2)+' mm。螺钉头相对座面'+(D.clearance>=0?'内缩 ':'凸出 ')+Math.abs(D.clearance).toFixed(2)+' mm。仅核对 U01 与 T10。';
+  metric(vol.toFixed(2),'mm³ 局部重叠',vol>0);
+  $('switch').textContent=flat?'同视角看 A03 沉座':'同视角看 A02 平盖';
+  $('mark').hidden=vol===0;$('mark').textContent='隐藏重叠';
+  $('legend').textContent=flat?'圆柱包络 × T10':'U01 实体 × T10';
+ }else if(mode==='source'){
+  const first=reference==='RP330',hole=D.holes[first?0:1]?.[0];
+  visible=[reference];selected=reference;
+  $('second').disabled=!main.M000331;
+  $('first').classList.toggle('active',first);$('second').classList.toggle('active',!first);
+  $('title').textContent=first?'M000330 · 原机固定件':'M000331 · 原机转接件';
+  $('label').textContent=first?'RP330　/　原件沿 +Z 平移 17 mm':'M000331　/　原件坐标';
+  $('lesson').textContent='从底面观察两孔，中心为 X = ±21、Y = 0 mm，轴向为 Z。孔径无法单独证明螺纹规格。';
+  metric(hole?'Ø'+hole.diameter.toFixed(2):'—','mm · 安装孔');
+ }else if(!isMotion()){
+  $('title').textContent='从腕侧固定件到工具盘';
+  $('lesson').textContent='先看原件孔位，再切到 A02 平盖与 A03 沉座，比较同一枚锁销的避让空间。选择拆装或换手可逐步播放。';
+  metric('−45°','解锁角度 · 绕 Z 轴');
+ }
+ if(previous&&visible.includes(previous))selected=previous;
+ stop();set(0);details();renderSelection();if(!keep)fit();
+}
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>switchMode(b.id);
+$('teach').onclick=$('engineer').onclick=e=>{
+ engineering=e.currentTarget.id==='engineer';
+ $('teach').classList.toggle('active',!engineering);$('engineer').classList.toggle('active',engineering);details();
+};
+$('first').onclick=()=>{reference='RP330';switchMode('source')};
+$('second').onclick=()=>{reference='M000331';switchMode('source')};
+$('search').oninput=tree;
+$('go').onclick=()=>dir?stop():play(1);$('back').onclick=()=>play(-1);
+$('prev').onclick=()=>{stop();set((Math.ceil(progress*steps())-1)/steps())};
+$('next').onclick=()=>{stop();set((Math.floor(progress*steps())+1)/steps())};
+$('end').onclick=()=>{stop();set(1)};
+$('slider').oninput=e=>{stop();set(+e.target.value)};
+$('switch').onclick=()=>switchMode(mode==='flat'?'seat':'flat');
+$('mark').onclick=()=>{mark=!mark;$('mark').textContent=mark?'隐藏重叠':'显示重叠';renderSelection()};
+$('front').onclick=()=>fit(V(0,-1,0));$('bottom').onclick=()=>fit(V(0,-.0001,-1));
+$('reset').onclick=()=>{selected='';switchMode(mode);fit()};
+$('xray').onclick=()=>{xray=!xray;$('xray').classList.toggle('active',xray);renderSelection()};
+const ray=new T.Raycaster();let down;
+canvas.onpointerdown=e=>down=[e.clientX,e.clientY];
+canvas.onclick=e=>{
+ if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;
+ const b=canvas.getBoundingClientRect();
+ ray.setFromCamera({x:2*(e.clientX-b.left)/b.width-1,y:1-2*(e.clientY-b.top)/b.height},camera);
+ const hit=ray.intersectObjects(visible.map(id=>current()[id]).filter(m=>m.visible),false)[0];
+ select(hit?.object.name||'');
+};
+function route(){
+ const next=location.hash.slice(1);
+ switchMode(['assembly','source','flat','seat','explode','motion'].includes(next)?next:'assembly');
+}
+addEventListener('hashchange', route);
+tree();route();
+window.viewer={parts:D.parts,set,switchMode,stop,select,positions:()=>D.parts.map(p=>[p.id,main[p.id].rotation.z,main[p.id].position.z])};
+</script></html>

@@ -1,0 +1,320 @@
+{
+  "unit": "P001/R42",
+  "outputs": {
+    "A01.dxf": "219933e9f64104a19a4226ffd1d1e7ad213f924f0bd798478216263543c13533",
+    "A01.step": "6cc83ea7c926a1991e530fc63a8e197c37061c684ba9f513558927ccb00384be",
+    "A02.step": "aa94d1639d59772f19fd23a48c349330fde9f62e6f93813d7cc3ffaacd514d25",
+    "A03.dxf": "336e6b3652992c28a14b08044ca2f8b933c1de83c5201a98541a2d9e5227790a",
+    "A03.step": "d64002407f53ad1c3c57ebfa919be460484146fd8be5651fa24175aab42c4b16",
+    "A03.stl": "2730fe905070e662b06c08e267b60d9e0b0514119fa26ac5d06960526308ac1c",
+    "A10.dxf": "50e7caf2688d3ca8e13fe0ea3c9a975c34ba974074af68addd5e6ce48b170ad4",
+    "A10.step": "25b57026dcb46643eeae1afd8be35bda7309dfb943063717d195c284eabfe2d5",
+    "A11.step": "feaacf3afef84f1df1c54cdabfe475c00248f4ab2bc6b63e5e8fcb8a2cb2beb4",
+    "A12.step": "5b4ddd9333df15d4da7f194648b27bec2b3adc84d8dca1afe0dbf71b2ddb243d",
+    "A20.step": "009d55b8570f00ae756439d40aebe143fc19a28ed1387fce42df482d76f7c260",
+    "A21.step": "108729924ffe0ed1e07e3b3d907e4f490286d57b747122da19bd4b7c2945753a",
+    "A22.step": "4140d1f621886f90e3dcc5836b11941abc4b564136f524c1e049238bcdadd997",
+    "BOM.csv": "89593014284208954c4228e920158f2ff0252a64eaf9757c66bae21e9531a9ac",
+    "M000331.step": "940f57c8661df67fb012444b374fb14f27169eccd9b28483a8a4977f53532eed",
+    "R42.dxf": "4034a64c3408157542283451b87750ed0f63ac2ec962bd763e80358b3abcb82d",
+    "R42.pdf": "8749cfbece263d0e3115c824d081fa5bcc30cdd3d944d8d4bc846feee067d5bd",
+    "R42.step": "999d7c8a088c41b9f16ae575820c68039e1d3f6c7fe4df6bcdc039cb6b6667e8",
+    "RP330.step": "8da8009c337fed4229da436b9233fa3bae9e3f53dd5017a06409758cb6746756",
+    "T01.dxf": "6cf93f1e272d01c061b708228d7857a1766b35941ee7de174baedfca9fd5a0bc",
+    "T01.step": "4689eb761fb9ff090482ada827fc22c46b603906cc985a8ae4261655ddaf378b",
+    "T10.dxf": "f2357105a7d5099453fc63ba44b47343a6792689326e0fbe8ec2e39062e2f8e9",
+    "T10.step": "c34f04328e5c954dacfb8df4997ddf2cad392960d94ca5e38a42154813b9444c",
+    "T11.step": "2b425ab69ad31e17ff96a063257053c8bd90dece88f4b1c3eae1c2b08a433f95",
+    "T12.step": "987c6b164161a97d98346604b8bb3f1fdace2db3df3142942b7fb273a906f869",
+    "U00.step": "a2f5ac55782d207501816615e1c2b4042294a41d8fcdbf92b46f9f20223113b9",
+    "U01.step": "6c2aa6a938315d0664190032769d390bf074693324148cc291fa0502ebda4cf2",
+    "V00.step": "4fd0ef2c9db2d72b23b4f02fa3c87b146ef5030d4873543f955d6660b44961d7",
+    "V01.step": "954d3483bb68196986a51cdb6e9815d0caee6af9d1a136ed8a9024fc60c6c344",
+    "V02.step": "be8a2779340e0de88c7f54b5c3a2fd4fe2680f411a1de716dd2249e749d3224a",
+    "V03.step": "bb7147e952e4cdca717ab03e0bb332f21b9eb2f7a388e1a68143cf9546967c0b",
+    "index.html": "c3be8ea02dd4fd76146bf2a9aae8e10ecbcbbc71ef6ccbe178a39ffaf64c2fd1",
+    "report.md": "3a2872120cfc8a63b604a31068cbf954d13b4bd6222fee467f5640557bb697de"
+  },
+  "scope": "5e0fd8804dc58d7b3731789a67b245cfd2deb07795f158c7e2208af94816b819",
+  "inputs": {
+    "A01.dxf": "219933e9f64104a19a4226ffd1d1e7ad213f924f0bd798478216263543c13533",
+    "A03.dxf": "336e6b3652992c28a14b08044ca2f8b933c1de83c5201a98541a2d9e5227790a",
+    "A10.dxf": "50e7caf2688d3ca8e13fe0ea3c9a975c34ba974074af68addd5e6ce48b170ad4",
+    "Q3/BOM.csv": "f3d9a495e664846450077aded01e481571b4bb12c248efd1c3516b90dba5309c",
+    "Q3/Q3.step": "96b544d289c495b4ea841722a81a90c1f2d9ebdd267885b6818c7557b9f9d017",
+    "Q3/items.json": "3f7adaff945afd77a295bd1f05fb2f1b43ded99060b21b375d0b7357398403df",
+    "Q3/parts/A01.step": "80127c32df9f4ae2bd6c5e1fad6b0d0ad327230e74d33b3053a8c68e9a2eacdb",
+    "Q3/parts/A02.step": "aa94d1639d59772f19fd23a48c349330fde9f62e6f93813d7cc3ffaacd514d25",
+    "Q3/parts/A10.step": "0b465586eccaac9de5281e185b78c1c055df45126971237934538725f0f482c2",
+    "Q3/parts/A11.step": "ab20065b4a5492e96bd729d4a2bfa747271a0393ec2e1aa3aba5ab00beca55bc",
+    "Q3/parts/A12.step": "62684e90d50caa1feeaf326e3f327f54ab89d35cd28b902e20733916b87b1c47",
+    "Q3/parts/A20.step": "29a9832458be446606704cb94a59bf3834344c3dd500eb2e131e2efefb6ee9e8",
+    "Q3/parts/A21.step": "ce2e7800ad720e32b99bbec242c9da85ab2c8282dfc71e9de94fdb5f429e15ea",
+    "Q3/parts/A22.step": "488d075c3cc285862b991ee2efa4ee3a14ca5f4dfcfef2b9f55415543254f199",
+    "Q3/parts/D01.step": "ada4a57e673796a94e15dc66bb724804e92accce8d7a31e02f1237428dbfa81c",
+    "Q3/parts/T01.step": "cf29c57f6b24b01692673779d21afc496ef8bfea3f20277ae0ed370e2d9d3ab6",
+    "Q3/parts/T10.step": "eb0aca403ca48b8e44fd6e3f53fb72bc1f307845fbec54b6d7e885431d1cfb49",
+    "Q3/parts/T11.step": "7bca8a44f4c2ccf02ee18fbdd5e1adcb14a80401386ccff170cecf14db70a0ae",
+    "Q3/parts/T12.step": "6b2c5147e3789ee66852d43acdc1601a80ae949cfb2f2b6bfd8ff27aa7fd0d86",
+    "Q3/parts/V00.step": "5c7571578302b0757afacf222065b04afd1c84a536f83b904bd62b804ad6c864",
+    "Q3/parts/V01.step": "6e1e4ffac0fef1184dd254431069ceda2e21449d778bdfa9cac69a4852007f8a",
+    "Q3/parts/V02.step": "feb21757d290cb021a0d5ed4374672dc4545e3f2a3b9b190130307aeb6c5d597",
+    "Q3/parts/V03.step": "d8496151bc55de7158b7a5e8ac5a6bba58841c3621c29272971e3c1e93c26fed",
+    "Q3/print-fit/A01.stl": "8e7102485a714100d54ec8a4f3d37003ef7c9b2fc252375cde70f053bcd95c1b",
+    "Q3/print-fit/A02.stl": "89b462eb1f7e5ce84e0a92ddd6cc219cf061384bb4f0ab09cd02252deca98e0e",
+    "Q3/print-fit/A10.stl": "61de95f116734b3e76e28fefdc0702c2ca78398f6cfc35b801bf5fa2914d1545",
+    "Q3/print-fit/A11.stl": "f740ed21e26f309b4d00d43dfc660dbdf602aa582e9f9f198586847e2dc1cecc",
+    "Q3/print-fit/A12.stl": "2e741df217a9367e01e3924533a8198aed2159af5f5884a95e9a9b994f820a48",
+    "Q3/print-fit/D01.stl": "ee4a438e704452c0cb15b78dea409d5549212c95aa3681f6afa9f5ce64dc9500",
+    "Q3/print-fit/T01.stl": "31719bfda0cf7eb56ed5d9bec1a5fd52d0b527f6ac8dc45b36251910550f195a",
+    "Q3/print-fit/T10.stl": "da4cc767ee8bd92082b3bb9ddcef94560c08f1171da47c6d750508405c36d570",
+    "Q3/print-fit/T11.stl": "5c7a53bf6cf2e5f8fff4880dbab9b1f33c4189d454905b26565a799f733bcb00",
+    "Q3/print-fit/T12.stl": "980984b48677705e9ac4796dfacc1702234a8e182accfe795d87af3b57f2f7f4",
+    "R42/A02.step": "aa94d1639d59772f19fd23a48c349330fde9f62e6f93813d7cc3ffaacd514d25",
+    "R42/BOM.csv": "89593014284208954c4228e920158f2ff0252a64eaf9757c66bae21e9531a9ac",
+    "R42/M000331.step": "940f57c8661df67fb012444b374fb14f27169eccd9b28483a8a4977f53532eed",
+    "R42/R42.step": "999d7c8a088c41b9f16ae575820c68039e1d3f6c7fe4df6bcdc039cb6b6667e8",
+    "R42/index.html": "c3be8ea02dd4fd76146bf2a9aae8e10ecbcbbc71ef6ccbe178a39ffaf64c2fd1",
+    "R42/items.json": "adda6381cd205b4dd734ac28d62fc74b2971e52968a3492000e5a7f07f0e043c",
+    "R42/parts/A01.step": "6cc83ea7c926a1991e530fc63a8e197c37061c684ba9f513558927ccb00384be",
+    "R42/parts/A03.step": "d64002407f53ad1c3c57ebfa919be460484146fd8be5651fa24175aab42c4b16",
+    "R42/parts/A10.step": "25b57026dcb46643eeae1afd8be35bda7309dfb943063717d195c284eabfe2d5",
+    "R42/parts/A11.step": "feaacf3afef84f1df1c54cdabfe475c00248f4ab2bc6b63e5e8fcb8a2cb2beb4",
+    "R42/parts/A12.step": "5b4ddd9333df15d4da7f194648b27bec2b3adc84d8dca1afe0dbf71b2ddb243d",
+    "R42/parts/A20.step": "009d55b8570f00ae756439d40aebe143fc19a28ed1387fce42df482d76f7c260",
+    "R42/parts/A21.step": "108729924ffe0ed1e07e3b3d907e4f490286d57b747122da19bd4b7c2945753a",
+    "R42/parts/A22.step": "4140d1f621886f90e3dcc5836b11941abc4b564136f524c1e049238bcdadd997",
+    "R42/parts/RP330.step": "8da8009c337fed4229da436b9233fa3bae9e3f53dd5017a06409758cb6746756",
+    "R42/parts/T01.step": "4689eb761fb9ff090482ada827fc22c46b603906cc985a8ae4261655ddaf378b",
+    "R42/parts/T10.step": "c34f04328e5c954dacfb8df4997ddf2cad392960d94ca5e38a42154813b9444c",
+    "R42/parts/T11.step": "2b425ab69ad31e17ff96a063257053c8bd90dece88f4b1c3eae1c2b08a433f95",
+    "R42/parts/T12.step": "987c6b164161a97d98346604b8bb3f1fdace2db3df3142942b7fb273a906f869",
+    "R42/parts/U00.step": "a2f5ac55782d207501816615e1c2b4042294a41d8fcdbf92b46f9f20223113b9",
+    "R42/parts/U01.step": "6c2aa6a938315d0664190032769d390bf074693324148cc291fa0502ebda4cf2",
+    "R42/parts/V00.step": "4fd0ef2c9db2d72b23b4f02fa3c87b146ef5030d4873543f955d6660b44961d7",
+    "R42/parts/V01.step": "954d3483bb68196986a51cdb6e9815d0caee6af9d1a136ed8a9024fc60c6c344",
+    "R42/parts/V02.step": "be8a2779340e0de88c7f54b5c3a2fd4fe2680f411a1de716dd2249e749d3224a",
+    "R42/parts/V03.step": "bb7147e952e4cdca717ab03e0bb332f21b9eb2f7a388e1a68143cf9546967c0b",
+    "R42/print-fit/A03.stl": "2730fe905070e662b06c08e267b60d9e0b0514119fa26ac5d06960526308ac1c",
+    "R42.dxf": "4034a64c3408157542283451b87750ed0f63ac2ec962bd763e80358b3abcb82d",
+    "R42.pdf": "8749cfbece263d0e3115c824d081fa5bcc30cdd3d944d8d4bc846feee067d5bd",
+    "T01.dxf": "6cf93f1e272d01c061b708228d7857a1766b35941ee7de174baedfca9fd5a0bc",
+    "T10.dxf": "f2357105a7d5099453fc63ba44b47343a6792689326e0fbe8ec2e39062e2f8e9",
+    "assembly.json": "5d2b1fb74bc74b7263ad2009d439d22aa1e81bbd5cb8b4045fd05e1445560189",
+    "original/LICENSE": "c1432111d0aeefc9d1ced8105d2d4ed07d5dcb1fd43abb5d4616c4f9ef96e08f",
+    "original/LICENSES.md": "8dd4a7313e6b4fe5a82defe52ec76362f738fba0029f1c895cd148e809b16b6b",
+    "original/M000330.step": "7f0f7ba83b768052a53a6712bac14a167fe0fb189b2417530cedcfaaec4c9c47",
+    "original/M000331.step": "940f57c8661df67fb012444b374fb14f27169eccd9b28483a8a4977f53532eed",
+    "original/origin.json": "968752cb8aeabf64f4680c1f2e82da19beb9a731fef6d87b9a63b56a5f8af7e9",
+    "parameters.json": "7d8411736952ee4c0bb4e7cd8fe52c6719e88d1ab23aeb122e2e0b192b98116c",
+    "recipe/rebuild.py": "796c2c6b2ccff6ad8d4a0a795ecb0c2bce8a55c9c7c08fb1d0117bb61e56c76a",
+    "recipe/tools/drawings.py": "5fde6d27a5f5f208a6c1964bb941c5a614814c5c91088fca77c63318011d935c",
+    "recipe/tools/model.py": "7d84f30f2ef22994cade4ec569ab6223affce18531acaedf840713f702473a8f",
+    "recipe/tools/quickchange.py": "b84e72e4136740e65fefa32314fa79209c3ef62ee4d6be2bcb378c9907031933",
+    "recipe/tools/r42_common.py": "adc6125110700d1eb4caa4f04670ef7b7aaf4ddaf8df44e975d0e27ee288d3ff",
+    "recipe/tools/viewer.html": "3fe0ec6f1a3cb0e32eb6cc0a7736dd30055736b7eff7b1204c30e7734fc95fef",
+    "recipe/tools/viewer.py": "fef5bc8130c7a4bd0f066e5d8e2f871a906f787d52706d98c927b7d42074ab8a",
+    "report.md": "3a2872120cfc8a63b604a31068cbf954d13b4bd6222fee467f5640557bb697de"
+  },
+  "files": {
+    "interactive": [
+      "index.html"
+    ],
+    "bom": [
+      "BOM.csv"
+    ],
+    "report": [
+      "report.md"
+    ],
+    "step": [
+      "R42.step",
+      "A02.step",
+      "M000331.step",
+      "RP330.step",
+      "U00.step",
+      "U01.step",
+      "A03.step",
+      "T01.step",
+      "V00.step",
+      "V01.step",
+      "V02.step",
+      "V03.step",
+      "T10.step",
+      "T11.step",
+      "T12.step",
+      "A01.step",
+      "A10.step",
+      "A20.step",
+      "A11.step",
+      "A21.step",
+      "A12.step",
+      "A22.step"
+    ],
+    "pdf": [
+      "R42.pdf"
+    ],
+    "dxf": [
+      "A01.dxf",
+      "A03.dxf",
+      "A10.dxf",
+      "R42.dxf",
+      "T01.dxf",
+      "T10.dxf"
+    ],
+    "stl": [
+      "A03.stl"
+    ]
+  },
+  "held": {},
+  "evidence": [
+    {
+      "project": "RoboParty RP1.3.4 · 28 DOF",
+      "repository": "https://github.com/Roboparty/RP1_hardware/tree/69d03044283d72c5684c0963823eee5213069b10",
+      "files": {
+        "M000330.step": {
+          "source": "01_Mechanic/02_Manufacturing/01_CNC/7DOF/YCL.M000330 转接板固定件.STEP",
+          "sha256": "7f0f7ba83b768052a53a6712bac14a167fe0fb189b2417530cedcfaaec4c9c47"
+        },
+        "M000331.step": {
+          "source": "01_Mechanic/02_Manufacturing/01_CNC/7DOF/YCL.M000331 RP_Hand转接件.STEP",
+          "sha256": "940f57c8661df67fb012444b374fb14f27169eccd9b28483a8a4977f53532eed"
+        }
+      }
+    }
+  ],
+  "limits": "局部工程复原与设计评审。底孔螺纹、有效旋合、线束、防倒转及防坠未验证。禁止带载。",
+  "tests": [
+    {
+      "project_verification": {
+        "source": [
+          {
+            "file": "M000330.step",
+            "sha256": "7f0f7ba83b768052a53a6712bac14a167fe0fb189b2417530cedcfaaec4c9c47",
+            "holes": [
+              {
+                "diameter": 2.499999999999995,
+                "x": -21.000000000000004,
+                "y": 6.909145436597291e-15,
+                "start": -5.510910596162992e-17,
+                "end": 6.500000000000001
+              },
+              {
+                "diameter": 2.499999999999995,
+                "x": 20.999999999999996,
+                "y": -5.9496459544499185e-15,
+                "start": -5.510910596162992e-17,
+                "end": 6.500000000000001
+              }
+            ]
+          },
+          {
+            "file": "M000331.step",
+            "sha256": "940f57c8661df67fb012444b374fb14f27169eccd9b28483a8a4977f53532eed",
+            "holes": [
+              {
+                "diameter": 3.3999999999999932,
+                "x": -21.0,
+                "y": 7.776507174585695e-15,
+                "start": 0.0,
+                "end": 3.0
+              },
+              {
+                "diameter": 3.3999999999999932,
+                "x": 21.0,
+                "y": -5.082284216461515e-15,
+                "start": 0.0,
+                "end": 3.0
+              }
+            ]
+          }
+        ],
+        "scope": "Independent trial, not OEM assembly",
+        "depth_mm": 3.2,
+        "flush_mm": 0.2,
+        "static_overlaps": [],
+        "flat_head_without_counterbore_interference_mm3": 29.697868053466014,
+        "angle_deg_lift_mm": [
+          [
+            0,
+            0
+          ],
+          [
+            -2.5,
+            0
+          ],
+          [
+            -17.5,
+            0
+          ],
+          [
+            -30,
+            0
+          ],
+          [
+            -37.5,
+            0
+          ],
+          [
+            -45,
+            0
+          ],
+          [
+            -45,
+            1.5
+          ],
+          [
+            -45,
+            4.5
+          ],
+          [
+            -45,
+            6.25
+          ],
+          [
+            -45,
+            9
+          ],
+          [
+            -45,
+            10
+          ],
+          [
+            -45,
+            26
+          ]
+        ],
+        "mesh": {
+          "file": "A03.stl",
+          "sha256": "2730fe905070e662b06c08e267b60d9e0b0514119fa26ac5d06960526308ac1c",
+          "triangles": 5060,
+          "volume_mm3": 18784.145704123544,
+          "closed": true,
+          "consistent_winding": true,
+          "components": 1,
+          "size_mm": [
+            66.0,
+            66.0,
+            6.0
+          ],
+          "limit": "No slicing or physical print verified"
+        }
+      },
+      "instances": 19
+    },
+    {
+      "file": "A03.stl",
+      "sha256": "2730fe905070e662b06c08e267b60d9e0b0514119fa26ac5d06960526308ac1c",
+      "triangles": 5060,
+      "volume_mm3": 18784.145704123544,
+      "closed": true,
+      "consistent_winding": true,
+      "components": 1,
+      "size_mm": [
+        66.0,
+        66.0,
+        6.0
+      ],
+      "limit": "No slicing or physical print verified"
+    }
+  ]
+}

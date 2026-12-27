@@ -1,0 +1,129 @@
+{
+  "assets/three.txt": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+  },
+  "assets/fflate.txt": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243"
+  },
+  "assets/vendor.min.js": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "e51c3cdf079f076949cab315ca5c4b6ae8d344877b10085d2ae87ff00ed8a96f"
+  },
+  "references/review.md": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "5176d3ecd24a2bdbe7d4448d129e904b2bfd634485de83a9f288d49ad0c3d68d"
+  },
+  "scripts/flow.py": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "47f835dbc0c46f5b2868bb71b693067db316151084640268dea11973aea2b221"
+  },
+  "scripts/render.py": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "3397516a6402d78f654639ad77bf15d1a75871cea1c78e6203c970ab2553aa85"
+  },
+  "scripts/media.py": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "0ebefbfdff41ec08edef5b6a675e743f629f95709bc4d2b28204124e69df067c"
+  },
+  "scripts/dwg/ACadSharp.LICENSE.txt": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "3ca5f3195b1f3056543596f7bb413bb143484c53ca9def699af8f7964f509190"
+  },
+  "scripts/dwg/CSUtilities.LICENSE.txt": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "1470b2a639ca88a2300888c058da79bf20ce81a985896a03c6d2c54e4c69e8ef"
+  },
+  "scripts/dwg/Bridge.csproj": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "547cc759cd55c8ee8f42959a82a34b05e193f2f8444a0e14de4fbb45040d8fa1"
+  },
+  "scripts/dwg/Program.cs": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "b953e122edbb4bfba0fdeefc4cd7977fa198be950364e523ed0738931566cd62"
+  },
+  "scripts/dwg/adapter.py": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "cdd6f7e76209060f33818eb3e1c74254d8190c61f849e7f700ec966b5134900c"
+  },
+  "scripts/dwg/bootstrap.py": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "e588d0171c40688989d24d6c1670214659e349052ecc1bcd96e8cc3e53ab8992"
+  },
+  "scripts/projection.py": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "fb5defef511b0c93256a4b94c44399dccdfc88a9417352b832649922e26098e3"
+  },
+  "scripts/quality.py": {
+    "source": "mechanical-product-studio",
+    "targets": [
+      "dexterous-hand-studio",
+      "humanoid-robot-studio"
+    ],
+    "sha256": "0c568525ecbf8d7667867fc74a34e904fe89f78ffc7d842241833051b0b706a3"
+  },
+  "scripts/sheets.py": {
+    "source": "dexterous-hand-studio",
+    "targets": [
+      "humanoid-robot-studio"
+    ],
+    "sha256": "142ddbbbe19b81d62526bf38f928877d8883f19b76e642235c9a483ed6e9fddf"
+  }
+}

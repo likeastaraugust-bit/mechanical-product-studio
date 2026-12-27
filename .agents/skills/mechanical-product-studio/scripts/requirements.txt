@@ -6,3 +6,4 @@ openpyxl==3.1.5
 playwright==1.66.1
 imageio-ffmpeg==0.6.0
 pypdf==6.21.4
+trimesh>=4,<5

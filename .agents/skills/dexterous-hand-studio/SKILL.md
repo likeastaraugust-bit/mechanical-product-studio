@@ -5,7 +5,7 @@ description: 为多指灵巧手及指节、掌架、腕部接口、无刷电机�
 
 # 灵巧手机械设计与验证
 
-使用本项目内的 `$dexterous-hand-studio`，从本文件所在目录读取 scripts、assets 和 references。机械臂本体、普通夹爪及臂侧法兰交给 `$mechanical-product-studio`。整臂配手时分别建批次，核对腕部接口与坐标系。
+使用本项目内的 `$dexterous-hand-studio`，从本文件所在目录读取 scripts、assets 和 references。机械臂本体、普通夹爪及臂侧法兰交给 `$mechanical-product-studio`。整臂配手时分别建批次，核对腕部接口与坐标系。人形整机、上下肢和跨系统装配由 `$humanoid-robot-studio` 负责。交换资料时记录版本、实例、单位、手别、零位、变换和接口边界。
 
 单独复用时保留整个技能目录和许可。名录流程与 R1 建模可独立运行，内置 [R1 参数](assets/right.json)。R2 和 J1 的专用复现另需下文指明的示例文件。
 

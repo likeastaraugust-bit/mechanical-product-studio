@@ -1,0 +1,30 @@
+﻿实例,区域,中文名称,连杆,父实例,关节名,父坐标位移 X mm,Y mm,Z mm,轴 X,轴 Y,轴 Z,下限 °,上限 °,速度 rad/s,effort Nm,URDF 质量 kg,外观网格,参考图号
+R00,中轴,骨盆基座,base_link,,,0,0,0,,,,,,,,3.295,base_link.STL / base_link_hip_flange_blue.STL,RP1-B01
+R01,左腿,左髋俯仰,left_hip_pitch_link,R00,left_hip_pitch_joint,-38.43,62.987,-51.638999999999996,0.0,1.0,0.0,-163.86593,163.86593,13.61356817,140.0,1.83930168,left_hip_pitch_link.STL,RP1-B01
+R02,左腿,左髋侧摆,left_hip_roll_link,R01,left_hip_roll_joint,31.915,61.254000000000005,-60.672,1.0,0.0,0.0,-42.39888,148.96903,13.61356817,140.0,1.473,left_hip_roll_link.STL,RP1-B01
+R03,左腿,左髋旋转,left_hip_yaw_link,R02,left_hip_yaw_joint,-12.697999999999999,0.0,-129.0,0.0,0.0,-1.0,-158.13635,158.13635,16.23156204,55.0,2.483,left_hip_yaw_link.STL,RP1-B01
+R04,左腿,左膝屈伸,left_knee_link,R03,left_knee_joint,-33.201,-30.809,-165.08999999999997,0.0,-1.0,0.0,-162.14706,3.43775,13.61356817,140.0,2.557,left_knee_link.STL,RP1-B01
+R05,左腿,左踝俯仰,left_ankle_pitch_link,R04,left_ankle_pitch_joint,31.31,30.811,-305.33,0.0,1.0,0.0,-44.69071,34.95043,15.70796327,64.0,0.16605731,left_ankle_pitch_link.STL,RP1-B01
+R06,左腿,左踝侧摆,left_ankle_roll_link,R05,left_ankle_roll_joint,13.067,0.0,-18.922,0.9999936778582222,0.0,0.0035558745177795407,-14.8969,14.8969,15.70796327,64.0,0.643,left_ankle_roll_link_visual_white.STL / left_ankle_roll_detail_blue.STL,RP1-B01
+R07,右腿,右髋俯仰,right_hip_pitch_link,R00,right_hip_pitch_joint,-38.43,-69.013,-51.638999999999996,0.0,-1.0,0.0,-163.86593,163.86593,13.61356817,140.0,1.84174869,right_hip_pitch_link.STL,RP1-B01
+R08,右腿,右髋侧摆,right_hip_roll_link,R07,right_hip_roll_joint,31.915,-61.254000000000005,-60.672,1.0,0.0,0.0,-148.96903,42.39888,13.61356817,140.0,1.473,right_hip_roll_link.STL,RP1-B01
+R09,右腿,右髋旋转,right_hip_yaw_link,R08,right_hip_yaw_joint,-12.697999999999999,0.0,-129.0,0.0,0.0,-1.0,-158.13635,158.13635,16.23156204,55.0,2.483,right_hip_yaw_link.STL,RP1-B01
+R10,右腿,右膝屈伸,right_knee_link,R09,right_knee_joint,-33.2010004232152,30.808966501239503,-165.090022909223,0.0,1.0,0.0,-3.43775,162.14706,13.61356817,140.0,2.557,right_knee_link.STL,RP1-B01
+R11,右腿,右踝俯仰,right_ankle_pitch_link,R10,right_ankle_pitch_joint,31.31,-30.809,-305.33,0.0,1.0,0.0,-44.69071,34.95043,15.70796327,64.0,0.16605731,right_ankle_pitch_link.STL,RP1-B01
+R12,右腿,右踝侧摆,right_ankle_roll_link,R11,right_ankle_roll_joint,13.067,0.0,-18.922,0.9999936778582222,0.0,0.003555874517779841,-14.8969,14.8969,15.70796327,64.0,0.643,right_ankle_roll_link_visual_white.STL / right_ankle_roll_detail_blue.STL,RP1-B01
+R13,中轴,腰部侧倾,waist_roll_link,R00,waist_roll_joint,-7.57994881845658,-3.01269924435144,52.983830364694704,1.0,0.0,0.0,-40.10705,40.10705,13.61356817,140.0,1.53201882,waist_roll_link.STL,RP1-B01
+R14,中轴,腰部旋转与躯干,waist_yaw_link,R13,waist_yaw_joint,-30.8449999997339,0.0,67.9999999997294,0.0,0.0,-1.0,-166.73072,166.73072,13.61356817,140.0,8.343,waist_yaw_link_visual_white.STL / waist_yaw_logo_visual_blue.STL,RP1-B01
+R15,左臂,左肩俯仰,left_shoulder_pitch_link,R14,left_shoulder_pitch_joint,0.0,116.496194698121,198.48715574272,0.0,0.9961946400682693,0.08715640595648427,-194.80565,134.64508,16.23156204,55.0,0.82850012,left_shoulder_pitch_link.STL,RP1-B01
+R16,左臂,左肩外展,left_shoulder_roll_link,R15,left_shoulder_roll_joint,28.743295100689103,65.3494445514435,-14.608906526987,1.0,0.0,0.0,-26.92902,166.15776,15.70796327,32.0,0.76916758,left_shoulder_roll_link.STL,RP1-B01
+R17,左臂,左肩旋转,left_shoulder_yaw_link,R16,left_shoulder_yaw_joint,-19.0574930004302,0.0,-105.00003999409701,0.0,0.0,-1.0,-164.43889,164.43889,15.70796327,32.0,0.9522732,left_shoulder_yaw_link.STL,RP1-B01
+R18,左臂,左肘屈伸,left_elbow_link,R17,left_elbow_joint,20.796,-31.887999999999998,-104.14,0.0,-1.0,0.0,-91.67325,71.04677,15.70796327,32.0,0.77922872,left_elbow_link.STL,RP1-B01
+R19,左臂,左腕滚转,left_wrist_roll_link,R18,left_wrist_roll_joint,116.09338199403301,31.859446289993002,-18.792758497932198,1.0,0.0,0.0,-146.6772,146.6772,15.70796327,32.0,0.16115938,left_wrist_roll_link.STL,RP1-B01
+R20,左臂,左腕偏航,left_wrist_yaw_link,R19,left_wrist_yaw_joint,53.0,0.0,20.701,0.0,0.0,-1.0,-69.90085,69.90085,15.70796327,32.0,1.03494219,left_wrist_yaw_link.STL,RP1-B01
+R21,左臂,左腕俯仰,left_wrist_pitch_link,R20,left_wrist_pitch_joint,62.135999999999996,29.458000000000002,-26.067,0.0,1.0,0.0,-69.90085,69.90085,15.70796327,32.0,0.07319805,left_wrist_pitch_link.STL,RP1-B01
+R22,右臂,右肩俯仰,right_shoulder_pitch_link,R14,right_shoulder_pitch_joint,0.0,-116.496194698064,198.487155742749,0.0,-0.9961946400682693,0.08715640595648427,-134.64508,194.80565,16.23156204,55.0,0.82850796,right_shoulder_pitch_link.STL,RP1-B01
+R23,右臂,右肩外展,right_shoulder_roll_link,R22,right_shoulder_roll_joint,28.743295100742202,-65.3494445235536,-14.6089065305009,1.0,0.0,0.0,-166.15776,26.92902,15.70796327,32.0,0.80442734,right_shoulder_roll_link.STL,RP1-B01
+R24,右臂,右肩旋转,right_shoulder_yaw_link,R23,right_shoulder_yaw_joint,-19.0573923593691,0.0,-105.000126276637,0.0,0.0,-1.0,-164.43889,164.43889,15.70796327,32.0,0.95225273,right_shoulder_yaw_link.STL,RP1-B01
+R25,右臂,右肘屈伸,right_elbow_link,R24,right_elbow_joint,20.7956801502895,31.887525882762002,-104.13522272348399,0.0,1.0,0.0,-71.04677,91.67325,15.70796327,32.0,0.77922499,right_elbow_link.STL,RP1-B01
+R26,右臂,右腕滚转,right_wrist_roll_link,R25,right_wrist_roll_joint,116.09334409225,-31.859369715491,-18.792729968833697,1.0,0.0,0.0,-146.6772,146.6772,15.70796327,32.0,0.16115938,right_wrist_roll_link.STL,RP1-B01
+R27,右臂,右腕偏航,right_wrist_yaw_link,R26,right_wrist_yaw_joint,53.0,0.0,20.701,0.0,0.0,-1.0,-69.90085,69.90085,15.70796327,32.0,1.03493727,right_wrist_yaw_link.STL,RP1-B01
+R28,右臂,右腕俯仰,right_wrist_pitch_link,R27,right_wrist_pitch_joint,62.135999999999996,-29.458000000000002,-26.067,0.0,-1.0,0.0,-69.90085,69.90085,15.70796327,32.0,0.07221264,right_wrist_pitch_link.STL,RP1-B01

@@ -1,0 +1,14 @@
+{
+  "project": "RoboParty RP1.3.4 · 28 DOF",
+  "repository": "https://github.com/Roboparty/RP1_hardware/tree/69d03044283d72c5684c0963823eee5213069b10",
+  "files": {
+    "M000330.step": {
+      "source": "01_Mechanic/02_Manufacturing/01_CNC/7DOF/YCL.M000330 转接板固定件.STEP",
+      "sha256": "7f0f7ba83b768052a53a6712bac14a167fe0fb189b2417530cedcfaaec4c9c47"
+    },
+    "M000331.step": {
+      "source": "01_Mechanic/02_Manufacturing/01_CNC/7DOF/YCL.M000331 RP_Hand转接件.STEP",
+      "sha256": "940f57c8661df67fb012444b374fb14f27169eccd9b28483a8a4977f53532eed"
+    }
+  }
+}

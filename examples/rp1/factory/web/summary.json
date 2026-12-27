@@ -1,0 +1,68 @@
+{
+ "revision": "69d03044283d72c5684c0963823eee5213069b10",
+ "source": "https://github.com/Roboparty/RP1_hardware/tree/69d03044283d72c5684c0963823eee5213069b10",
+ "files": 255,
+ "active_skus": 142,
+ "active_pieces": 201,
+ "groups": {
+  "CNC": [
+   99,
+   141
+  ],
+  "PRINT": [
+   37,
+   52
+  ],
+  "RUBBER": [
+   6,
+   8
+  ]
+ },
+ "excluded": [
+  "M000372",
+  "M000373",
+  "M000374",
+  "M000376",
+  "M000371",
+  "M000375"
+ ],
+ "cmf_pdf_total": 95,
+ "cmf_matched": 71,
+ "cmf_workbook_matched": 71,
+ "original_steps": 140,
+ "valid_originals": 130,
+ "invalid_originals": [
+  "YCL.M000312",
+  "YCL.M000448",
+  "YCL.M000452",
+  "YCL.M000481",
+  "YCL.M000642",
+  "YCL.M000667",
+  "YCL.M000670",
+  "YCL.M000674",
+  "YCL.M000926"
+ ],
+ "recovery_candidates": [
+  "YCL.M000663"
+ ],
+ "missing": [
+  "YCL.A000018",
+  "YCL.A000019"
+ ],
+ "sheets": 140,
+ "dxf_dimensions": 420,
+ "cylinders": 10956,
+ "stls": 37,
+ "stl_mesh_precheck": 34,
+ "stl_held": [
+  "YCL.M000926",
+  "YCL.M000976",
+  "YCL.M000977"
+ ],
+ "held_count": 24,
+ "missing_drawing": [
+  "YCL.A000018",
+  "YCL.A000019"
+ ],
+ "scope": "Reference only. No manufacturing or assembly release."
+}

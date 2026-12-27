@@ -1,0 +1,12 @@
+<robot name="Hinge">
+  <link name="base"><visual><geometry><mesh filename="base.stl" scale=".001 .001 .001"/></geometry></visual></link>
+  <link name="arm"><visual><geometry><mesh filename="arm.stl" scale=".001 .001 .001"/></geometry></visual></link>
+  <link name="tcp"/>
+  <joint type="fixed" name="tool">
+    <parent link="arm"/><child link="tcp"/><origin xyz="{length_m} 0 .006"/>
+  </joint>
+  <joint type="revolute" name="swing">
+    <parent link="base"/><child link="arm"/><axis xyz="0 0 1"/>
+    <limit lower="-1.5707963267948966" upper="1.5707963267948966" effort="1" velocity="1"/>
+  </joint>
+</robot>

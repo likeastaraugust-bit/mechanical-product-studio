@@ -3,18 +3,13 @@ from html import escape as e
 import json
 from pathlib import Path
 import re
+from sync_skills import sync
 
 SITE = Path(__file__).resolve().parent
 ROOT = SITE.parent
 SKILLS = ROOT / '.agents' / 'skills'
 GIT = 'https://github.com/likeastaraugust-bit/mechanical-product-studio'
 NAV = {'index.html':'首页', 'workflows.html':'工作流', 'gallery.html':'案例库', 'resources.html':'资源中心'}
-COMMON = ['assets/' + f for f in ('three.txt','fflate.txt','vendor.min.js')] + [
-    'references/review.md','scripts/flow.py','scripts/render.py','scripts/media.py'
-] + ['scripts/dwg/' + f for f in (
-    'ACadSharp.LICENSE.txt','CSUtilities.LICENSE.txt','Bridge.csproj',
-    'Program.cs','adapter.py','bootstrap.py')]
-
 
 def read(name):
     return (SITE / name).read_text(encoding='utf8')
@@ -57,11 +52,8 @@ def verify(data):
     used = {r[0] for w in data['workflows'] for r in w['files']}
     if stale := set(files) - used:
         raise ValueError(f"Stale Skill file descriptions: {sorted(stale)}")
-    a = SKILLS / 'mechanical-product-studio'
+    sync(check=True)
     b = SKILLS / 'dexterous-hand-studio'
-    for p in COMMON:
-        if (a/p).read_bytes() != (b/p).read_bytes():
-            raise ValueError('Shared Skill files differ: '+p)
     if (b/'assets/right.json').read_bytes() != (ROOT/'examples/dh16/sample/right.json').read_bytes():
         raise ValueError('R1 reference parameter mismatch')
     for c in data['cases']:
@@ -77,7 +69,7 @@ def page(filename, title, content, active=None, attrs=''):
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · Mechanical Product Studio</title>
-<meta name="description" content="机器人设计工作流与项目级 Codex 技能。浏览机械臂和灵巧手的三维拆装、关节驱动、模型、图纸与核验记录。">
+<meta name="description" content="机器人设计工作流与项目级 Codex 技能。浏览机械臂、灵巧手和人形机器人的三维拆装、关节驱动、模型、图纸与核验记录。">
 <link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css">
 <script src="site/catalog.js" defer></script><script src="site/app.js" defer></script></head>
 <body {attrs}>
@@ -120,7 +112,7 @@ def overview(lines, cases):
 </div></section>
 <section class="wrap block" id="studio">
 <div class="kicker">02　 /　 CASES</div><div class="head"><h2>在样件上看设计结果</h2><a class="link" href="gallery.html">全部案例　→</a></div>
-{cards(cases[:3])}</section>'''
+{cards(cases[:4])}</section>'''
 
 
 def selector(lines, all_label=''):
@@ -156,30 +148,38 @@ def links(entries, download=False):
     output = ''
     for label, url, info in entries:
         dl = ' download' if download and url.lower().endswith((
-            '.mp4','.zip','.csv','.step','.fcstd','.dxf')) else ''
+            '.mp4','.glb','.stl','.zip','.csv','.step','.fcstd','.dxf')) else ''
         output += f'<a href="{e(url)}"{dl}>{e(label)}<span>{e(info)}</span></a>\n'
     return output
 
 
 def demo(c):
+    if c.get('video'):
+        media = f'''<video controls playsinline preload="none" poster="{c['cover']}" src="{c['video']}" aria-label="{e(c['name'])}演示"></video>'''
+        action = '直接观看视频'
+    else:
+        media = f'<img src="{e(c["still"])}" alt="{e(c["name"])}剖面">'
+        action = '阅读图文记录'
+    links_to_parts = ''.join(f'<a href="{e(path)}">{e(title)} ↗</a>' for title,path in c.get('related',[]))
+    related = f'<div class="case-paths">{links_to_parts}</div>' if links_to_parts else ''
     buttons = ''.join(f'<button data-mode="{e(url)}" aria-pressed="false">{e(name)}</button>'
                       for name,url,_ in c['modes'])
     return f'''
 <section class="wrap sub bench" id="studio">
 <div class="kicker"><a href="gallery.html?line={c['workflow']}">← 案例库</a>　 /　 {e(c['version'])}</div>
-<div class="head"><h1>{e(c['name'])}</h1><a class="link" href="resources.html#{c['id']}">模型、图纸与核验　↗</a></div>
+<div class="head"><h1>{e(c['name'])}</h1><a class="link" href="resources.html#{c['id']}">模型、图纸与核验　↗</a></div>{related}
 <div id="player">
 <div class="controls"><div id="modes" aria-label="工作台视图">{buttons}</div>
 <div><button id="full">全屏 ⛶</button><a id="open" href="{e(c['viewer'])}" target="_blank" rel="noopener">独立打开 ↗</a></div></div>
 <div id="frame"><button id="load"><img src="{c['cover']}" alt="{e(c['name'])}预览"><span class="btn">载入 3D 工作台　→</span></button></div>
 </div>
 <p id="tip" aria-live="polite">{e(c['modes'][0][2])}</p>
-<p class="hint">{e(c['note'])} 交互需要 WebGL 2，也可以<a class="link" href="#film">直接观看视频</a>。</p>
+<p class="hint">{e(c['note'])} 交互需要 WebGL 2，也可以<a class="link" href="#film">{action}</a>。</p>
 </section>
 <section class="band" id="film"><div class="wrap block">
 <div class="kicker">DEMO　 /　 {e(c['version'])}</div>
 <h2>演示与设计记录</h2>
-<div class="viewer"><video controls playsinline preload="none" poster="{c['cover']}" src="{c['video']}" aria-label="{e(c['name'])}演示"></video>
+<div class="viewer">{media}
 <div>{links(c['links'])}</div></div>
 <div class="next"><a href="workflows.html?line={c['workflow']}#workflow">回看这条工作流　→</a><a href="resources.html#{c['id']}">下载本例资料　→</a></div>
 </div></section>'''

@@ -111,13 +111,20 @@ def build(unit, scope, product, u, src, out, qa):
         dest.mkdir()
         files = {}
 
-        def add(fmt, name):
+        seen = set()
+
+        def add(fmt, name, nested=False):
             need(
-                Path(name).name == name
+                (nested or Path(name).name == name)
+                and not Path(name).is_absolute() and ".." not in Path(name).parts
+                and name == Path(name).as_posix() and chr(92) not in name
+                and name.casefold() not in seen
                 and name not in ("checks.json", ".", "..")
                 and not (dest / name).exists(),
                 "duplicate or unsafe name",
             )
+            seen.add(name.casefold())
+            (dest / name).parent.mkdir(parents=True, exist_ok=True)
             files.setdefault(fmt, []).append(name)
             return dest / name
 
@@ -130,6 +137,7 @@ def build(unit, scope, product, u, src, out, qa):
                     path in inputs
                     and Path(path).suffix.lower()
                     in {
+                        "urdf": [".urdf", ".dae", ".obj", ".stl", ".mtl", ".png", ".jpg"],
                         "interactive": [".html"],
                         "autoplay": [".html"],
                         "lesson": [".html"],
@@ -138,7 +146,17 @@ def build(unit, scope, product, u, src, out, qa):
                     }.get(fmt, ["." + fmt]),
                     "prepared input",
                 )
-                shutil.copyfile(src / path, add(fmt, Path(path).name))
+                if fmt == "urdf":
+                    target = add(fmt, path, nested=True)
+                else:
+                    target = add(fmt, Path(path).name)
+                shutil.copyfile(src / path, target)
+                if fmt == "stl":
+                    from quality import measure
+                    tests.append(measure(target))
+            if fmt == "urdf":
+                from quality import robot_files
+                tests.append(robot_files(dest, paths))
         todo = want - set(files)
         if "step" in todo:
             assembly = cq.Assembly(name="Assembly_" + u["id"])

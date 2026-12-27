@@ -8,7 +8,7 @@
 <main></main><section><h2>本批交付项</h2><p>样件与整批使用同一组格式。基础核验记录始终随附。</p><div id="formats"></div></section>
 <footer><span id="summary"></span><button id="save">导出选择　↓</button></footer>
 <script>
-const data=/*CATALOG*/, groups={'离线拆装':{interactive:'交互 HTML',autoplay:'自动演示'},'视频':{mp4:'MP4'},'三维':{step:'STEP',fcstd:'FreeCAD'},'工程图':{pdf:'PDF',dxf:'DXF',dwg:'DWG 2018'},'配套':{lesson:'教学 HTML',bom:'BOM',report:'验证报告'}};
+const data=/*CATALOG*/, groups={'离线拆装':{interactive:'交互 HTML',autoplay:'自动演示'},'视频':{mp4:'MP4'},'三维':{step:'STEP',stl:'STL 试形',urdf:'URDF 与网格',fcstd:'FreeCAD'},'工程图':{pdf:'PDF',dxf:'DXF',dwg:'DWG 2018'},'配套':{lesson:'教学 HTML',bom:'BOM',report:'验证报告'}};
 const E=(el,t,txt='',cl='')=>{let n=document.createElement(t);n.textContent=txt;n.className=cl;el.append(n);return n};
 const checks=[],fs=[];
 function box(el,title,val,radio=false){let l=E(el,'label'),i=E(l,'input');i.type=radio?'radio':'checkbox';i.value=val;if(radio)i.name='pilot';l.append(' '+title);return i}

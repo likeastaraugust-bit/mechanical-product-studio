@@ -2,7 +2,7 @@
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>资源中心 · Mechanical Product Studio</title>
-<meta name="description" content="机器人设计工作流与项目级 Codex 技能。浏览机械臂和灵巧手的三维拆装、关节驱动、模型、图纸与核验记录。">
+<meta name="description" content="机器人设计工作流与项目级 Codex 技能。浏览机械臂、灵巧手和人形机器人的三维拆装、关节驱动、模型、图纸与核验记录。">
 <link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="site/design.css">
 <script src="site/catalog.js" defer></script><script src="site/app.js" defer></script></head>
 <body >
@@ -18,12 +18,15 @@
 <div class="prompt-links"><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/tree/main/.agents/skills/mechanical-product-studio">GitHub 源码 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/run.md">环境与运行 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/mechanical-product-studio/references/review.md">评审规则 ↗</a></div></div>
 <div class="prompt" id="use-hand"><div><span>灵巧手与关节模组</span><button class="copy-btn">复制指令</button></div>
 <code>&#36;dexterous-hand-studio 读取手型、关节和电机资料，推荐一套整手或单指样件，区分驱动通道与运动轴，列出固定端、输出端和待测项。<br><br>等我勾选交付项后，先做一套完整的功能总成，附独立评审记录。等我看过样件并明确批准后再制作整批。</code>
-<div class="prompt-links"><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/tree/main/.agents/skills/dexterous-hand-studio">GitHub 源码 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/dexterous-hand-studio/references/run.md">环境与运行 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/dexterous-hand-studio/references/review.md">评审规则 ↗</a></div></div></div>
+<div class="prompt-links"><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/tree/main/.agents/skills/dexterous-hand-studio">GitHub 源码 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/dexterous-hand-studio/references/run.md">环境与运行 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/dexterous-hand-studio/references/review.md">评审规则 ↗</a></div></div>
+<div class="prompt" id="use-robot"><div><span>人形机器人</span><button class="copy-btn">复制指令</button></div>
+<code>&#36;humanoid-robot-studio 盘点整机资料，按型号锁定结构树和单机用量，选一个能核实接口并做改参对照的总成。<br><br>等我勾选交付项后，先做一套完整的功能总成，附独立评审记录。等我看过样件并明确批准后再制作整批。</code>
+<div class="prompt-links"><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/tree/main/.agents/skills/humanoid-robot-studio">GitHub 源码 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/humanoid-robot-studio/references/run.md">环境与运行 ↗</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio/blob/main/.agents/skills/humanoid-robot-studio/references/review.md">评审规则 ↗</a></div></div></div>
 <p class="hint">按交付格式准备 Python 3.12、FreeCAD、浏览器、FFmpeg 等工具。内置 DWG 转换工具面向 Apple Silicon Mac，其他平台需另行验证。</p></section>
 <section class="band" id="downloads"><div class="wrap block">
 <div class="kicker">DOWNLOADS　 /　 资料索引</div><h2>模型、图集与核验记录</h2>
 <p>按样件与版本取用。所有案例用于数字评审，尚未经过实物验证和生产放行。</p>
-<div class="refs"><a href="#so101">SO-101 主从臂 ↓</a><a href="#dh16">DH16 五指灵巧手 ↓</a><a href="#j1">J1 同轴关节模组 ↓</a></div>
+<div class="refs"><a href="#so101">SO-101 主从臂 ↓</a><a href="#dh16">DH16 五指灵巧手 ↓</a><a href="#j1">J1 同轴关节模组 ↓</a><a href="#rp1">RP1 人形机器人 ↓</a></div>
 
 <section class="download" id="so101"><div class="kicker">SO-101  /  R1 + I1</div>
 <div class="head"><h2>SO-101 主从臂</h2><a class="link" href="studio.html">打开工作台　→</a></div>
@@ -76,6 +79,45 @@
 <a href="examples/dh16/j1/stack-check.json">轴向尺寸链<span>JSON</span></a>
 <a href="examples/dh16/j1/gear-check.json">齿轮相位<span>JSON</span></a>
 <a href="examples/dh16/j1/robot-check.json">运动描述<span>JSON</span></a>
-</div></div><div class="next"><a href="workflows.html?line=hand">查看工作流 →</a><a href="#downloads">返回资料索引 ↑</a></div></section></div></section></main>
+</div></div><div class="next"><a href="workflows.html?line=hand">查看工作流 →</a><a href="#downloads">返回资料索引 ↑</a></div></section>
+<section class="download" id="rp1"><div class="kicker">RP1.3.4　/　28 DOF</div>
+<div class="head"><h2>RP1 人形机器人</h2><a class="link" href="robot.html">打开工作台　→</a></div>
+<p class="lead">整机默认使用自绘示意外观，可在工作台中载入上游 33 份 STL。轨迹只用于运动学讲解。</p>
+<div class="refs"><a href="examples/rp1/whole.html">整机到分件的五步工作流 ↗</a><a href="examples/rp1/guide.html">一颗螺钉为什么会挡住换手？ ↗</a></div><div class="shelf"><div><h3>整机 · 连杆与动作</h3><a href="examples/rp1/body/web/RP1-schematic.glb" download>零位示意模型<span>GLB</span></a>
+<a href="examples/rp1/body/web/views.pdf">整机零位三视图<span>示意 PDF</span></a>
+<a href="examples/rp1/body/web/RP1.mp4" download>整机运动导览<span>MP4</span></a>
+<a href="examples/rp1/body/web/data/links.csv" download>运动链与限位<span>CSV</span></a>
+<a href="examples/rp1/body/web/data/walk.csv" download>双足步态<span>CSV</span></a>
+<a href="examples/rp1/body/web/data/work.csv" download>双臂插轴<span>CSV</span></a>
+</div><div><h3>制造资料 · 历史归档</h3><a href="examples/rp1/factory/web/index.html">原机分件索引<span>142 个料号</span></a>
+<a href="examples/rp1/factory/web/RP1-28DOF.pdf">原机分件图册<span>140 页</span></a>
+<a href="examples/rp1/factory/web/parts.csv" download>加工清单<span>CSV</span></a>
+<a href="examples/rp1/factory/web/held.csv" download>待核项<span>24 项</span></a>
+<a href="examples/rp1/body/web/data/BOM.csv" download>配置物料表摘录<span>460 行</span></a>
+<a href="https://github.com/Roboparty/RP1_hardware/releases/tag/v0.1.1">原厂实体与源装配<span>上游 ↗</span></a>
+</div><div><h3>机构实战 · 历史设计</h3><a href="examples/rp1/labs/web/station/interactive.html">三件定位工位<span>I1</span></a>
+<a href="examples/rp1/labs/web/G9/index.html">两级齿轮传动<span>G9</span></a>
+<a href="examples/rp1/labs/web/CELL/index.html">双臂夹具与工位<span>CELL</span></a>
+<a href="examples/rp1/labs/web/index.html">图册与试形件<span>四组资源</span></a>
+</div><div><h3>R42 · 离线复建与追溯</h3><a href="examples/rp1/RP1-R42.zip" download>腕部复建包 · 含源码<span>ZIP</span></a>
+<a href="examples/rp1/RP1-R42.zip.sha256">工程包校验值<span>SHA-256</span></a>
+<a href="examples/rp1/NOTICE.md">来源与改动<span>MD</span></a>
+<a href="examples/rp1/source/origin.json">原始件出处<span>JSON</span></a>
+</div><div><h3>R42 · 样件与清单</h3><a href="examples/rp1/sample/R42.step" download>装配模型<span>STEP</span></a>
+<a href="examples/rp1/sample/A03.stl" download>盖板试形<span>STL</span></a>
+<a href="examples/rp1/sample/BOM.csv" download>实例清单<span>CSV</span></a>
+<a href="examples/rp1/sample/R42.pdf">工程图册<span>PDF</span></a>
+</div><div><h3>R42 · 可编辑图纸</h3><a href="examples/rp1/sample/R42.dxf" download>R42 · 总装<span>DXF</span></a>
+<a href="examples/rp1/sample/A03.dxf" download>A03 · 沉座盖板<span>DXF</span></a>
+<a href="examples/rp1/sample/A01.dxf" download>A01 · 槽盘<span>DXF</span></a>
+<a href="examples/rp1/sample/T01.dxf" download>T01 · 工具盘<span>DXF</span></a>
+<a href="examples/rp1/sample/A10.dxf" download>A10 · 支承套<span>DXF</span></a>
+<a href="examples/rp1/sample/T10.dxf" download>T10 · 锁销<span>DXF</span></a>
+</div><div><h3>R42 · 验证记录</h3><a href="examples/rp1/validation/review.json">本版评审<span>JSON</span></a>
+<a href="examples/rp1/validation/variation.json">改深试验<span>JSON</span></a>
+<a href="examples/rp1/validation/replay.json">解压复做<span>JSON</span></a>
+<a href="examples/rp1/validation/environment.json">本机环境<span>JSON</span></a>
+<a href="examples/rp1/validation/snapshot.json">文件摘要<span>JSON</span></a>
+</div></div><div class="next"><a href="workflows.html?line=robot">查看工作流 →</a><a href="#downloads">返回资料索引 ↑</a></div></section></div></section></main>
 <footer><div class="wrap"><b>Mechanical Product Studio</b><div><a href="workflows.html">技能目录</a><a href="NOTICE.md">许可与来源</a><a href="https://github.com/likeastaraugust-bit/mechanical-product-studio">GitHub ↗</a></div></div></footer>
 </body></html>

@@ -195,6 +195,12 @@ window.MPS = {
           "组件许可",
           "保留 fflate 数据压缩库的版权与许可。",
           "3"
+        ],
+        [
+          "scripts/quality.py",
+          "几何与来源核验",
+          "读回 STEP 全部根、网格和 DXF 尺寸，追溯材料冲突、修复副本及 URDF 引用。",
+          "245"
         ]
       ]
     },
@@ -440,6 +446,269 @@ window.MPS = {
           "参数化五指",
           "生成掌架、指节和铰接关系，输出装配和运动描述。",
           "23"
+        ],
+        [
+          "scripts/quality.py",
+          "几何与来源核验",
+          "读回 STEP 全部根、网格和 DXF 尺寸，追溯材料冲突、修复副本及 URDF 引用。",
+          "245"
+        ]
+      ]
+    },
+    {
+      "id": "robot",
+      "name": "人形机器人",
+      "short": "人形机器人",
+      "skill": "humanoid-robot-studio",
+      "tag": "HUMANOID",
+      "summary": "沿整机运动链拆解双臂和双腿，再查分件图、腕部快换与双臂插轴。",
+      "focus": "整机配置 · 运动学 · 工艺追溯",
+      "prompt": "盘点整机资料，按型号锁定结构树和单机用量，选一个能核实接口并做改参对照的总成。",
+      "stages": [
+        [
+          "先确定整机配置",
+          "整机型号、物料表、运动链和公开许可。",
+          "对照 RP1.3.4 七轴双臂与运控头配置。把连杆、装配实例、制造料号和采购量分开。",
+          "29 个运动连杆、142 个制造料号及资料缺口。",
+          "运动模型与原厂制造资料分版本保留。",
+          "examples/rp1/body/web/cover.jpg",
+          "RP1 · 以骨盆为基准的整机示意"
+        ],
+        [
+          "从骨盆到腕端",
+          "各关节的父子关系、轴线、零位和角度范围。",
+          "装配树按中轴、双臂和双腿分组。腕部以原厂两件核对孔位，自研快换另建试配总成。",
+          "整机示意 GLB、腕部装配 STEP 与实例物料表。",
+          "示意外壳不能提供加工尺寸。",
+          "examples/rp1/body/web/exploded.jpg",
+          "分级展开 · 先看双臂，再看腰腿和各连杆"
+        ],
+        [
+          "区分拆装、步态和双臂作业",
+          "轴序和限位、步态与工位各 121 帧。",
+          "拆装按层级分开连杆，运动根据关节轨迹求位姿。在工位切换到局部视角，观察左扶右插。",
+          "五种工作台视图、动作表和 36 秒导览。",
+          "只校验运动学，不据此驱动实机。",
+          "examples/rp1/body/web/work.jpg",
+          "双臂插轴 · 工具偏移和夹具为演示假设"
+        ],
+        [
+          "查原件图，再改接口",
+          "制造表、同版 STEP、材料和表面处理证据。",
+          "查 140 页分件参考图，对照 A03 沉座前后的螺钉头空间及盖板余厚。",
+          "可检索的历史图册，另附腕部总装与五种关键件工程图。",
+          "缺件、冲突与修复候选分开记录。",
+          "examples/rp1/images/detail.png",
+          "局部工程案例 · A03 沉座盖板"
+        ],
+        [
+          "按版本检查并发布",
+          "封存的模型、图纸、演示、授权及校验记录。",
+          "抽查运动与干涉，独立复核腕部样件，在仓库外解压复建，核实网站链接和资源边界。",
+          "样件逐项评分、整机展示检查和未解决项。",
+          "腕部评审只覆盖本版 33 份文件，整机和工位各有验证边界。",
+          "examples/rp1/images/flat.jpg",
+          "平盖试配 · 红色为局部实体交集"
+        ]
+      ],
+      "files": [
+        [
+          "SKILL.md",
+          "工作流入口",
+          "说明适用场景、资料优先级和每个阶段的操作顺序。规定什么时候要等你选范围，什么时候必须停下来等批量批准。",
+          "12345"
+        ],
+        [
+          "agents/openai.yaml",
+          "界面配置",
+          "设置 Codex 中显示的技能名称、简介和默认提问。",
+          "1"
+        ],
+        [
+          "references/run.md",
+          "运行说明",
+          "列出运行环境、名录格式和各阶段命令，说明如何从已有批次续作。",
+          "12345"
+        ],
+        [
+          "references/production.md",
+          "制作规则",
+          "定义资料等级、实例编号和装配要求，约定动画、模型与工程图的制作方法。",
+          "234"
+        ],
+        [
+          "references/review.md",
+          "评审规则",
+          "定义逐件评分、逐页检查、阻断条件以及返修后如何重新核验。",
+          "5"
+        ],
+        [
+          "scripts/flow.py",
+          "流程控制",
+          "导入名录、生成选择表、锁定样件范围，检查交付文件、评审状态与批量批准记录。",
+          "12345"
+        ],
+        [
+          "scripts/render.py",
+          "成果生成",
+          "读取已定位的 STEP 和装配清单，按勾选格式调用相应工具，汇总核验结果。",
+          "2345"
+        ],
+        [
+          "scripts/native.py",
+          "三维源文件",
+          "在 FreeCAD 中写入零件和依据，重新打开 FCStd 文件，检查实体数量、有效性和体积。",
+          "25"
+        ],
+        [
+          "scripts/media.py",
+          "交互与视频",
+          "准备显示网格与动作信息，生成离线拆装页面，调用浏览器检查效果并按需录制。",
+          "35"
+        ],
+        [
+          "scripts/projection.py",
+          "几何投影",
+          "计算正投影、可见线、隐藏线和剖切轮廓，为标注提供几何依据。",
+          "4"
+        ],
+        [
+          "scripts/sheets.py",
+          "参考图生成",
+          "把投影和尺寸放进图幅，生成 DXF 与 PDF 参考图。工程定义需要再按项目补齐。",
+          "4"
+        ],
+        [
+          "scripts/requirements.txt",
+          "运行依赖",
+          "记录 Python 依赖与版本范围，包括 Excel 读取、CAD 处理、浏览器和 PDF 核验工具。",
+          "12345"
+        ],
+        [
+          "scripts/dwg/adapter.py",
+          "DWG 适配",
+          "将 DXF 转为 2018 兼容的 DWG，再用独立读取工具检查转换结果。",
+          "45"
+        ],
+        [
+          "scripts/dwg/bootstrap.py",
+          "工具准备",
+          "在 Apple Silicon Mac 上准备指定版本的转换与读回工具，供后续批次复用。",
+          "45"
+        ],
+        [
+          "scripts/dwg/Bridge.csproj",
+          "转换项目",
+          "定义 .NET 桥接程序的编译配置和 CAD 库依赖。",
+          "4"
+        ],
+        [
+          "scripts/dwg/Program.cs",
+          "格式转换",
+          "用 ACadSharp 读入 DXF、检查格式与单位并写出 DWG。",
+          "4"
+        ],
+        [
+          "scripts/dwg/ACadSharp.LICENSE.txt",
+          "组件许可",
+          "保留 CAD 读写库 ACadSharp 的许可和版权信息。",
+          "4"
+        ],
+        [
+          "scripts/dwg/CSUtilities.LICENSE.txt",
+          "组件许可",
+          "保留桥接程序依赖 CSUtilities 的许可和版权信息。",
+          "4"
+        ],
+        [
+          "assets/choose.html",
+          "选择表模板",
+          "展示推荐理由、待核项和预计工作量。选择总成、指定一个样件并勾选交付格式。",
+          "1"
+        ],
+        [
+          "assets/studio.html",
+          "拆装模板",
+          "承载三维画面、零件列表与拆装步骤。每个项目填入自己的几何和运动数据。",
+          "3"
+        ],
+        [
+          "assets/vendor.min.js",
+          "离线依赖",
+          "为拆装模板提供本地三维渲染与数据解压能力。",
+          "3"
+        ],
+        [
+          "assets/three.txt",
+          "组件许可",
+          "保留 Three.js 三维渲染库的版权与许可。",
+          "3"
+        ],
+        [
+          "assets/fflate.txt",
+          "组件许可",
+          "保留 fflate 数据压缩库的版权与许可。",
+          "3"
+        ],
+        [
+          "scripts/quality.py",
+          "几何与来源核验",
+          "读回 STEP 全部根、网格和 DXF 尺寸，追溯材料冲突、修复副本及 URDF 引用。",
+          "245"
+        ],
+        [
+          "references/import.md",
+          "整机导入与迁移",
+          "说明独立练习件、运动输入、局部迁移的执行步骤和验证边界。",
+          "12345"
+        ],
+        [
+          "scripts/robot_input.py",
+          "机型资料盘点",
+          "逐项记录来源、文件摘要、实体及运动链。核对关节轴、限位、顺序与工具位置。",
+          "1235"
+        ],
+        [
+          "scripts/robot_input_test.py",
+          "迁移回归",
+          "用不同轴序、越限和丢失网格等情况检验整机导入与工作流。",
+          "35"
+        ],
+        [
+          "scripts/robot_input_practice.py",
+          "独立练习件",
+          "用参数生成固定轴、摇臂与示教动作，出图并封存。",
+          "2345"
+        ],
+        [
+          "assets/practice/catalog.csv",
+          "练习名录",
+          "小关节的名称与型号。",
+          "1"
+        ],
+        [
+          "assets/practice/hinge.urdf.in",
+          "关节树模板",
+          "定义关节、零位和工具偏移。",
+          "23"
+        ],
+        [
+          "assets/practice/motion.js",
+          "练习运动页",
+          "离线查看关节动作，与逐步拆装独立。",
+          "3"
+        ],
+        [
+          "assets/practice/trace.csv",
+          "采样动作",
+          "用于检查摇臂端点位置的运动输入。",
+          "35"
+        ],
+        [
+          "references/showcase.md",
+          "整机案例交接",
+          "从整机进入局部样件和历史图册，分清原始资料、运动演示、工程审阅与发布范围。",
+          "12345"
         ]
       ]
     }
@@ -926,6 +1195,329 @@ window.MPS = {
           "base": "examples/dh16/j1",
           "count": 15
         }
+      ]
+    },
+    {
+      "id": "rp1",
+      "name": "RP1 人形机器人",
+      "version": "RP1.3.4　/　28 DOF",
+      "workflow": "robot",
+      "page": "robot.html",
+      "summary": "拆开 29 个连杆，观察步态和双臂插轴，再进入腕部、工位与 140 页分件图册。",
+      "note": "整机默认使用自绘示意外观，可在工作台中载入上游 33 份 STL。轨迹只用于运动学讲解。",
+      "viewer": "examples/rp1/body/web/index.html#pose",
+      "cover": "examples/rp1/body/web/cover.jpg",
+      "modes": [
+        [
+          "整机关节",
+          "examples/rp1/body/web/index.html#pose",
+          "点选连杆并调节角度。完整外观可通过下方“载入上游外观”读取，或从本机选取原版 meshes 目录。"
+        ],
+        [
+          "分级拆装",
+          "examples/rp1/body/web/index.html#explode",
+          "按双臂、腰腿、各肢段展开。点“反向”可复装。"
+        ],
+        [
+          "双足步态",
+          "examples/rp1/body/web/index.html#walk",
+          "观察两脚交替抬高与膝关节变化，未验证动态平衡。"
+        ],
+        [
+          "双臂插轴",
+          "examples/rp1/body/web/index.html#work",
+          "点“局部”观察左侧扶套、右侧对孔与插轴。"
+        ],
+        [
+          "自动导览",
+          "examples/rp1/body/web/index.html#tour",
+          "36 秒连续演示整机、连杆展开、步态和插轴。"
+        ]
+      ],
+      "links": [
+        [
+          "从整机到分件",
+          "examples/rp1/whole.html",
+          "工作流与资料边界"
+        ],
+        [
+          "单机用量与待核项",
+          "examples/rp1/factory/web/index.html",
+          "142 个料号"
+        ],
+        [
+          "原机分件参考图",
+          "examples/rp1/factory/web/RP1-28DOF.pdf",
+          "PDF · 140 页"
+        ],
+        [
+          "腕端干涉与改进",
+          "examples/rp1/guide.html",
+          "R42 · 实战"
+        ],
+        [
+          "从传动到定位",
+          "examples/rp1/labs/web/index.html",
+          "G9 / I1 / CELL"
+        ]
+      ],
+      "groups": {
+        "整机 · 连杆与动作": [
+          [
+            "零位示意模型",
+            "examples/rp1/body/web/RP1-schematic.glb",
+            "GLB"
+          ],
+          [
+            "整机零位三视图",
+            "examples/rp1/body/web/views.pdf",
+            "示意 PDF"
+          ],
+          [
+            "整机运动导览",
+            "examples/rp1/body/web/RP1.mp4",
+            "MP4"
+          ],
+          [
+            "运动链与限位",
+            "examples/rp1/body/web/data/links.csv",
+            "CSV"
+          ],
+          [
+            "双足步态",
+            "examples/rp1/body/web/data/walk.csv",
+            "CSV"
+          ],
+          [
+            "双臂插轴",
+            "examples/rp1/body/web/data/work.csv",
+            "CSV"
+          ]
+        ],
+        "制造资料 · 历史归档": [
+          [
+            "原机分件索引",
+            "examples/rp1/factory/web/index.html",
+            "142 个料号"
+          ],
+          [
+            "原机分件图册",
+            "examples/rp1/factory/web/RP1-28DOF.pdf",
+            "140 页"
+          ],
+          [
+            "加工清单",
+            "examples/rp1/factory/web/parts.csv",
+            "CSV"
+          ],
+          [
+            "待核项",
+            "examples/rp1/factory/web/held.csv",
+            "24 项"
+          ],
+          [
+            "配置物料表摘录",
+            "examples/rp1/body/web/data/BOM.csv",
+            "460 行"
+          ],
+          [
+            "原厂实体与源装配",
+            "https://github.com/Roboparty/RP1_hardware/releases/tag/v0.1.1",
+            "上游 ↗"
+          ]
+        ],
+        "机构实战 · 历史设计": [
+          [
+            "三件定位工位",
+            "examples/rp1/labs/web/station/interactive.html",
+            "I1"
+          ],
+          [
+            "两级齿轮传动",
+            "examples/rp1/labs/web/G9/index.html",
+            "G9"
+          ],
+          [
+            "双臂夹具与工位",
+            "examples/rp1/labs/web/CELL/index.html",
+            "CELL"
+          ],
+          [
+            "图册与试形件",
+            "examples/rp1/labs/web/index.html",
+            "四组资源"
+          ]
+        ],
+        "R42 · 离线复建与追溯": [
+          [
+            "腕部复建包 · 含源码",
+            "examples/rp1/RP1-R42.zip",
+            "ZIP"
+          ],
+          [
+            "工程包校验值",
+            "examples/rp1/RP1-R42.zip.sha256",
+            "SHA-256"
+          ],
+          [
+            "来源与改动",
+            "examples/rp1/NOTICE.md",
+            "MD"
+          ],
+          [
+            "原始件出处",
+            "examples/rp1/source/origin.json",
+            "JSON"
+          ]
+        ],
+        "R42 · 样件与清单": [
+          [
+            "装配模型",
+            "examples/rp1/sample/R42.step",
+            "STEP"
+          ],
+          [
+            "盖板试形",
+            "examples/rp1/sample/A03.stl",
+            "STL"
+          ],
+          [
+            "实例清单",
+            "examples/rp1/sample/BOM.csv",
+            "CSV"
+          ],
+          [
+            "工程图册",
+            "examples/rp1/sample/R42.pdf",
+            "PDF"
+          ]
+        ],
+        "R42 · 可编辑图纸": [
+          [
+            "R42 · 总装",
+            "examples/rp1/sample/R42.dxf",
+            "DXF"
+          ],
+          [
+            "A03 · 沉座盖板",
+            "examples/rp1/sample/A03.dxf",
+            "DXF"
+          ],
+          [
+            "A01 · 槽盘",
+            "examples/rp1/sample/A01.dxf",
+            "DXF"
+          ],
+          [
+            "T01 · 工具盘",
+            "examples/rp1/sample/T01.dxf",
+            "DXF"
+          ],
+          [
+            "A10 · 支承套",
+            "examples/rp1/sample/A10.dxf",
+            "DXF"
+          ],
+          [
+            "T10 · 锁销",
+            "examples/rp1/sample/T10.dxf",
+            "DXF"
+          ]
+        ],
+        "R42 · 验证记录": [
+          [
+            "本版评审",
+            "examples/rp1/validation/review.json",
+            "JSON"
+          ],
+          [
+            "改深试验",
+            "examples/rp1/validation/variation.json",
+            "JSON"
+          ],
+          [
+            "解压复做",
+            "examples/rp1/validation/replay.json",
+            "JSON"
+          ],
+          [
+            "本机环境",
+            "examples/rp1/validation/environment.json",
+            "JSON"
+          ],
+          [
+            "文件摘要",
+            "examples/rp1/validation/snapshot.json",
+            "JSON"
+          ]
+        ]
+      },
+      "publish": [
+        "examples/rp1/images",
+        "examples/rp1/sample",
+        "examples/rp1/validation",
+        "examples/rp1/guide.html",
+        "examples/rp1/guide.md",
+        "examples/rp1/NOTICE.md",
+        "examples/rp1/RP1-R42.zip",
+        "examples/rp1/RP1-R42.zip.sha256",
+        "examples/rp1/source/LICENSE",
+        "examples/rp1/source/LICENSES.md",
+        "examples/rp1/source/origin.json",
+        "examples/rp1/body/web",
+        "examples/rp1/labs/web",
+        "examples/rp1/factory/web",
+        "examples/rp1/whole.html",
+        "examples/rp1/whole.md"
+      ],
+      "guides": [
+        {
+          "title": "整机到分件的五步工作流",
+          "source": "examples/rp1/whole.md",
+          "page": "examples/rp1/whole.html"
+        },
+        {
+          "title": "一颗螺钉为什么会挡住换手？",
+          "source": "examples/rp1/guide.md",
+          "page": "examples/rp1/guide.html"
+        }
+      ],
+      "reviews": [
+        {
+          "report": "examples/rp1/sample/checks.json",
+          "field": "outputs",
+          "base": "examples/rp1/sample",
+          "count": 33,
+          "approval": "examples/rp1/validation/review.json",
+          "seal": "examples/rp1/validation/snapshot.json"
+        }
+      ],
+      "video": "examples/rp1/body/web/RP1.mp4",
+      "related": [
+        [
+          "实战讲解",
+          "examples/rp1/whole.html"
+        ],
+        [
+          "原机分件库",
+          "examples/rp1/factory/web/index.html"
+        ],
+        [
+          "腕部快换",
+          "examples/rp1/sample/index.html"
+        ],
+        [
+          "精密插轴",
+          "examples/rp1/labs/web/station/interactive.html"
+        ],
+        [
+          "两级传动",
+          "examples/rp1/labs/web/G9/index.html"
+        ],
+        [
+          "双臂工位",
+          "examples/rp1/labs/web/CELL/index.html"
+        ]
       ]
     }
   ]
